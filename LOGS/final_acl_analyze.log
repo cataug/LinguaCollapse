@@ -1,0 +1,139 @@
+08:11:32 TABLE AGREEMENT.csv 126
+08:11:33 TABLE JUDGE_VOTES.csv 9566
+08:11:33 TABLE QUESTION_SCREEN.csv 1179
+08:11:33 TABLE GOLD_PLAUSIBILITY.csv 200
+08:11:34 TABLE ANSWER_DISAGREEMENTS_DIAGNOSTIC.csv 4220
+08:11:34 TABLE HUMAN_ANSWER_AUDIT_BLIND.csv 100
+08:11:34 TABLE HUMAN_ANSWER_AUDIT_STRATA.csv 100
+08:11:36 TABLE GENERATION_AUDIT.csv 29685
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  60%|██████    | 120/199 [00:00<00:00, 1158.66it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1820.62it/s]
+08:11:49 E5 0 8801
+08:12:23 E5 1024 8801
+08:13:15 E5 2048 8801
+08:13:55 E5 3072 8801
+08:14:42 E5 4096 8801
+08:15:34 E5 5120 8801
+08:16:16 E5 6144 8801
+08:17:02 E5 7168 8801
+08:17:38 E5 8192 8801
+08:18:03 ANALYZE 1 200
+08:18:15 ANALYZE 11 200
+08:18:28 ANALYZE 21 200
+08:18:41 ANALYZE 31 200
+08:18:54 ANALYZE 41 200
+08:19:08 ANALYZE 51 200
+08:19:21 ANALYZE 61 200
+08:19:34 ANALYZE 71 200
+08:19:47 ANALYZE 81 200
+08:20:01 ANALYZE 91 200
+08:20:13 ANALYZE 101 200
+08:20:27 ANALYZE 111 200
+08:20:40 ANALYZE 121 200
+08:20:53 ANALYZE 131 200
+08:21:06 ANALYZE 141 200
+08:21:18 ANALYZE 151 200
+08:21:30 ANALYZE 161 200
+08:21:43 ANALYZE 171 200
+08:21:57 ANALYZE 181 200
+08:22:09 ANALYZE 191 200
+08:22:21 ANALYZE 200 200
+08:22:21 TABLE TOKEN_MATCH_DETAIL.csv 16011
+08:22:21 TABLE TOKEN_MATCH_SUMMARY.csv 81
+08:22:21 TABLE NULL_DETAIL.csv 16011
+08:22:23 TABLE AGGREGATION_DETAIL.csv 214110
+08:22:23 TABLE JUDGE_COVERAGE.csv 1200
+08:22:24 TABLE NULL_SUMMARY.csv 243
+08:22:24 TABLE AGGREGATION_SUMMARY.csv 1080
+08:22:26 TABLE STATISTICS.csv 162
+08:22:26 TABLE PARAPHRASE_PAIRED.csv 972
+08:22:26 TABLE PARAPHRASE_STATISTICS.csv 18
+Traceback (most recent call last):
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 1095, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 1090, in main
+    elif stage=="analyze":analyze(args,cfg,qs,db,run)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 842, in analyze
+    figures(run,nsummary,asum,stat,agree,gen_audit,coverage,srows,cfg,cs)
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 862, in figures
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
+15:38:12 TABLE AGREEMENT.csv 126
+15:38:12 TABLE JUDGE_VOTES.csv 9566
+15:38:12 TABLE QUESTION_SCREEN.csv 1179
+15:38:12 TABLE GOLD_PLAUSIBILITY.csv 200
+15:38:13 TABLE ANSWER_DISAGREEMENTS_DIAGNOSTIC.csv 4220
+15:38:13 TABLE HUMAN_ANSWER_AUDIT_BLIND.csv 100
+15:38:13 TABLE HUMAN_ANSWER_AUDIT_STRATA.csv 100
+15:38:16 TABLE GENERATION_AUDIT.csv 29685
+15:38:17 ANALYZE 1 200
+15:38:30 ANALYZE 11 200
+15:38:43 ANALYZE 21 200
+15:38:56 ANALYZE 31 200
+15:39:09 ANALYZE 41 200
+15:39:22 ANALYZE 51 200
+15:39:35 ANALYZE 61 200
+15:39:48 ANALYZE 71 200
+15:40:01 ANALYZE 81 200
+15:40:15 ANALYZE 91 200
+15:40:27 ANALYZE 101 200
+15:40:41 ANALYZE 111 200
+15:40:54 ANALYZE 121 200
+15:41:07 ANALYZE 131 200
+15:41:19 ANALYZE 141 200
+15:41:32 ANALYZE 151 200
+15:41:44 ANALYZE 161 200
+15:41:57 ANALYZE 171 200
+15:42:11 ANALYZE 181 200
+15:42:23 ANALYZE 191 200
+15:42:35 ANALYZE 200 200
+15:42:35 TABLE TOKEN_MATCH_DETAIL.csv 16011
+15:42:35 TABLE TOKEN_MATCH_SUMMARY.csv 81
+15:42:36 TABLE NULL_DETAIL.csv 16011
+15:42:37 TABLE AGGREGATION_DETAIL.csv 214110
+15:42:37 TABLE JUDGE_COVERAGE.csv 1200
+15:42:38 TABLE NULL_SUMMARY.csv 243
+15:42:38 TABLE AGGREGATION_SUMMARY.csv 1080
+15:42:40 TABLE STATISTICS.csv 162
+15:42:40 TABLE PARAPHRASE_PAIRED.csv 972
+15:42:40 TABLE PARAPHRASE_STATISTICS.csv 18
+15:42:40 FIG 01_observed_expected
+15:42:41 FIG 02_decomposition
+15:42:41 FIG 03_pairing_and_crossfit
+15:42:41 FIG 04_residual_forest
+15:42:42 FIG 05_budget_curves
+15:42:42 FIG 06_aggregation
+15:42:42 FIG 07_precision_recall
+15:42:43 FIG 08_judge_agreement
+15:42:43 FIG 09_scoring_sensitivity
+15:42:43 FIG 10_paraphrase_control
+15:42:44 FIG 11_format_and_token_cost
+15:42:45 FIG 12_alignment_sensitivity
+15:42:45 COMPLETED {"version": "LC-confirm-1.0", "protocol_sha256": "f50ef698ef998ad0dc9ecedfaf9fae5040cc91148d970e2b70e013620567ed9c", "questions": 200, "questions_by_dataset": {"mkqa": 200}, "generations": 29685, "invalid_generations": 3301, "paraphrases_complete": 193, "candidate_units": 9566, "panel_unresolved": 3080, "mock": false}
+15:42:45 PRIMARY mkqa gemma observed_excess delta=+0.1690 CI=[+0.1170,+0.2230] Holm=0.00019999 equiv_descriptive=False
+15:42:45 PRIMARY mkqa gemma multi_residual delta=-0.0012 CI=[-0.0044,+0.0018] Holm=1 equiv_descriptive=True
+15:42:45 PRIMARY mkqa mistral observed_excess delta=+0.2330 CI=[+0.1780,+0.2930] Holm=0.00019999 equiv_descriptive=False
+15:42:45 PRIMARY mkqa mistral multi_residual delta=+0.0003 CI=[-0.0048,+0.0051] Holm=1 equiv_descriptive=True
+15:42:45 PRIMARY mkqa qwen observed_excess delta=+0.1760 CI=[+0.1250,+0.2300] Holm=0.00019999 equiv_descriptive=False
+15:42:45 PRIMARY mkqa qwen multi_residual delta=+0.0014 CI=[-0.0010,+0.0042] Holm=1 equiv_descriptive=True
+15:42:45 generate gemma done 9757
+15:42:45 generate gemma invalid 138
+15:42:45 generate mistral done 9591
+15:42:45 generate mistral invalid 304
+15:42:45 generate qwen done 7036
+15:42:45 generate qwen invalid 2859
+15:42:45 judge gemma done 1203
+15:42:45 judge gemma invalid 86
+15:42:45 judge mistral done 254
+15:42:45 judge mistral invalid 1035
+15:42:45 judge qwen done 1075
+15:42:45 judge qwen invalid 214
+15:42:45 paraphrase mistral done 193
+15:42:45 paraphrase mistral invalid 7
+15:42:45 screen gemma done 379
+15:42:45 screen gemma invalid 21
+15:42:45 screen mistral done 339
+15:42:45 screen mistral invalid 61
+15:42:45 screen qwen done 374
+15:42:45 screen qwen invalid 26

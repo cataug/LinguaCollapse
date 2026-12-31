@@ -1,0 +1,26 @@
+17:05:55 TABLE SEMANTIC_AUDIT_SOURCE.csv 100
+17:05:55 Cannot auto-detect audit left/right columns. Fields: ['dataset', 'model', 'mode', 'qid', 'prompt', 'k', 'kind', 'alignment', 'variants', 'representative', 'min_similarity', 'manual_equivalent', 'notes', 'manual_notes'] Use --audit-left COL --audit-right COL
+17:05:55 TABLE V2_SCORING_HUMAN_REVIEW.csv 692
+17:05:55 TABLE V3_TRANSFER_TABLE.csv 72
+17:05:55 Transfer source fields: ['transfer', 'target', 'dataset', 'model', 'mode', 'k', 'n_questions', 'f1', 'baseline_f1', 'delta_f1']
+17:05:55 LEGACY REVIEW /home/tahiti/LinguaCollapse/outputs/confirm_acl_v1/LEGACY_AUDIT pair_columns_recognized False
+17:05:55 generate gemma done 9757
+17:05:55 generate gemma invalid 138
+17:05:55 generate mistral done 9591
+17:05:55 generate mistral invalid 304
+17:05:55 generate qwen done 7036
+17:05:55 generate qwen invalid 2859
+17:05:55 judge gemma done 1203
+17:05:55 judge gemma invalid 86
+17:05:55 judge mistral done 254
+17:05:55 judge mistral invalid 1035
+17:05:55 judge qwen done 1075
+17:05:55 judge qwen invalid 214
+17:05:55 paraphrase mistral done 193
+17:05:55 paraphrase mistral invalid 7
+17:05:55 screen gemma done 379
+17:05:55 screen gemma invalid 21
+17:05:55 screen mistral done 339
+17:05:55 screen mistral invalid 61
+17:05:55 screen qwen done 374
+17:05:55 screen qwen invalid 26

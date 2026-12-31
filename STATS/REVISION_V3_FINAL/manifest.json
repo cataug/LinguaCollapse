@@ -1,0 +1,39 @@
+{
+  "version": "LinguaCollapse V3 FINAL",
+  "jobs": 14880,
+  "completed_jobs": 14880,
+  "questions": 124,
+  "dev_blocks": 150,
+  "test_blocks": 594,
+  "candidate_sets": 44640,
+  "alignment": 0.9,
+  "errors": 0,
+  "null_identity_error": 5.551115123125783e-17,
+  "mono_exact_error": 1.1102230246251565e-16,
+  "elapsed_seconds": 63.62079691886902,
+  "tables": {
+    "C00_errors": 0,
+    "C03_C04_null_decomposition": 1782,
+    "C01_alignment_calibration": 10,
+    "C02_manual_audit": 100,
+    "C08_oof_calibration": 24,
+    "C07_final_results": 320760,
+    "C11_transfer": 41580,
+    "SUMMARY_null_model": 36,
+    "SUMMARY_fact_strata": 36,
+    "SUMMARY_final_methods": 648,
+    "SUMMARY_transfer": 72,
+    "FINAL_statistics": 96
+  },
+  "limitations": [
+    "Empirical null uses observed per-question marginals.",
+    "Five repetitions per language limit probability estimation.",
+    "Multi residual measures departure from independent sample resampling, not causal language effects.",
+    "Alignment calibration uses answer F1 rather than verified entity equivalence.",
+    "Alignment selection precedes OOF threshold tuning.",
+    "Transfer shares alignment selected on pooled development data.",
+    "Scoring and semantic merge audits remain manual.",
+    "All results remain exploratory on previously inspected test questions.",
+    "Fresh confirmatory data and paraphrase controls are not included."
+  ]
+}

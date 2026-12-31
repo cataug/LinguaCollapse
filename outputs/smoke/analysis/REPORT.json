@@ -1,0 +1,26 @@
+{
+  "mock": false,
+  "complete": true,
+  "job_status": {
+    "done": 864
+  },
+  "n_questions": {
+    "mkqa/test": 10,
+    "mkqa/dev": 2,
+    "qald10/test": 5,
+    "qald10/dev": 1
+  },
+  "n_scored": 864,
+  "n_test_scored": 720,
+  "n_ensemble_rows": 1350,
+  "n_audit": 236,
+  "bootstrap_replicates": 2000,
+  "limitations": [
+    "Exact-match lower bound; unmatched may include valid alternatives, especially QALD with dated gold.",
+    "MKQA aliases count as one semantic answer, never multiple facts.",
+    "No gold data used for blind aggregation; oracle coverage is diagnostic only.",
+    "Native-language overlap uses gold fact identities, not raw string overlap.",
+    "Budget matched on number of sampled generations; measured token cost may differ.",
+    "Test selections trained on dev questions; prompt/sample strata remain separate."
+  ]
+}

@@ -1,0 +1,371 @@
+
+==============================================================================================================
+01. DATABASE STATUS
+==============================================================================================================
+{'model': 'gemma', 'status': 'pending', 'n': 4960}
+{'model': 'mistral', 'status': 'done', 'n': 4960}
+{'model': 'qwen', 'status': 'done', 'n': 4960}
+Questions: 124
+Dataset/split: Counter({('mkqa', 'test'): 80, ('mkqa', 'dev'): 20, ('qald10', 'test'): 19, ('qald10', 'dev'): 5})
+Test generations: 7920
+Scoring errors: Counter()
+Test questions: 99
+
+==============================================================================================================
+02. QUALITY BY MODEL / DATASET / MODE / LANGUAGE
+==============================================================================================================
+Dataset    Model     Mode      Lang        N  StrictF1   RelaxF1    Recall Precision       Gap
+mkqa       mistral   english   de        400    0.1953    0.2203    0.2400    0.2122   +0.0250
+mkqa       mistral   english   en        400    0.3463    0.3588    0.3975    0.3461   +0.0125
+mkqa       mistral   english   ru        400    0.1642    0.2109    0.2350    0.2024   +0.0467
+mkqa       mistral   english   zh_cn     400    0.1070    0.1320    0.1350    0.1313   +0.0250
+mkqa       mistral   native    de        400    0.1908    0.1970    0.2100    0.1932   +0.0063
+mkqa       mistral   native    en        400    0.3536    0.3611    0.4025    0.3469   +0.0075
+mkqa       mistral   native    ru        400    0.0598    0.0615    0.0675    0.0602   +0.0017
+mkqa       mistral   native    zh_cn     400    0.0050    0.0575    0.0575    0.0575   +0.0525
+mkqa       qwen      english   de        400    0.1530    0.1564    0.1625    0.1557   +0.0034
+mkqa       qwen      english   en        400    0.2138    0.2138    0.2325    0.2103   +0.0000
+mkqa       qwen      english   ru        400    0.0875    0.1329    0.1350    0.1321   +0.0454
+mkqa       qwen      english   zh_cn     400    0.1108    0.1879    0.2150    0.1821   +0.0771
+mkqa       qwen      native    de        400    0.1350    0.1358    0.1375    0.1355   +0.0008
+mkqa       qwen      native    en        400    0.2043    0.2043    0.2225    0.2006   +0.0000
+mkqa       qwen      native    ru        400    0.0362    0.0488    0.0500    0.0483   +0.0125
+mkqa       qwen      native    zh_cn     400    0.0575    0.1025    0.1125    0.1005   +0.0450
+qald10     mistral   english   de         95    0.3628    0.4803    0.4805    0.5214   +0.1175
+qald10     mistral   english   en         95    0.5700    0.5963    0.5730    0.6656   +0.0263
+qald10     mistral   english   ru         95    0.1620    0.2816    0.2618    0.3211   +0.1196
+qald10     mistral   english   zh_cn      95    0.0614    0.1244    0.1151    0.1439   +0.0630
+qald10     mistral   native    de         95    0.3951    0.4712    0.4604    0.5170   +0.0761
+qald10     mistral   native    en         95    0.5732    0.5995    0.5737    0.6702   +0.0263
+qald10     mistral   native    ru         95    0.1257    0.1257    0.1323    0.1233   +0.0000
+qald10     mistral   native    zh_cn      95    0.0348    0.0559    0.0491    0.0696   +0.0211
+qald10     qwen      english   de         95    0.2710    0.4198    0.4165    0.4878   +0.1487
+qald10     qwen      english   en         95    0.4517    0.4570    0.4648    0.5174   +0.0053
+qald10     qwen      english   ru         95    0.0000    0.1155    0.0920    0.1731   +0.1155
+qald10     qwen      english   zh_cn      95    0.0526    0.3391    0.2847    0.4663   +0.2865
+qald10     qwen      native    de         95    0.3292    0.3643    0.3483    0.4207   +0.0351
+qald10     qwen      native    en         95    0.4376    0.4376    0.4511    0.4944   +0.0000
+qald10     qwen      native    ru         95    0.1233    0.1233    0.0983    0.1795   +0.0000
+qald10     qwen      native    zh_cn      95    0.3140    0.3140    0.2590    0.4632   +0.0000
+
+==============================================================================================================
+03. FORMAT ADHERENCE
+==============================================================================================================
+mkqa mistral english de N= 400 strict= 0.9975 recovered= 0.0 invalid= 0.0025 all= {'strict': 399, 'invalid': 1}
+mkqa mistral english en N= 400 strict= 0.9925 recovered= 0.0025 invalid= 0.005 all= {'strict': 397, 'invalid': 2, 'recovered': 1}
+mkqa mistral english ru N= 400 strict= 0.98 recovered= 0.0 invalid= 0.02 all= {'strict': 392, 'invalid': 8}
+mkqa mistral english zh_cn N= 400 strict= 0.985 recovered= 0.0125 invalid= 0.0025 all= {'strict': 394, 'recovered': 5, 'invalid': 1}
+mkqa mistral native de N= 400 strict= 0.9925 recovered= 0.0 invalid= 0.0075 all= {'strict': 397, 'invalid': 3}
+mkqa mistral native en N= 400 strict= 0.9925 recovered= 0.0025 invalid= 0.005 all= {'strict': 397, 'invalid': 2, 'recovered': 1}
+mkqa mistral native ru N= 400 strict= 0.9525 recovered= 0.0075 invalid= 0.04 all= {'strict': 381, 'invalid': 16, 'recovered': 3}
+mkqa mistral native zh_cn N= 400 strict= 0.9675 recovered= 0.0125 invalid= 0.02 all= {'strict': 387, 'invalid': 8, 'recovered': 5}
+mkqa qwen english de N= 400 strict= 0.905 recovered= 0.015 invalid= 0.08 all= {'strict': 362, 'invalid': 32, 'recovered': 6}
+mkqa qwen english en N= 400 strict= 0.83 recovered= 0.0275 invalid= 0.1425 all= {'strict': 332, 'invalid': 57, 'recovered': 11}
+mkqa qwen english ru N= 400 strict= 0.6925 recovered= 0.0275 invalid= 0.28 all= {'strict': 277, 'invalid': 112, 'recovered': 11}
+mkqa qwen english zh_cn N= 400 strict= 0.86 recovered= 0.05 invalid= 0.09 all= {'strict': 344, 'invalid': 36, 'recovered': 20}
+mkqa qwen native de N= 400 strict= 0.5825 recovered= 0.005 invalid= 0.4125 all= {'strict': 233, 'invalid': 165, 'recovered': 2}
+mkqa qwen native en N= 400 strict= 0.8225 recovered= 0.03 invalid= 0.1475 all= {'strict': 329, 'invalid': 59, 'recovered': 12}
+mkqa qwen native ru N= 400 strict= 0.5625 recovered= 0.0 invalid= 0.4375 all= {'strict': 225, 'invalid': 175}
+mkqa qwen native zh_cn N= 400 strict= 0.505 recovered= 0.06 invalid= 0.435 all= {'strict': 202, 'invalid': 174, 'recovered': 24}
+qald10 mistral english de N= 95 strict= 1.0 recovered= 0.0 invalid= 0.0 all= {'strict': 95}
+qald10 mistral english en N= 95 strict= 0.9895 recovered= 0.0 invalid= 0.0105 all= {'strict': 94, 'invalid': 1}
+qald10 mistral english ru N= 95 strict= 0.9789 recovered= 0.0 invalid= 0.0211 all= {'strict': 93, 'invalid': 2}
+qald10 mistral english zh_cn N= 95 strict= 0.9789 recovered= 0.0 invalid= 0.0211 all= {'strict': 93, 'invalid': 2}
+qald10 mistral native de N= 95 strict= 0.9789 recovered= 0.0 invalid= 0.0211 all= {'strict': 93, 'invalid': 2}
+qald10 mistral native en N= 95 strict= 1.0 recovered= 0.0 invalid= 0.0 all= {'strict': 95}
+qald10 mistral native ru N= 95 strict= 0.9684 recovered= 0.0105 invalid= 0.0211 all= {'strict': 92, 'recovered': 1, 'invalid': 2}
+qald10 mistral native zh_cn N= 95 strict= 0.8421 recovered= 0.1158 invalid= 0.0421 all= {'strict': 80, 'invalid': 4, 'recovered': 11}
+qald10 qwen english de N= 95 strict= 1.0 recovered= 0.0 invalid= 0.0 all= {'strict': 95}
+qald10 qwen english en N= 95 strict= 1.0 recovered= 0.0 invalid= 0.0 all= {'strict': 95}
+qald10 qwen english ru N= 95 strict= 0.9368 recovered= 0.0 invalid= 0.0632 all= {'strict': 89, 'invalid': 6}
+qald10 qwen english zh_cn N= 95 strict= 1.0 recovered= 0.0 invalid= 0.0 all= {'strict': 95}
+qald10 qwen native de N= 95 strict= 0.9684 recovered= 0.0 invalid= 0.0316 all= {'strict': 92, 'invalid': 3}
+qald10 qwen native en N= 95 strict= 1.0 recovered= 0.0 invalid= 0.0 all= {'strict': 95}
+qald10 qwen native ru N= 95 strict= 1.0 recovered= 0.0 invalid= 0.0 all= {'strict': 95}
+qald10 qwen native zh_cn N= 95 strict= 0.9474 recovered= 0.0 invalid= 0.0526 all= {'strict': 90, 'invalid': 5}
+
+==============================================================================================================
+04. SCORING ARTIFACTS
+==============================================================================================================
+mkqa mistral english de false-zero candidates=10/400 rate=2.50%
+mkqa mistral english en false-zero candidates=5/400 rate=1.25%
+mkqa mistral english ru false-zero candidates=19/400 rate=4.75%
+mkqa mistral english zh_cn false-zero candidates=10/400 rate=2.50%
+mkqa mistral native de false-zero candidates=5/400 rate=1.25%
+mkqa mistral native en false-zero candidates=3/400 rate=0.75%
+mkqa mistral native ru false-zero candidates=1/400 rate=0.25%
+mkqa mistral native zh_cn false-zero candidates=21/400 rate=5.25%
+mkqa qwen english de false-zero candidates=3/400 rate=0.75%
+mkqa qwen english en false-zero candidates=0/400 rate=0.00%
+mkqa qwen english ru false-zero candidates=19/400 rate=4.75%
+mkqa qwen english zh_cn false-zero candidates=38/400 rate=9.50%
+mkqa qwen native de false-zero candidates=1/400 rate=0.25%
+mkqa qwen native en false-zero candidates=0/400 rate=0.00%
+mkqa qwen native ru false-zero candidates=5/400 rate=1.25%
+mkqa qwen native zh_cn false-zero candidates=18/400 rate=4.50%
+qald10 mistral english de false-zero candidates=12/95 rate=12.63%
+qald10 mistral english en false-zero candidates=0/95 rate=0.00%
+qald10 mistral english ru false-zero candidates=15/95 rate=15.79%
+qald10 mistral english zh_cn false-zero candidates=6/95 rate=6.32%
+qald10 mistral native de false-zero candidates=12/95 rate=12.63%
+qald10 mistral native en false-zero candidates=0/95 rate=0.00%
+qald10 mistral native ru false-zero candidates=0/95 rate=0.00%
+qald10 mistral native zh_cn false-zero candidates=3/95 rate=3.16%
+qald10 qwen english de false-zero candidates=10/95 rate=10.53%
+qald10 qwen english en false-zero candidates=1/95 rate=1.05%
+qald10 qwen english ru false-zero candidates=20/95 rate=21.05%
+qald10 qwen english zh_cn false-zero candidates=49/95 rate=51.58%
+qald10 qwen native de false-zero candidates=5/95 rate=5.26%
+qald10 qwen native en false-zero candidates=0/95 rate=0.00%
+qald10 qwen native ru false-zero candidates=0/95 rate=0.00%
+qald10 qwen native zh_cn false-zero candidates=0/95 rate=0.00%
+
+==============================================================================================================
+05. CROSS-LINGUAL ORACLE COVERAGE
+==============================================================================================================
+mkqa mistral english N=400 EN=0.3975 Union=0.4675 Gain=+0.0700 Improved=7.00%
+mkqa mistral native N=400 EN=0.4025 Union=0.4625 Gain=+0.0600 Improved=6.00%
+mkqa qwen english N=400 EN=0.2325 Union=0.3475 Gain=+0.1150 Improved=11.50%
+mkqa qwen native N=400 EN=0.2225 Union=0.2925 Gain=+0.0700 Improved=7.00%
+qald10 mistral english N=95 EN=0.5730 Union=0.6265 Gain=+0.0535 Improved=12.63%
+qald10 mistral native N=95 EN=0.5737 Union=0.6323 Gain=+0.0586 Improved=13.68%
+qald10 qwen english N=95 EN=0.4648 Union=0.5834 Gain=+0.1186 Improved=30.53%
+qald10 qwen native N=95 EN=0.4511 Union=0.5545 Gain=+0.1034 Improved=23.16%
+
+==============================================================================================================
+06. EQUAL-BUDGET ORACLE COVERAGE: K=2,3,4
+==============================================================================================================
+mkqa mistral english 2 Nq=80 Mono=0.4200 Multi=0.4267 Delta=+0.0067 CI95=[-0.0158,+0.0321] Win=8.8% Tie=83.8% Loss=7.5%
+mkqa mistral english 3 Nq=80 Mono=0.4275 Multi=0.4492 Delta=+0.0217 CI95=[-0.0133,+0.0642] Win=8.8% Tie=83.8% Loss=7.5%
+mkqa mistral english 4 Nq=80 Mono=0.4325 Multi=0.4675 Delta=+0.0350 CI95=[-0.0100,+0.0875] Win=8.8% Tie=85.0% Loss=6.2%
+mkqa mistral native 2 Nq=80 Mono=0.4263 Multi=0.4267 Delta=+0.0004 CI95=[-0.0258,+0.0296] Win=8.8% Tie=81.2% Loss=10.0%
+mkqa mistral native 3 Nq=80 Mono=0.4375 Multi=0.4467 Delta=+0.0092 CI95=[-0.0337,+0.0567] Win=8.8% Tie=81.2% Loss=10.0%
+mkqa mistral native 4 Nq=80 Mono=0.4450 Multi=0.4625 Delta=+0.0175 CI95=[-0.0375,+0.0800] Win=8.8% Tie=81.2% Loss=10.0%
+mkqa qwen english 2 Nq=80 Mono=0.2525 Multi=0.2817 Delta=+0.0292 CI95=[+0.0029,+0.0596] Win=12.5% Tie=81.2% Loss=6.2%
+mkqa qwen english 3 Nq=80 Mono=0.2662 Multi=0.3200 Delta=+0.0537 CI95=[+0.0083,+0.1054] Win=12.5% Tie=81.2% Loss=6.2%
+mkqa qwen english 4 Nq=80 Mono=0.2775 Multi=0.3475 Delta=+0.0700 CI95=[+0.0125,+0.1350] Win=11.2% Tie=83.8% Loss=5.0%
+mkqa qwen native 2 Nq=80 Mono=0.2387 Multi=0.2458 Delta=+0.0071 CI95=[-0.0137,+0.0300] Win=8.8% Tie=83.8% Loss=7.5%
+mkqa qwen native 3 Nq=80 Mono=0.2437 Multi=0.2692 Delta=+0.0254 CI95=[-0.0121,+0.0683] Win=8.8% Tie=83.8% Loss=7.5%
+mkqa qwen native 4 Nq=80 Mono=0.2475 Multi=0.2925 Delta=+0.0450 CI95=[-0.0100,+0.1100] Win=8.8% Tie=85.0% Loss=6.2%
+qald10 mistral english 2 Nq=19 Mono=0.5960 Multi=0.5912 Delta=-0.0048 CI95=[-0.0356,+0.0240] Win=15.8% Tie=68.4% Loss=15.8%
+qald10 mistral english 3 Nq=19 Mono=0.6049 Multi=0.6090 Delta=+0.0041 CI95=[-0.0367,+0.0540] Win=15.8% Tie=63.2% Loss=21.1%
+qald10 mistral english 4 Nq=19 Mono=0.6112 Multi=0.6265 Delta=+0.0152 CI95=[-0.0337,+0.0840] Win=15.8% Tie=68.4% Loss=15.8%
+qald10 mistral native 2 Nq=19 Mono=0.5947 Multi=0.5939 Delta=-0.0008 CI95=[-0.0291,+0.0267] Win=15.8% Tie=73.7% Loss=10.5%
+qald10 mistral native 3 Nq=19 Mono=0.6018 Multi=0.6135 Delta=+0.0117 CI95=[-0.0246,+0.0596] Win=15.8% Tie=73.7% Loss=10.5%
+qald10 mistral native 4 Nq=19 Mono=0.6070 Multi=0.6323 Delta=+0.0253 CI95=[-0.0196,+0.0937] Win=15.8% Tie=73.7% Loss=10.5%
+qald10 qwen english 2 Nq=19 Mono=0.5174 Multi=0.5232 Delta=+0.0058 CI95=[-0.0409,+0.0583] Win=26.3% Tie=52.6% Loss=21.1%
+qald10 qwen english 3 Nq=19 Mono=0.5474 Multi=0.5621 Delta=+0.0146 CI95=[-0.0477,+0.0874] Win=26.3% Tie=52.6% Loss=21.1%
+qald10 qwen english 4 Nq=19 Mono=0.5729 Multi=0.5834 Delta=+0.0106 CI95=[-0.0561,+0.0825] Win=21.1% Tie=63.2% Loss=15.8%
+qald10 qwen native 2 Nq=19 Mono=0.4883 Multi=0.5027 Delta=+0.0144 CI95=[-0.0448,+0.0875] Win=26.3% Tie=47.4% Loss=26.3%
+qald10 qwen native 3 Nq=19 Mono=0.4997 Multi=0.5369 Delta=+0.0372 CI95=[-0.0541,+0.1503] Win=26.3% Tie=47.4% Loss=26.3%
+qald10 qwen native 4 Nq=19 Mono=0.5044 Multi=0.5545 Delta=+0.0501 CI95=[-0.0555,+0.1834] Win=26.3% Tie=52.6% Loss=21.1%
+
+==============================================================================================================
+07. UNIQUE CORRECT KNOWLEDGE BY LANGUAGE
+==============================================================================================================
+mkqa mistral english de N=400 UniqueFacts=13 UniqueRate=3.25%
+mkqa mistral english en N=400 UniqueFacts=45 UniqueRate=11.25%
+mkqa mistral english ru N=400 UniqueFacts=4 UniqueRate=1.00%
+mkqa mistral english zh_cn N=400 UniqueFacts=5 UniqueRate=1.25%
+mkqa mistral native de N=400 UniqueFacts=16 UniqueRate=4.00%
+mkqa mistral native en N=400 UniqueFacts=78 UniqueRate=19.50%
+mkqa mistral native ru N=400 UniqueFacts=2 UniqueRate=0.50%
+mkqa mistral native zh_cn N=400 UniqueFacts=1 UniqueRate=0.25%
+mkqa qwen english de N=400 UniqueFacts=7 UniqueRate=1.75%
+mkqa qwen english en N=400 UniqueFacts=12 UniqueRate=3.00%
+mkqa qwen english ru N=400 UniqueFacts=9 UniqueRate=2.25%
+mkqa qwen english zh_cn N=400 UniqueFacts=17 UniqueRate=4.25%
+mkqa qwen native de N=400 UniqueFacts=16 UniqueRate=4.00%
+mkqa qwen native en N=400 UniqueFacts=29 UniqueRate=7.25%
+mkqa qwen native ru N=400 UniqueFacts=5 UniqueRate=1.25%
+mkqa qwen native zh_cn N=400 UniqueFacts=7 UniqueRate=1.75%
+qald10 mistral english de N=95 UniqueFacts=11 UniqueRate=7.37%
+qald10 mistral english en N=95 UniqueFacts=27 UniqueRate=17.89%
+qald10 mistral english ru N=95 UniqueFacts=5 UniqueRate=4.21%
+qald10 mistral english zh_cn N=95 UniqueFacts=0 UniqueRate=0.00%
+qald10 mistral native de N=95 UniqueFacts=13 UniqueRate=9.47%
+qald10 mistral native en N=95 UniqueFacts=42 UniqueRate=27.37%
+qald10 mistral native ru N=95 UniqueFacts=1 UniqueRate=1.05%
+qald10 mistral native zh_cn N=95 UniqueFacts=1 UniqueRate=1.05%
+qald10 qwen english de N=95 UniqueFacts=14 UniqueRate=12.63%
+qald10 qwen english en N=95 UniqueFacts=30 UniqueRate=15.79%
+qald10 qwen english ru N=95 UniqueFacts=0 UniqueRate=0.00%
+qald10 qwen english zh_cn N=95 UniqueFacts=7 UniqueRate=7.37%
+qald10 qwen native de N=95 UniqueFacts=11 UniqueRate=9.47%
+qald10 qwen native en N=95 UniqueFacts=36 UniqueRate=21.05%
+qald10 qwen native ru N=95 UniqueFacts=2 UniqueRate=2.11%
+qald10 qwen native zh_cn N=95 UniqueFacts=6 UniqueRate=6.32%
+
+==============================================================================================================
+08. CONSENSUS KNOWLEDGE LOSS
+==============================================================================================================
+mkqa mistral english N=400 Union=0.4675 Majority=0.1650 Intersection=0.0750 MajorityLoss=0.3025 AnyLossRate=30.25%
+mkqa mistral native N=400 Union=0.4625 Majority=0.0425 Intersection=0.0125 MajorityLoss=0.4200 AnyLossRate=42.00%
+mkqa qwen english N=400 Union=0.3475 Majority=0.1150 Intersection=0.0475 MajorityLoss=0.2325 AnyLossRate=23.25%
+mkqa qwen native N=400 Union=0.2925 Majority=0.0475 Intersection=0.0325 MajorityLoss=0.2450 AnyLossRate=24.50%
+qald10 mistral english N=95 Union=0.6265 Majority=0.2474 Intersection=0.0596 MajorityLoss=0.3791 AnyLossRate=61.05%
+qald10 mistral native N=95 Union=0.6323 Majority=0.1221 Intersection=0.0211 MajorityLoss=0.5102 AnyLossRate=72.63%
+qald10 qwen english N=95 Union=0.5834 Majority=0.2209 Intersection=0.0574 MajorityLoss=0.3625 AnyLossRate=62.11%
+qald10 qwen native N=95 Union=0.5545 Majority=0.1929 Intersection=0.0554 MajorityLoss=0.3617 AnyLossRate=60.00%
+
+==============================================================================================================
+09. PAIRWISE CORRECT-FACT AGREEMENT
+==============================================================================================================
+mkqa mistral english de en N=400 JaccardNonempty=0.4655 BothEmpty=56.50% DifferentFacts=23.25%
+mkqa mistral english de ru N=400 JaccardNonempty=0.4394 BothEmpty=67.00% DifferentFacts=18.50%
+mkqa mistral english de zh_cn N=400 JaccardNonempty=0.2821 BothEmpty=70.75% DifferentFacts=21.00%
+mkqa mistral english en ru N=400 JaccardNonempty=0.4970 BothEmpty=57.75% DifferentFacts=21.25%
+mkqa mistral english en zh_cn N=400 JaccardNonempty=0.2604 BothEmpty=57.75% DifferentFacts=31.25%
+mkqa mistral english ru zh_cn N=400 JaccardNonempty=0.3962 BothEmpty=73.50% DifferentFacts=16.00%
+mkqa mistral native de en N=400 JaccardNonempty=0.3462 BothEmpty=54.50% DifferentFacts=29.75%
+mkqa mistral native de ru N=400 JaccardNonempty=0.1212 BothEmpty=75.25% DifferentFacts=21.75%
+mkqa mistral native de zh_cn N=400 JaccardNonempty=0.1630 BothEmpty=77.00% DifferentFacts=19.25%
+mkqa mistral native en ru N=400 JaccardNonempty=0.1534 BothEmpty=59.25% DifferentFacts=34.50%
+mkqa mistral native en zh_cn N=400 JaccardNonempty=0.1018 BothEmpty=58.25% DifferentFacts=37.50%
+mkqa mistral native ru zh_cn N=400 JaccardNonempty=0.1111 BothEmpty=88.75% DifferentFacts=10.00%
+mkqa qwen english de en N=400 JaccardNonempty=0.4234 BothEmpty=72.25% DifferentFacts=16.00%
+mkqa qwen english de ru N=400 JaccardNonempty=0.4512 BothEmpty=79.50% DifferentFacts=11.25%
+mkqa qwen english de zh_cn N=400 JaccardNonempty=0.2797 BothEmpty=70.50% DifferentFacts=21.25%
+mkqa qwen english en ru N=400 JaccardNonempty=0.3364 BothEmpty=72.50% DifferentFacts=18.25%
+mkqa qwen english en zh_cn N=400 JaccardNonempty=0.5299 BothEmpty=70.75% DifferentFacts=13.75%
+mkqa qwen english ru zh_cn N=400 JaccardNonempty=0.2389 BothEmpty=71.75% DifferentFacts=21.50%
+mkqa qwen native de en N=400 JaccardNonempty=0.3714 BothEmpty=73.75% DifferentFacts=16.50%
+mkqa qwen native de ru N=400 JaccardNonempty=0.2295 BothEmpty=84.75% DifferentFacts=11.75%
+mkqa qwen native de zh_cn N=400 JaccardNonempty=0.2195 BothEmpty=79.50% DifferentFacts=16.00%
+mkqa qwen native en ru N=400 JaccardNonempty=0.1596 BothEmpty=76.50% DifferentFacts=19.75%
+mkqa qwen native en zh_cn N=400 JaccardNonempty=0.3958 BothEmpty=76.00% DifferentFacts=14.50%
+mkqa qwen native ru zh_cn N=400 JaccardNonempty=0.2500 BothEmpty=87.00% DifferentFacts=9.75%
+qald10 mistral english de en N=95 JaccardNonempty=0.7005 BothEmpty=23.16% DifferentFacts=33.68%
+qald10 mistral english de ru N=95 JaccardNonempty=0.3503 BothEmpty=27.37% DifferentFacts=55.79%
+qald10 mistral english de zh_cn N=95 JaccardNonempty=0.1686 BothEmpty=30.53% DifferentFacts=57.89%
+qald10 mistral english en ru N=95 JaccardNonempty=0.3797 BothEmpty=25.26% DifferentFacts=55.79%
+qald10 mistral english en zh_cn N=95 JaccardNonempty=0.1952 BothEmpty=26.32% DifferentFacts=62.11%
+qald10 mistral english ru zh_cn N=95 JaccardNonempty=0.2778 BothEmpty=58.95% DifferentFacts=33.68%
+qald10 mistral native de en N=95 JaccardNonempty=0.6317 BothEmpty=22.11% DifferentFacts=42.11%
+qald10 mistral native de ru N=95 JaccardNonempty=0.1967 BothEmpty=29.47% DifferentFacts=65.26%
+qald10 mistral native de zh_cn N=95 JaccardNonempty=0.0889 BothEmpty=30.53% DifferentFacts=65.26%
+qald10 mistral native en ru N=95 JaccardNonempty=0.2016 BothEmpty=26.32% DifferentFacts=65.26%
+qald10 mistral native en zh_cn N=95 JaccardNonempty=0.0841 BothEmpty=26.32% DifferentFacts=70.53%
+qald10 mistral native ru zh_cn N=95 JaccardNonempty=0.1124 BothEmpty=73.68% DifferentFacts=26.32%
+qald10 qwen english de en N=95 JaccardNonempty=0.6824 BothEmpty=26.32% DifferentFacts=31.58%
+qald10 qwen english de ru N=95 JaccardNonempty=0.1698 BothEmpty=33.68% DifferentFacts=60.00%
+qald10 qwen english de zh_cn N=95 JaccardNonempty=0.4915 BothEmpty=29.47% DifferentFacts=49.47%
+qald10 qwen english en ru N=95 JaccardNonempty=0.1706 BothEmpty=25.26% DifferentFacts=66.32%
+qald10 qwen english en zh_cn N=95 JaccardNonempty=0.4188 BothEmpty=17.89% DifferentFacts=57.89%
+qald10 qwen english ru zh_cn N=95 JaccardNonempty=0.3138 BothEmpty=43.16% DifferentFacts=44.21%
+qald10 qwen native de en N=95 JaccardNonempty=0.6056 BothEmpty=27.37% DifferentFacts=35.79%
+qald10 qwen native de ru N=95 JaccardNonempty=0.1601 BothEmpty=36.84% DifferentFacts=57.89%
+qald10 qwen native de zh_cn N=95 JaccardNonempty=0.5042 BothEmpty=33.68% DifferentFacts=40.00%
+qald10 qwen native en ru N=95 JaccardNonempty=0.1748 BothEmpty=26.32% DifferentFacts=65.26%
+qald10 qwen native en zh_cn N=95 JaccardNonempty=0.4117 BothEmpty=18.95% DifferentFacts=54.74%
+qald10 qwen native ru zh_cn N=95 JaccardNonempty=0.3583 BothEmpty=48.42% DifferentFacts=37.89%
+
+==============================================================================================================
+10. EXAMPLES OF SCORING DISAGREEMENT
+==============================================================================================================
+------------------------------------------------------------------------------------------
+mkqa mistral native zh_cn mkqa:-1096801418238104077
+PRED: ["One World Trade Center"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english ru mkqa:-1623829653595228960
+PRED: ["Китай"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral native zh_cn mkqa:-4680522615475084965
+PRED: ["Emmet Brickowski"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english ru mkqa:-7552234565941237367
+PRED: ["Франция"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral native zh_cn mkqa:-8201217995147652681
+PRED: ["Cristiano Ronaldo"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english de mkqa:2458684640812806860
+PRED: ["God Save the King"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english en mkqa:2458684640812806860
+PRED: ["God Save the King"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english ru mkqa:2458684640812806860
+PRED: ["God Save the King"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english zh_cn mkqa:2458684640812806860
+PRED: ["God Save the King"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral native zh_cn mkqa:3951927144268392880
+PRED: ["Gene Kelly"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral native zh_cn mkqa:5212701045922781671
+PRED: ["JOSEPH McCarthy"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english de mkqa:531920013532529375
+PRED: ["Hank Williams Sr."]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english ru mkqa:531920013532529375
+PRED: ["Hank Williams Sr."]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english zh_cn mkqa:531920013532529375
+PRED: ["Hank Williams Sr."]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral native zh_cn mkqa:6541487939263198624
+PRED: ["Pink Floyd"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english ru mkqa:7541606125795867997
+PRED: ["Мизорам"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa mistral english ru mkqa:9014744567828387100
+PRED: ["Таэквондо"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+qald10 mistral english ru qald:192
+PRED: ["Черный", "красный", "золотой"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa qwen native ru mkqa:-1096801418238104077
+PRED: ["One World Trade Center"]
+STRICT: 0.0
+RELAXED: 1.0
+------------------------------------------------------------------------------------------
+mkqa qwen native zh_cn mkqa:-1096801418238104077
+PRED: ["One World Trade Center"]
+STRICT: 0.0
+RELAXED: 1.0
+
+==============================================================================================================
+ANALYSIS COMPLETE
+==============================================================================================================
+Analyzed test generations: 7920
+Scoring errors: Counter()

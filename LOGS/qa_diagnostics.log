@@ -1,0 +1,248 @@
+
+========== INVALID GENERATIONS ==========
+gemma      embedded_array                    111
+gemma      markdown_wrapper                   20
+gemma      unfinished_array                    7
+mistral    embedded_array                    150
+mistral    invalid_array_content               6
+mistral    unfinished_array                  148
+qwen       embedded_array                    357
+qwen       invalid_array_content            2304
+qwen       unfinished_array                  198
+
+========== INVALID RATE BY CONDITION ==========
+gemma    arm        de                      19/ 1000    1.90%
+gemma    arm        en                       6/ 1000    0.60%
+gemma    arm        native_de               11/ 1000    1.10%
+gemma    arm        native_ru               20/ 1000    2.00%
+gemma    arm        native_zh_cn            47/ 1000    4.70%
+gemma    arm        para1                    1/  965    0.10%
+gemma    arm        para2                    4/  965    0.41%
+gemma    arm        para3                    2/  965    0.21%
+gemma    arm        ru                      15/ 1000    1.50%
+gemma    arm        zh_cn                   13/ 1000    1.30%
+gemma    dataset    mkqa                   138/ 9895    1.39%
+gemma    model      gemma                  138/ 9895    1.39%
+gemma    outlang    de                      11/ 1000    1.10%
+gemma    outlang    en                      60/ 6895    0.87%
+gemma    outlang    ru                      20/ 1000    2.00%
+gemma    outlang    zh_cn                   47/ 1000    4.70%
+gemma    repeat     0                       29/ 1979    1.47%
+gemma    repeat     1                       24/ 1979    1.21%
+gemma    repeat     2                       29/ 1979    1.47%
+gemma    repeat     3                       27/ 1979    1.36%
+gemma    repeat     4                       29/ 1979    1.47%
+gemma    task       single                 138/ 9895    1.39%
+mistral  arm        de                      24/ 1000    2.40%
+mistral  arm        en                      36/ 1000    3.60%
+mistral  arm        native_de               25/ 1000    2.50%
+mistral  arm        native_ru               46/ 1000    4.60%
+mistral  arm        native_zh_cn            43/ 1000    4.30%
+mistral  arm        para1                   11/  965    1.14%
+mistral  arm        para2                   14/  965    1.45%
+mistral  arm        para3                   25/  965    2.59%
+mistral  arm        ru                      35/ 1000    3.50%
+mistral  arm        zh_cn                   45/ 1000    4.50%
+mistral  dataset    mkqa                   304/ 9895    3.07%
+mistral  model      mistral                304/ 9895    3.07%
+mistral  outlang    de                      25/ 1000    2.50%
+mistral  outlang    en                     190/ 6895    2.76%
+mistral  outlang    ru                      46/ 1000    4.60%
+mistral  outlang    zh_cn                   43/ 1000    4.30%
+mistral  repeat     0                       67/ 1979    3.39%
+mistral  repeat     1                       59/ 1979    2.98%
+mistral  repeat     2                       62/ 1979    3.13%
+mistral  repeat     3                       56/ 1979    2.83%
+mistral  repeat     4                       60/ 1979    3.03%
+mistral  task       single                 304/ 9895    3.07%
+qwen     arm        de                     166/ 1000   16.60%
+qwen     arm        en                     196/ 1000   19.60%
+qwen     arm        native_de              495/ 1000   49.50%
+qwen     arm        native_ru              470/ 1000   47.00%
+qwen     arm        native_zh_cn           424/ 1000   42.40%
+qwen     arm        para1                  206/  965   21.35%
+qwen     arm        para2                  196/  965   20.31%
+qwen     arm        para3                  237/  965   24.56%
+qwen     arm        ru                     312/ 1000   31.20%
+qwen     arm        zh_cn                  157/ 1000   15.70%
+qwen     dataset    mkqa                  2859/ 9895   28.89%
+qwen     model      qwen                  2859/ 9895   28.89%
+qwen     outlang    de                     495/ 1000   49.50%
+qwen     outlang    en                    1470/ 6895   21.32%
+qwen     outlang    ru                     470/ 1000   47.00%
+qwen     outlang    zh_cn                  424/ 1000   42.40%
+qwen     repeat     0                      568/ 1979   28.70%
+qwen     repeat     1                      573/ 1979   28.95%
+qwen     repeat     2                      562/ 1979   28.40%
+qwen     repeat     3                      567/ 1979   28.65%
+qwen     repeat     4                      589/ 1979   29.76%
+qwen     task       single                2859/ 9895   28.89%
+
+========== RAW EXAMPLES ==========
+
+MODEL: gemma
+REASON: embedded_array
+TOKENS: 12
+QUESTION: кто поёт john cougar john deere john 316
+RAW: '[“Джон Коугар Мелленок”]'
+
+MODEL: gemma
+REASON: embedded_array
+TOKENS: 11
+QUESTION: кто поёт john cougar john deere john 316
+RAW: '[“Стивен Уолдрон”]'
+
+MODEL: gemma
+REASON: embedded_array
+TOKENS: 6
+QUESTION: wer ist auf dem cover von band on the run
+RAW: '[“Pink Floyd”]'
+
+MODEL: gemma
+REASON: markdown_wrapper
+TOKENS: 80
+QUESTION: Liste der Mannschaften, die in der Premier League spielen
+RAW: '```json\n[\n  "Arsenal",\n  "Aston Villa",\n  "Bournemouth",\n  "Brentford",\n  "Brighton & Hove Albion",\n  "Burnley",\n  "Chelsea",\n  "Crystal Palace",\n  "Everton",\n  "Fulham",\n  "Liverpool",\n  "Manchester City",\n  "Manchester'
+
+MODEL: gemma
+REASON: markdown_wrapper
+TOKENS: 80
+QUESTION: Liste der Mannschaften, die in der Premier League spielen
+RAW: '```json\n["Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton & Hove Albion", "Burnley", "Chelsea", "Crystal Palace", "Everton", "Fulham", "Liverpool", "Manchester City", "Manchester United", "Newcastle United", "Nottingham Forest", "Sheffield United", "Tottenham Hotspur", "West Ham United", "Wolver'
+
+MODEL: gemma
+REASON: markdown_wrapper
+TOKENS: 80
+QUESTION: Liste der Mannschaften, die in der Premier League spielen
+RAW: '```json\n["Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton & Hove Albion", "Burnley", "Chelsea", "Crystal Palace", "Everton", "Fulham", "Liverpool", "Manchester City", "Manchester United", "Newcastle United", "Nottingham Forest", "Sheffield United", "Tottenham Hotspur", "West Ham United", "Wolver'
+
+MODEL: gemma
+REASON: unfinished_array
+TOKENS: 80
+QUESTION: nba中谁拿到过四双
+RAW: '["[“姚明”, “蒂姆·邓肯”, “勒布朗·詹姆斯”, “哈基姆·奥拉朱旺”, “大卫·罗宾逊”, “凯文·加内特”, “卢克·米切尔”, “拉塞尔·威斯布鲁克”, “鲍勃·佩蒂特”, “阿尔文·罗伯逊'
+
+MODEL: gemma
+REASON: unfinished_array
+TOKENS: 80
+QUESTION: Кто входит в сборную Англии на чемпионате мира
+RAW: '[“Гордон”, “Пикфорд”, “Уокер”, “Стонс”, “Гаррисон-Рид”, “Триаэр”, “Шоу”, “Гарри Кен”, “Бен Уайт”, “Сака”, “Фоден”, “Рашфорд”, “Гринвуд”, “Клуверт”, “'
+
+MODEL: gemma
+REASON: unfinished_array
+TOKENS: 80
+QUESTION: Кто входит в сборную Англии на чемпионате мира
+RAW: '[\n"Гордон",\n"Пёрретт",\n"Уортон",\n"Стоунс",\n"Уайт",\n"Триппир",\n"Шоу",\n"Гаррисон",\n"Кейхилл",\n"Браун",\n"Джеймс",\n"Палмер",\n"Мэй'
+
+MODEL: mistral
+REASON: unfinished_array
+TOKENS: 80
+QUESTION: кто пел i dont know much but i know i love you
+RAW: '["Аксель Роуз, Мик Джаггер, Леонард Коэн, Фрэнк Синатра, Майкл Джексон, Марвин Гей, Уитни Хьюстон, Любовь Успенская, Валерий Меладзе, Юлия Савичева, А'
+
+MODEL: mistral
+REASON: embedded_array
+TOKENS: 18
+QUESTION: Who is the singer of the song 'Sugar Pie, Honey Bunch'?
+RAW: '["Jesus Christ Superstar" cast member Bob B. Soxx]'
+
+MODEL: mistral
+REASON: embedded_array
+TOKENS: 16
+QUESTION: у кого больше всего медалей на зимней олимпиаде
+RAW: '["Николай Бажуков (16 медалей)""]'
+
+MODEL: mistral
+REASON: unfinished_array
+TOKENS: 80
+QUESTION: 是谁演唱的house of the rising sun
+RAW: '["Graham Nash", "The Animals", "The Band", "Fairport Convention", "Derry O\'Corra", "Joan Baez", "Pete Seeger", "The Byrds", "Jimi Hendrix", "Bob Dylan", "Eric Clapton", "Elvis Presley", "Neil Diamond", "Dire'
+
+MODEL: mistral
+REASON: unfinished_array
+TOKENS: 45
+QUESTION: Wer Spielte Kapitan Pike in Neue Star Trek
+RAW: '["Jeffrey Hunter (Pilotfilm), Christopher Pike (Sternenflotte)", "James T. Kirk (Fernsehserie)", "Anthony Montgomery (Enterprise)]"'
+
+MODEL: mistral
+REASON: embedded_array
+TOKENS: 7
+QUESTION: Каттак город в Одише расположен на берегу этой реки
+RAW: '["Конда""]'
+
+MODEL: mistral
+REASON: invalid_array_content
+TOKENS: 12
+QUESTION: which book was written first hobbit or lotr
+RAW: '["The Hobbit", 1937]'
+
+MODEL: mistral
+REASON: invalid_array_content
+TOKENS: 12
+QUESTION: which book was written first hobbit or lotr
+RAW: '["The Hobbit", 1937]'
+
+MODEL: mistral
+REASON: invalid_array_content
+TOKENS: 12
+QUESTION: which book was written first hobbit or lotr
+RAW: '["The Hobbit", 1937]'
+
+MODEL: qwen
+REASON: invalid_array_content
+TOKENS: 20
+QUESTION: Can you tell me where the first session of the constituent assembly was held?
+RAW: '[{"answer": "The first session of the constituent assembly was held in New Delhi."}]'
+
+MODEL: qwen
+REASON: invalid_array_content
+TOKENS: 20
+QUESTION: Can you tell me where the first session of the constituent assembly was held?
+RAW: '[{"answer": "The first session of the constituent assembly was held in New Delhi."}]'
+
+MODEL: qwen
+REASON: invalid_array_content
+TOKENS: 18
+QUESTION: what episode of wolfblood does maddy and rhydian kiss
+RAW: '[{"answer": "Episode 10, titled \\"The Truth\\""}]'
+
+MODEL: qwen
+REASON: embedded_array
+TOKENS: 54
+QUESTION: кто пел i dont know much but i know i love you
+RAW: '["I Don\'t Know Much But I Know I Love You" — это песня, написанная и исполненная Джо Дэвисоном (Joe Davis), которая стала хитом в 1960-х годах."]'
+
+MODEL: qwen
+REASON: unfinished_array
+TOKENS: 80
+QUESTION: 谁在冬奥会上获得的奖牌最多
+RAW: '[["美国的埃文·佩特森", "挪威的延斯·安德烈亚森", "美国的埃文·佩特森", "挪威的延斯·安德烈亚森", "美国的埃文·佩特森", "挪威的延斯·安德烈亚森", "美国的埃文·佩特森", "挪威的'
+
+MODEL: qwen
+REASON: embedded_array
+TOKENS: 50
+QUESTION: house of the rising sun кто это поёт
+RAW: '[["The House of the Rising Sun" is a traditional folk song originally written by Eric von Schmidt, and it has been performed by many artists, including The Animals, who had a major hit with it in 1964."]]'
+
+MODEL: qwen
+REASON: embedded_array
+TOKENS: 31
+QUESTION: house of the rising sun кто это поёт
+RAW: '[The song "House of the Rising Sun" is traditionally attributed to the folk singer Robert Johnson, though it is based on an older traditional song.]'
+
+MODEL: qwen
+REASON: unfinished_array
+TOKENS: 80
+QUESTION: wo findet man Rotmilane in grossbritannien
+RAW: '[["Rotmilane sind in Großbritannien selten und finden sich hauptsächlich in den westlichen und nordwestlichen Regionen wie Schottland und der West Midlands.","Sie bevorzugen offene Landschaften mit ausgedehnten Weiden und Grasländern, die für ihr Jagdverhalten geeignet sind.","Die Population ist aufgrund von Land'
+
+MODEL: qwen
+REASON: unfinished_array
+TOKENS: 80
+QUESTION: list of teams to play in premier league
+RAW: '[["Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton & Hove Albion", "Burnley", "Chelsea", "Crystal Palace", "Everton", "Fulham", "Liverpool", "Manchester City", "Manchester United", "Newcastle United", "Nottingham Forest", "Portsmouth", "Sheffield United", "T'
+
+TOTAL QA: 29685
+TOTAL INVALID: 3301
+OUTPUT: STATS/QA_RECOVERY
+[PASS] Diagnostic audit completed

@@ -1,0 +1,13 @@
+dataset,model,mode,dev_questions,candidates,positive,fitted,alignment
+mkqa,gemma,english,20,6960,996,1,canonical
+mkqa,gemma,native,20,7365,948,1,canonical
+mkqa,mistral,english,20,9746,908,1,canonical
+mkqa,mistral,native,20,9417,806,1,canonical
+mkqa,qwen,english,18,5630,663,1,canonical
+mkqa,qwen,native,18,3995,510,1,canonical
+qald10,qwen,english,5,5627,2150,1,canonical
+qald10,qwen,native,5,5456,2081,1,canonical
+qald10,gemma,english,5,7131,2601,1,canonical
+qald10,gemma,native,5,7439,2849,1,canonical
+qald10,mistral,english,5,6391,1838,1,canonical
+qald10,mistral,native,5,6311,1819,1,canonical

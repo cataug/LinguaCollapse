@@ -1,0 +1,8 @@
+# Prefer already installed and working CUDA PyTorch, do not replace it automatically.
+# Compatible model support requires transformers >=4.51 (Gemma3/Qwen3).
+transformers>=4.51,<6
+accelerate>=1.2
+sentencepiece>=0.2
+safetensors>=0.4
+numpy>=1.26
+matplotlib>=3.8

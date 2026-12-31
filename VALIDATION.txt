@@ -1,0 +1,12 @@
+Release validation (synthetic only)
+- python unittest: 7/7 passed (parser, aliases/fact identity, voting,
+  MKQA and QALD schema fixtures, prompt gold isolation, split).
+- Bash launcher syntax checked.
+- CPU end-to-end mock run (three simulated model IDs, 24 questions):
+  interrupted after 101 jobs, resumed to 4,608/4,608 completed, 0 failures.
+  Verified 4,608 unique job IDs and exactly one successful attempt for each.
+  Analysis generated 10,800 ensemble records, all E01–E12 outputs, REPORT.json,
+  PDF/PNG figures. Bootstrap test used 100 replicates; real default 2,000.
+- GPU and external dataset downloads were NOT executed here. The actual
+  models, data adapters and scientific estimates must be checked on the target
+  machine via doctor, smoke and then fast/pilot. No empirical research claims.

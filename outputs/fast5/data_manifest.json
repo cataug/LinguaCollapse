@@ -1,0 +1,37 @@
+{
+  "config_data": {
+    "mkqa": 100,
+    "qald": 30,
+    "languages": [
+      "en",
+      "ru",
+      "zh_cn",
+      "de"
+    ],
+    "seed": 42,
+    "mock": false
+  },
+  "raw_total": {
+    "mkqa": 10000,
+    "qald10": 394
+  },
+  "eligible": {
+    "mkqa": 4560,
+    "qald_before_alias_filter": 37,
+    "qald10": 24
+  },
+  "selected": {
+    "mkqa": 100,
+    "qald10": 24
+  },
+  "sha256": {
+    "mkqa.jsonl.gz": "f77ac6bf6306e98816c5c047880db71a3c67d2f1491b169896d63e9bb14ef3d3",
+    "qald_10.json": "55720cbc9effb250f4b814a9c27ce5f5d61d863d5943bc8aa93773f6f761c6cc",
+    "wikidata_aliases.json": "568dc0436e0fed8edebbaf64d1f6d081f6c5636ade3ec21755f533a7119e4e40"
+  },
+  "sources": {
+    "mkqa": "https://raw.githubusercontent.com/apple/ml-mkqa/main/dataset/mkqa.jsonl.gz",
+    "qald": "https://raw.githubusercontent.com/KGQA/QALD-10/main/data/qald_10/qald_10.json",
+    "aliases": "Wikidata API; snapshot cached locally; date of preparation not graph dump date"
+  }
+}

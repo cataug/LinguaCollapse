@@ -1,0 +1,250 @@
+{
+  "config": {
+    "mkqa": 12,
+    "qald": 6,
+    "languages": [
+      "en",
+      "ru",
+      "zh_cn",
+      "de"
+    ],
+    "prompts": 1,
+    "samples": 2,
+    "modes": [
+      "english",
+      "native"
+    ],
+    "profile": "smoke",
+    "models": [
+      "qwen",
+      "gemma",
+      "mistral"
+    ],
+    "seed": 42,
+    "batch_size": 8,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_context": 2048,
+    "max_new_single": 80,
+    "max_new_multi": 256,
+    "ignore_vram_check": false,
+    "mock": false
+  },
+  "data_sha256": "094b432bceb496fb2367e81096e2271cfc386685125b920de8fdcece0856f1f4",
+  "models": {
+    "qwen": {
+      "path": "/home/tahiti/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+      "files": [
+        [
+          "config.json",
+          728,
+          "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30"
+        ],
+        [
+          "generation_config.json",
+          239,
+          "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+        ],
+        [
+          "model-00001-of-00005.safetensors",
+          3996250744,
+          1783778466946219404
+        ],
+        [
+          "model-00002-of-00005.safetensors",
+          3993160032,
+          1783778488185531149
+        ],
+        [
+          "model-00003-of-00005.safetensors",
+          3959604768,
+          1783778479241400665
+        ],
+        [
+          "model-00004-of-00005.safetensors",
+          3187841392,
+          1783778489800554588
+        ],
+        [
+          "model-00005-of-00005.safetensors",
+          1244659840,
+          1783778199807193522
+        ],
+        [
+          "model.safetensors.index.json",
+          32878,
+          "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+        ],
+        [
+          "tokenizer.json",
+          11422654,
+          "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+        ],
+        [
+          "tokenizer_config.json",
+          9732,
+          "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+        ],
+        [
+          "vocab.json",
+          2776833,
+          "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        ]
+      ],
+      "fingerprint": "a26465f6b0142be4facd15553efd4c3ffc61676eb22d82dfc7385d3fb54472ee"
+    },
+    "gemma": {
+      "path": "/home/tahiti/RIFT/models/Gemma-3-12B-it",
+      "files": [
+        [
+          "added_tokens.json",
+          35,
+          "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946"
+        ],
+        [
+          "chat_template.json",
+          1615,
+          "fe16baf728db49457cde32802cd7efc0ac8a7a9877dbe22fe3322b2d9dc6ccd9"
+        ],
+        [
+          "config.json",
+          916,
+          "39172c4124d3470341bbbb25f2926fd97edf68f0fe3a9fa4cde6acb9b7ed2cc6"
+        ],
+        [
+          "generation_config.json",
+          215,
+          "fd9324becc53c4be610db39e13a613006f09fd6ef71a95fb6320dc33157490a3"
+        ],
+        [
+          "model-00001-of-00005.safetensors",
+          4979902192,
+          1783925660052026213
+        ],
+        [
+          "model-00002-of-00005.safetensors",
+          4931296592,
+          1783925540026260206
+        ],
+        [
+          "model-00003-of-00005.safetensors",
+          4931296656,
+          1783925371277167364
+        ],
+        [
+          "model-00004-of-00005.safetensors",
+          4931296656,
+          1783925644094924825
+        ],
+        [
+          "model-00005-of-00005.safetensors",
+          4601000928,
+          1783925545482295208
+        ],
+        [
+          "model.safetensors.index.json",
+          108605,
+          "788cc42a1a92835df62d9a3791f47105f63504c7c404637a73288e9b11bc7b82"
+        ],
+        [
+          "preprocessor_config.json",
+          570,
+          "f688d6bb20c5017601c4011de7ca656da8485b540b05013efdaf986c0fcc918d"
+        ],
+        [
+          "processor_config.json",
+          70,
+          "3ffd5f11778dc73e2b69b3c00535e4121e1badf7018136263cd17b5b34fbaa53"
+        ],
+        [
+          "special_tokens_map.json",
+          662,
+          "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397"
+        ],
+        [
+          "tokenizer.json",
+          33384568,
+          "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795"
+        ],
+        [
+          "tokenizer.model",
+          4689074,
+          1783924444467348287
+        ],
+        [
+          "tokenizer_config.json",
+          1156999,
+          "bfe25c2735e395407beb78456ea9a6984a1f00d8c16fa04a8b75f2a614cf53e1"
+        ]
+      ],
+      "fingerprint": "bf01987a9d071be934a5cf5bc66cb3f3c597c151541a29c97703b1eaa8820f52"
+    },
+    "mistral": {
+      "path": "/home/tahiti/TimeBound/models/mistralai__Mistral-7B-Instruct-v0.3",
+      "files": [
+        [
+          "config.json",
+          601,
+          "affafc6478ec0fd07a32f0ca57aa2fc57743f4d17d6730f86a96ac24d1507f99"
+        ],
+        [
+          "consolidated.safetensors",
+          14496078512,
+          1783679979274319938
+        ],
+        [
+          "generation_config.json",
+          116,
+          "b4669f1b8f4185324bd9b12a69e85a1ad2289bc48111ef739cfaaea3bba6b0a9"
+        ],
+        [
+          "model-00001-of-00003.safetensors",
+          4949453792,
+          1783679607841396408
+        ],
+        [
+          "model-00002-of-00003.safetensors",
+          4999819336,
+          1783679437883822739
+        ],
+        [
+          "model-00003-of-00003.safetensors",
+          4546807800,
+          1783679432186804267
+        ],
+        [
+          "model.safetensors.index.json",
+          23950,
+          "e489ba553b87cde188d921b1a8283c2e0b9d33d635b88147d96ff0fcd6250016"
+        ],
+        [
+          "params.json",
+          202,
+          "8a64b8657de37af1f828eef1517dc186247938d66e7fea2c78c31d5b9071efe6"
+        ],
+        [
+          "special_tokens_map.json",
+          414,
+          "6fa06efa2785e450051989a6f8fb4416b10149ded485ddd3f127a40734f5cfd0"
+        ],
+        [
+          "tokenizer.json",
+          1961548,
+          "e553af6fff7d7ad76e830608b218c5c0b0822998d5a1a96099a74cd3c1cb1a49"
+        ],
+        [
+          "tokenizer.model",
+          587404,
+          1783678498138283878
+        ],
+        [
+          "tokenizer_config.json",
+          140874,
+          "0533dec9cfe319163801b6618d0f3ec9cfa126b6288e3df5deca6e32acb09cd2"
+        ]
+      ],
+      "fingerprint": "d7dba7ed4754e639d3f15b8e180d72edc81e9eb6b58446d285bda7e9763b722c"
+    }
+  },
+  "pipeline_version": "1.0.0"
+}

@@ -1,0 +1,327 @@
+
+==========================================================================================
+01. VALIDATING ORIGINAL RUNNER
+==========================================================================================
+2026-12-31 07:57:11 [PASS] Original runner preserved
+2026-12-31 07:57:11 [PASS] Single QA token limit: 256
+2026-12-31 07:57:11 [PASS] Multi QA token limit: 512
+2026-12-31 07:57:11 [PASS] Judge token limit: 384
+2026-12-31 07:57:11 [PASS] Pending-only inference
+2026-12-31 07:57:11 [PASS] Parser unit tests
+
+==========================================================================================
+02. DATABASE INITIALIZATION
+==========================================================================================
+2026-12-31 07:57:11 [PASS] Original database copied using SQLite backup
+2026-12-31 07:57:12 Original QA: 29685
+2026-12-31 07:57:12 Originally valid: 26384
+2026-12-31 07:57:12 Originally invalid: 3301
+generate       gemma        done          9,757
+generate       gemma        invalid         138
+generate       mistral      done          9,591
+generate       mistral      invalid         304
+generate       qwen         done          7,036
+generate       qwen         invalid       2,859
+judge          gemma        done          1,203
+judge          gemma        invalid          86
+judge          mistral      done            254
+judge          mistral      invalid       1,035
+judge          qwen         done          1,075
+judge          qwen         invalid         214
+paraphrase     mistral      done            193
+paraphrase     mistral      invalid           7
+screen         gemma        done            379
+screen         gemma        invalid          21
+screen         mistral      done            339
+screen         mistral      invalid          61
+screen         qwen         done            374
+screen         qwen         invalid          26
+
+==========================================================================================
+03. CPU RECOVERY OF ORIGINAL INVALID OUTPUTS
+==========================================================================================
+gemma        cpu_recovered               106
+gemma        gpu_retry_planned            32
+mistral      cpu_recovered                 6
+mistral      gpu_retry_planned           298
+qwen         cpu_recovered             2,039
+qwen         gpu_retry_planned           820
+
+CPU RECOVERY SUMMARY
+gemma        cpu_recovered               106
+gemma        gpu_retry_planned            32
+mistral      cpu_recovered                 6
+mistral      gpu_retry_planned           298
+qwen         cpu_recovered             2,039
+qwen         gpu_retry_planned           820
+
+generate       gemma        done          9,863
+generate       gemma        pending          32
+generate       mistral      done          9,597
+generate       mistral      pending         298
+generate       qwen         done          9,075
+generate       qwen         pending         820
+
+==========================================================================================
+04. TARGETED GPU RECOVERY
+==========================================================================================
+2026-12-31 07:57:12 Actual QA generations requiring GPU: 1150
+07:57:17 qwen: free=38.95 GiB need~18.26 GiB
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:05,  6.12it/s]Loading weights:   1%|          | 2/399 [00:00<01:11,  5.55it/s]Loading weights:   5%|▌         | 21/399 [00:00<00:05, 64.10it/s]Loading weights:  10%|▉         | 39/399 [00:00<00:03, 99.21it/s]Loading weights:  15%|█▌        | 61/399 [00:00<00:02, 134.52it/s]Loading weights:  21%|██        | 83/399 [00:00<00:02, 153.76it/s]Loading weights:  26%|██▌       | 103/399 [00:00<00:01, 165.20it/s]Loading weights:  32%|███▏      | 126/399 [00:01<00:01, 174.38it/s]Loading weights:  36%|███▋      | 145/399 [00:01<00:01, 165.83it/s]Loading weights:  41%|████      | 163/399 [00:01<00:01, 145.37it/s]Loading weights:  45%|████▌     | 181/399 [00:01<00:01, 151.84it/s]Loading weights:  51%|█████     | 203/399 [00:01<00:01, 167.51it/s]Loading weights:  56%|█████▌    | 224/399 [00:01<00:00, 175.06it/s]Loading weights:  61%|██████    | 242/399 [00:01<00:01, 151.32it/s]Loading weights:  65%|██████▍   | 258/399 [00:01<00:00, 151.43it/s]Loading weights:  69%|██████▊   | 274/399 [00:01<00:00, 151.80it/s]Loading weights:  73%|███████▎  | 292/399 [00:02<00:00, 151.35it/s]Loading weights:  77%|███████▋  | 309/399 [00:02<00:00, 153.49it/s]Loading weights:  81%|████████▏ | 325/399 [00:02<00:00, 153.33it/s]Loading weights:  86%|████████▋ | 345/399 [00:02<00:00, 163.92it/s]Loading weights:  91%|█████████ | 362/399 [00:02<00:00, 147.63it/s]Loading weights:  95%|█████████▍| 378/399 [00:02<00:00, 143.81it/s]Loading weights:  98%|█████████▊| 393/399 [00:02<00:00, 141.85it/s]Loading weights: 100%|██████████| 399/399 [00:02<00:00, 142.31it/s]
+07:57:21 generate qwen pending 820
+07:59:49 generate qwen | 28,615/29,685 | 96.4% | 30.6/min | ETA 0.58 h
+08:03:36 generate qwen | 28,775/29,685 | 96.9% | 37.5/min | ETA 0.40 h
+08:06:09 generate qwen | 28,864/29,685 | 97.2% | 36.8/min | ETA 0.37 h
+08:08:13 generate qwen | 28,935/29,685 | 97.5% | 36.3/min | ETA 0.34 h
+08:10:10 generate qwen | 29,031/29,685 | 97.8% | 38.2/min | ETA 0.28 h
+08:11:55 generate qwen | 29,095/29,685 | 98.0% | 38.1/min | ETA 0.26 h
+08:14:11 generate qwen | 29,175/29,685 | 98.3% | 37.7/min | ETA 0.23 h
+08:19:01 gemma: free=38.84 GiB need~26.00 GiB
+Loading weights:   0%|          | 0/1065 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1065 [00:00<03:22,  5.25it/s]Loading weights:   2%|▏         | 18/1065 [00:00<00:14, 70.99it/s]Loading weights:   4%|▍         | 42/1065 [00:00<00:08, 127.48it/s]Loading weights:   5%|▌         | 57/1065 [00:00<00:07, 133.10it/s]Loading weights:   8%|▊         | 82/1065 [00:00<00:05, 164.40it/s]Loading weights:  10%|▉         | 104/1065 [00:00<00:05, 181.16it/s]Loading weights:  12%|█▏        | 123/1065 [00:00<00:05, 168.80it/s]Loading weights:  14%|█▍        | 147/1065 [00:00<00:05, 183.40it/s]Loading weights:  16%|█▌        | 170/1065 [00:01<00:04, 196.20it/s]Loading weights:  18%|█▊        | 191/1065 [00:01<00:04, 185.51it/s]Loading weights:  20%|█▉        | 212/1065 [00:01<00:04, 176.40it/s]Loading weights:  22%|██▏       | 231/1065 [00:01<00:05, 143.83it/s]Loading weights:  23%|██▎       | 247/1065 [00:01<00:07, 111.80it/s]Loading weights:  24%|██▍       | 260/1065 [00:01<00:07, 107.69it/s]Loading weights:  26%|██▌       | 272/1065 [00:02<00:08, 92.90it/s] Loading weights:  27%|██▋       | 283/1065 [00:02<00:08, 94.56it/s]Loading weights:  28%|██▊       | 294/1065 [00:02<00:09, 79.12it/s]Loading weights:  28%|██▊       | 303/1065 [00:02<00:16, 47.31it/s]Loading weights:  29%|██▉       | 312/1065 [00:02<00:14, 52.85it/s]Loading weights:  31%|███       | 328/1065 [00:03<00:10, 70.23it/s]Loading weights:  32%|███▏      | 343/1065 [00:03<00:08, 83.54it/s]Loading weights:  34%|███▍      | 367/1065 [00:03<00:06, 115.46it/s]Loading weights:  36%|███▌      | 386/1065 [00:03<00:05, 131.60it/s]Loading weights:  38%|███▊      | 407/1065 [00:03<00:04, 148.55it/s]Loading weights:  40%|████      | 430/1065 [00:03<00:03, 168.94it/s]Loading weights:  42%|████▏     | 449/1065 [00:03<00:03, 163.88it/s]Loading weights:  44%|████▍     | 472/1065 [00:03<00:03, 174.25it/s]Loading weights:  47%|████▋     | 496/1065 [00:03<00:03, 184.37it/s]Loading weights:  49%|████▊     | 518/1065 [00:04<00:02, 192.21it/s]Loading weights:  51%|█████     | 538/1065 [00:04<00:02, 180.87it/s]Loading weights:  53%|█████▎    | 563/1065 [00:04<00:02, 193.56it/s]Loading weights:  55%|█████▌    | 588/1065 [00:04<00:02, 203.02it/s]Loading weights:  57%|█████▋    | 609/1065 [00:04<00:02, 200.02it/s]Loading weights:  67%|██████▋   | 717/1065 [00:04<00:00, 441.68it/s]Loading weights:  94%|█████████▍| 1004/1065 [00:04<00:00, 1126.92it/s]Loading weights: 100%|██████████| 1065/1065 [00:04<00:00, 224.49it/s] 
+08:19:08 generate gemma pending 32
+08:22:29 mistral: free=38.84 GiB need~30.00 GiB
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:34,  8.34it/s]Loading weights:   1%|          | 2/291 [00:00<00:39,  7.32it/s]Loading weights:   3%|▎         | 10/291 [00:00<00:08, 34.66it/s]Loading weights:   8%|▊         | 24/291 [00:00<00:03, 69.01it/s]Loading weights:  14%|█▍        | 41/291 [00:00<00:02, 98.35it/s]Loading weights:  20%|██        | 59/291 [00:00<00:01, 118.88it/s]Loading weights:  26%|██▋       | 77/291 [00:00<00:01, 130.02it/s]Loading weights:  32%|███▏      | 94/291 [00:00<00:01, 136.07it/s]Loading weights:  37%|███▋      | 108/291 [00:01<00:01, 135.93it/s]Loading weights:  42%|████▏     | 123/291 [00:01<00:01, 136.99it/s]Loading weights:  48%|████▊     | 141/291 [00:01<00:01, 141.66it/s]Loading weights:  55%|█████▍    | 159/291 [00:01<00:00, 148.61it/s]Loading weights:  61%|██████    | 177/291 [00:01<00:00, 150.34it/s]Loading weights:  66%|██████▋   | 193/291 [00:01<00:00, 146.10it/s]Loading weights:  71%|███████▏  | 208/291 [00:01<00:00, 116.67it/s]Loading weights:  76%|███████▌  | 221/291 [00:01<00:00, 116.93it/s]Loading weights:  80%|████████  | 234/291 [00:02<00:00, 118.78it/s]Loading weights:  85%|████████▍ | 247/291 [00:02<00:00, 112.19it/s]Loading weights:  90%|████████▉ | 261/291 [00:02<00:00, 117.97it/s]Loading weights:  95%|█████████▍| 275/291 [00:02<00:00, 117.20it/s]Loading weights:  99%|█████████▊| 287/291 [00:02<00:00, 63.30it/s] Loading weights: 100%|██████████| 291/291 [00:02<00:00, 101.74it/s]
+08:22:32 generate mistral pending 298
+08:23:10 generate mistral | 29,415/29,685 | 99.1% | 33.9/min | ETA 0.13 h
+08:23:59 generate mistral | 29,447/29,685 | 99.2% | 34.0/min | ETA 0.12 h
+08:25:16 generate mistral | 29,495/29,685 | 99.4% | 34.2/min | ETA 0.09 h
+08:27:28 generate mistral | 29,575/29,685 | 99.6% | 34.4/min | ETA 0.05 h
+08:29:26 generate mistral | 29,655/29,685 | 99.9% | 34.7/min | ETA 0.01 h
+08:30:09 STAGE generate new= 1150
+
+==========================================================================================
+05. QA INTEGRITY VERIFICATION
+==========================================================================================
+2026-12-31 08:30:10 [PASS] All originally valid generations unchanged
+2026-12-31 08:30:10 [PASS] QA sample size unchanged: 29685
+gemma        cpu_recovered           106
+gemma        gpu_recovered            30
+gemma        still_invalid             2
+mistral      cpu_recovered             6
+mistral      gpu_recovered           224
+mistral      still_invalid            74
+qwen         cpu_recovered         2,039
+qwen         gpu_recovered           344
+qwen         still_invalid           476
+generate       gemma        done          9,893
+generate       gemma        invalid           2
+generate       mistral      done          9,821
+generate       mistral      invalid          74
+generate       qwen         done          9,419
+generate       qwen         invalid         476
+
+==========================================================================================
+06. INCREMENTAL LLM JUDGE PLANNING
+==========================================================================================
+2026-12-31 08:30:10 Compatible V2 judge database found
+2026-12-31 08:30:10 Additional successful V2 judge tasks reused: 999
+2026-12-31 08:30:10 Existing valid judge calls retained: 3531
+2026-12-31 08:30:10 New judge calls planned: 1336
+judge          gemma        done          1,281
+judge          gemma        pending         342
+judge          mistral      done            986
+judge          mistral      pending         635
+judge          qwen         done          1,264
+judge          qwen         pending         359
+
+==========================================================================================
+07. LLM JUDGE EXECUTION
+==========================================================================================
+2026-12-31 08:30:10 Pending judge calls: 1336
+08:30:10 qwen: free=38.84 GiB need~18.26 GiB
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 1/399 [00:00<01:17,  5.14it/s]Loading weights:   1%|          | 2/399 [00:00<01:17,  5.11it/s]Loading weights:   5%|▌         | 21/399 [00:00<00:06, 60.34it/s]Loading weights:  10%|▉         | 39/399 [00:00<00:03, 95.67it/s]Loading weights:  15%|█▌        | 61/399 [00:00<00:02, 129.21it/s]Loading weights:  21%|██        | 82/399 [00:00<00:02, 151.13it/s]Loading weights:  26%|██▌       | 103/399 [00:00<00:01, 163.81it/s]Loading weights:  31%|███       | 122/399 [00:01<00:01, 169.76it/s]Loading weights:  35%|███▌      | 140/399 [00:01<00:01, 153.56it/s]Loading weights:  39%|███▉      | 157/399 [00:01<00:01, 155.61it/s]Loading weights:  44%|████▎     | 174/399 [00:01<00:01, 146.82it/s]Loading weights:  48%|████▊     | 192/399 [00:01<00:01, 153.72it/s]Loading weights:  54%|█████▎    | 214/399 [00:01<00:01, 166.80it/s]Loading weights:  58%|█████▊    | 232/399 [00:01<00:01, 160.26it/s]Loading weights:  62%|██████▏   | 249/399 [00:01<00:01, 145.99it/s]Loading weights:  67%|██████▋   | 268/399 [00:01<00:00, 156.61it/s]Loading weights:  72%|███████▏  | 287/399 [00:02<00:00, 164.20it/s]Loading weights:  76%|███████▌  | 304/399 [00:02<00:00, 152.80it/s]Loading weights:  81%|████████  | 324/399 [00:02<00:00, 162.70it/s]Loading weights:  86%|████████▋ | 345/399 [00:02<00:00, 169.87it/s]Loading weights:  91%|█████████ | 363/399 [00:02<00:00, 156.23it/s]Loading weights:  95%|█████████▍| 379/399 [00:02<00:00, 147.47it/s]Loading weights:  99%|█████████▉| 396/399 [00:02<00:00, 152.41it/s]Loading weights: 100%|██████████| 399/399 [00:02<00:00, 142.25it/s]
+08:30:15 judge qwen pending 359
+[transformers] The following generation flags are not valid and may be ignored: ['top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+08:32:02 judge qwen | 3,771/4,867 | 77.5% | 128.6/min | ETA 0.14 h
+08:32:51 judge qwen | 3,890/4,867 | 79.9% | 134.3/min | ETA 0.12 h
+08:32:51 gemma: free=38.84 GiB need~26.00 GiB
+Loading weights:   0%|          | 0/1065 [00:00<?, ?it/s]Loading weights:   0%|          | 1/1065 [00:00<05:06,  3.47it/s]Loading weights:   1%|          | 13/1065 [00:00<00:25, 41.99it/s]Loading weights:   2%|▏         | 26/1065 [00:00<00:14, 69.89it/s]Loading weights:   4%|▎         | 39/1065 [00:00<00:11, 87.67it/s]Loading weights:   5%|▌         | 56/1065 [00:00<00:09, 108.06it/s]Loading weights:   8%|▊         | 81/1065 [00:00<00:06, 142.80it/s]Loading weights:   9%|▉         | 97/1065 [00:00<00:06, 146.27it/s]Loading weights:  11%|█▏        | 120/1065 [00:01<00:05, 161.79it/s]Loading weights:  13%|█▎        | 137/1065 [00:01<00:06, 144.37it/s]Loading weights:  14%|█▍        | 153/1065 [00:01<00:06, 147.26it/s]Loading weights:  16%|█▌        | 172/1065 [00:01<00:05, 158.10it/s]Loading weights:  18%|█▊        | 189/1065 [00:01<00:05, 158.74it/s]Loading weights:  20%|█▉        | 212/1065 [00:01<00:04, 173.85it/s]Loading weights:  22%|██▏       | 237/1065 [00:01<00:04, 186.65it/s]Loading weights:  24%|██▍       | 258/1065 [00:01<00:04, 190.39it/s]Loading weights:  26%|██▌       | 278/1065 [00:01<00:04, 172.36it/s]Loading weights:  28%|██▊       | 303/1065 [00:02<00:04, 184.94it/s]Loading weights:  31%|███       | 326/1065 [00:02<00:03, 196.53it/s]Loading weights:  32%|███▏      | 346/1065 [00:02<00:03, 183.37it/s]Loading weights:  35%|███▍      | 368/1065 [00:02<00:03, 186.10it/s]Loading weights:  37%|███▋      | 393/1065 [00:02<00:03, 201.82it/s]Loading weights:  39%|███▉      | 414/1065 [00:02<00:03, 200.70it/s]Loading weights:  41%|████      | 435/1065 [00:02<00:03, 186.40it/s]Loading weights:  43%|████▎     | 459/1065 [00:02<00:03, 193.41it/s]Loading weights:  45%|████▌     | 484/1065 [00:03<00:02, 202.56it/s]Loading weights:  48%|████▊     | 510/1065 [00:03<00:02, 209.60it/s]Loading weights:  50%|█████     | 536/1065 [00:03<00:02, 212.43it/s]Loading weights:  52%|█████▏    | 559/1065 [00:03<00:02, 217.10it/s]Loading weights:  55%|█████▍    | 581/1065 [00:03<00:02, 215.29it/s]Loading weights:  57%|█████▋    | 603/1065 [00:03<00:02, 199.20it/s]Loading weights:  65%|██████▍   | 687/1065 [00:03<00:01, 371.53it/s]Loading weights:  90%|█████████ | 961/1065 [00:03<00:00, 1029.91it/s]Loading weights: 100%|██████████| 1065/1065 [00:03<00:00, 279.29it/s]
+08:32:58 judge gemma pending 342
+08:33:30 judge gemma | 3,931/4,867 | 80.8% | 119.9/min | ETA 0.13 h
+08:38:05 judge gemma | 4,232/4,867 | 87.0% | 88.7/min | ETA 0.12 h
+08:38:05 mistral: free=38.84 GiB need~30.00 GiB
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<00:34,  8.47it/s]Loading weights:   1%|          | 2/291 [00:00<00:39,  7.37it/s]Loading weights:   2%|▏         | 5/291 [00:00<00:19, 14.40it/s]Loading weights:   5%|▌         | 15/291 [00:00<00:06, 41.61it/s]Loading weights:  11%|█         | 32/291 [00:00<00:03, 80.22it/s]Loading weights:  17%|█▋        | 49/291 [00:00<00:02, 105.24it/s]Loading weights:  23%|██▎       | 67/291 [00:00<00:01, 122.00it/s]Loading weights:  27%|██▋       | 80/291 [00:00<00:01, 124.14it/s]Loading weights:  33%|███▎      | 95/291 [00:01<00:01, 126.39it/s]Loading weights:  38%|███▊      | 112/291 [00:01<00:01, 136.19it/s]Loading weights:  44%|████▎     | 127/291 [00:01<00:01, 139.87it/s]Loading weights:  49%|████▉     | 142/291 [00:01<00:01, 140.70it/s]Loading weights:  55%|█████▍    | 159/291 [00:01<00:00, 143.58it/s]Loading weights:  61%|██████    | 177/291 [00:01<00:00, 147.46it/s]Loading weights:  66%|██████▋   | 193/291 [00:01<00:00, 143.27it/s]Loading weights:  71%|███████▏  | 208/291 [00:01<00:00, 126.84it/s]Loading weights:  76%|███████▋  | 222/291 [00:02<00:00, 114.13it/s]Loading weights:  82%|████████▏ | 239/291 [00:02<00:00, 125.20it/s]Loading weights:  88%|████████▊ | 256/291 [00:02<00:00, 134.96it/s]Loading weights:  93%|█████████▎| 272/291 [00:02<00:00, 141.36it/s]Loading weights:  99%|█████████▊| 287/291 [00:02<00:00, 137.50it/s]Loading weights: 100%|██████████| 291/291 [00:02<00:00, 118.01it/s]
+08:38:08 judge mistral pending 635
+08:38:32 judge mistral | 4,331/4,867 | 89.0% | 95.7/min | ETA 0.09 h
+08:38:50 judge mistral | 4,411/4,867 | 90.6% | 101.5/min | ETA 0.07 h
+08:39:26 judge mistral | 4,571/4,867 | 93.9% | 112.2/min | ETA 0.04 h
+08:40:33 judge mistral | 4,867/4,867 | 100.0% | 128.8/min | ETA 0.00 h
+08:40:33 STAGE judge new= 1336
+2026-12-31 08:40:33 [PASS] Complete candidate/judge task coverage
+2026-12-31 08:40:33 Candidate-judge pairs: 34617
+judge          gemma        done          1,599
+judge          gemma        invalid          24
+judge          mistral      done          1,131
+judge          mistral      invalid         490
+judge          qwen         done          1,569
+judge          qwen         invalid          54
+
+==========================================================================================
+08. FINAL STATISTICS AND FIGURES
+==========================================================================================
+08:40:35 TABLE AGREEMENT.csv 126
+08:40:35 TABLE JUDGE_VOTES.csv 11539
+08:40:35 TABLE QUESTION_SCREEN.csv 1179
+08:40:35 TABLE GOLD_PLAUSIBILITY.csv 200
+08:40:37 TABLE ANSWER_DISAGREEMENTS_DIAGNOSTIC.csv 3364
+08:40:37 TABLE HUMAN_ANSWER_AUDIT_BLIND.csv 100
+08:40:37 TABLE HUMAN_ANSWER_AUDIT_STRATA.csv 100
+08:40:40 TABLE GENERATION_AUDIT.csv 29685
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2869.49it/s]
+08:40:45 E5 0 10631
+08:41:26 E5 1024 10631
+08:42:21 E5 2048 10631
+08:43:09 E5 3072 10631
+08:43:53 E5 4096 10631
+08:44:35 E5 5120 10631
+08:45:26 E5 6144 10631
+08:46:15 E5 7168 10631
+08:47:00 E5 8192 10631
+08:47:53 E5 9216 10631
+08:48:25 E5 10240 10631
+08:48:49 ANALYZE 1 200
+08:49:02 ANALYZE 11 200
+08:49:15 ANALYZE 21 200
+08:49:31 ANALYZE 31 200
+08:49:44 ANALYZE 41 200
+08:49:58 ANALYZE 51 200
+08:50:11 ANALYZE 61 200
+08:50:24 ANALYZE 71 200
+08:50:38 ANALYZE 81 200
+08:50:52 ANALYZE 91 200
+08:51:05 ANALYZE 101 200
+08:51:19 ANALYZE 111 200
+08:51:32 ANALYZE 121 200
+08:51:45 ANALYZE 131 200
+08:51:58 ANALYZE 141 200
+08:52:11 ANALYZE 151 200
+08:52:23 ANALYZE 161 200
+08:52:37 ANALYZE 171 200
+08:52:51 ANALYZE 181 200
+08:53:04 ANALYZE 191 200
+08:53:16 ANALYZE 200 200
+08:53:16 TABLE TOKEN_MATCH_DETAIL.csv 16011
+08:53:16 TABLE TOKEN_MATCH_SUMMARY.csv 81
+08:53:16 TABLE NULL_DETAIL.csv 16011
+08:53:17 TABLE AGGREGATION_DETAIL.csv 214110
+08:53:17 TABLE JUDGE_COVERAGE.csv 1200
+08:53:18 TABLE NULL_SUMMARY.csv 243
+08:53:18 TABLE AGGREGATION_SUMMARY.csv 1080
+08:53:20 TABLE STATISTICS.csv 162
+08:53:20 TABLE PARAPHRASE_PAIRED.csv 972
+08:53:21 TABLE PARAPHRASE_STATISTICS.csv 18
+08:53:21 FIG 01_observed_expected
+08:53:21 FIG 02_decomposition
+08:53:22 FIG 03_pairing_and_crossfit
+08:53:22 FIG 04_residual_forest
+08:53:22 FIG 05_budget_curves
+08:53:23 FIG 06_aggregation
+08:53:23 FIG 07_precision_recall
+08:53:23 FIG 08_judge_agreement
+08:53:24 FIG 09_scoring_sensitivity
+08:53:24 FIG 10_paraphrase_control
+08:53:25 FIG 11_format_and_token_cost
+08:53:25 FIG 12_alignment_sensitivity
+08:53:25 COMPLETED {"version": "LC-confirm-1.0", "protocol_sha256": "f50ef698ef998ad0dc9ecedfaf9fae5040cc91148d970e2b70e013620567ed9c", "questions": 200, "questions_by_dataset": {"mkqa": 200}, "generations": 29685, "invalid_generations": 552, "paraphrases_complete": 193, "candidate_units": 11539, "panel_unresolved": 1225, "mock": false}
+08:53:25 PRIMARY mkqa gemma observed_excess delta=+0.1740 CI=[+0.1230,+0.2280] Holm=0.00019999 equiv_descriptive=False
+08:53:25 PRIMARY mkqa gemma multi_residual delta=-0.0002 CI=[-0.0029,+0.0024] Holm=1 equiv_descriptive=True
+08:53:25 PRIMARY mkqa mistral observed_excess delta=+0.2340 CI=[+0.1780,+0.2950] Holm=0.00019999 equiv_descriptive=False
+08:53:25 PRIMARY mkqa mistral multi_residual delta=-0.0022 CI=[-0.0079,+0.0028] Holm=1 equiv_descriptive=True
+08:53:25 PRIMARY mkqa qwen observed_excess delta=+0.1930 CI=[+0.1380,+0.2470] Holm=0.00019999 equiv_descriptive=False
+08:53:25 PRIMARY mkqa qwen multi_residual delta=+0.0018 CI=[-0.0012,+0.0050] Holm=1 equiv_descriptive=True
+
+==========================================================================================
+09. FINAL RECOVERY SUMMARY
+==========================================================================================
+qwen         before=2,859 ( 28.89%) after=  476 (  4.81%) CPU=2,039 GPU=  344
+gemma        before=  138 (  1.39%) after=    2 (  0.02%) CPU=  106 GPU=   30
+mistral      before=  304 (  3.07%) after=   74 (  0.75%) CPU=    6 GPU=  224
+
+==========================================================================================
+10. FINAL GENERATION STATUS
+==========================================================================================
+generate       gemma        done          9,893
+generate       gemma        invalid           2
+generate       mistral      done          9,821
+generate       mistral      invalid          74
+generate       qwen         done          9,419
+generate       qwen         invalid         476
+judge          gemma        done          1,599
+judge          gemma        invalid          24
+judge          mistral      done          1,131
+judge          mistral      invalid         490
+judge          qwen         done          1,569
+judge          qwen         invalid          54
+paraphrase     mistral      done            193
+paraphrase     mistral      invalid           7
+screen         gemma        done            379
+screen         gemma        invalid          21
+screen         mistral      done            339
+screen         mistral      invalid          61
+screen         qwen         done            374
+screen         qwen         invalid          26
+
+==========================================================================================
+11. FINAL OUTPUT FILES
+==========================================================================================
+
+/home/tahiti/LinguaCollapse/outputs/confirm_acl_repaired/STATS
+AGGREGATION_DETAIL.csv                                     23857.3 KiB
+AGGREGATION_SUMMARY.csv                                      130.3 KiB
+AGREEMENT.csv                                                 13.8 KiB
+ANSWER_DISAGREEMENTS_DIAGNOSTIC.csv                         2406.0 KiB
+GENERATION_AUDIT.csv                                        2020.1 KiB
+GOLD_PLAUSIBILITY.csv                                          9.7 KiB
+HUMAN_ANSWER_AUDIT_BLIND.csv                                  61.5 KiB
+HUMAN_ANSWER_AUDIT_STRATA.csv                                  3.2 KiB
+JUDGE_COVERAGE.csv                                            67.6 KiB
+JUDGE_VOTES.csv                                              901.3 KiB
+NULL_DETAIL.csv                                             2688.3 KiB
+NULL_SUMMARY.csv                                              69.3 KiB
+PARAPHRASE_PAIRED.csv                                         58.2 KiB
+PARAPHRASE_STATISTICS.csv                                      3.4 KiB
+QUESTION_SCREEN.csv                                           53.7 KiB
+STATISTICS.csv                                                31.0 KiB
+TABLE_AGGREGATION.tex                                          0.4 KiB
+TABLE_PRIMARY.tex                                              0.3 KiB
+TOKEN_MATCH_DETAIL.csv                                      1574.5 KiB
+TOKEN_MATCH_SUMMARY.csv                                        7.6 KiB
+
+/home/tahiti/LinguaCollapse/outputs/confirm_acl_repaired/FIGURES
+01_observed_expected.pdf                                      13.0 KiB
+01_observed_expected.png                                      71.6 KiB
+02_decomposition.pdf                                          13.3 KiB
+02_decomposition.png                                          74.6 KiB
+03_pairing_and_crossfit.pdf                                   13.6 KiB
+03_pairing_and_crossfit.png                                   87.5 KiB
+04_residual_forest.pdf                                        14.3 KiB
+04_residual_forest.png                                        55.1 KiB
+05_budget_curves.pdf                                          16.2 KiB
+05_budget_curves.png                                         148.5 KiB
+06_aggregation.pdf                                            13.0 KiB
+06_aggregation.png                                            76.0 KiB
+07_precision_recall.pdf                                       14.3 KiB
+07_precision_recall.png                                       62.9 KiB
+08_judge_agreement.pdf                                        15.7 KiB
+08_judge_agreement.png                                       122.1 KiB
+09_scoring_sensitivity.pdf                                    11.4 KiB
+09_scoring_sensitivity.png                                    47.5 KiB
+10_paraphrase_control.pdf                                     12.5 KiB
+10_paraphrase_control.png                                     39.1 KiB
+11_format_and_token_cost.pdf                                  15.8 KiB
+11_format_and_token_cost.png                                  94.2 KiB
+12_alignment_sensitivity.pdf                                  11.8 KiB
+12_alignment_sensitivity.png                                  39.6 KiB
+
+/home/tahiti/LinguaCollapse/outputs/confirm_acl_repaired/REPAIR_STATS
+QA_RECOVERY.csv                                              326.6 KiB
+
+==========================================================================================
+LINGUACOLLAPSE REPAIR COMPLETE
+==========================================================================================
+2026-12-31 08:53:26 [PASS] Original experiment preserved
+2026-12-31 08:53:26 [PASS] Targeted QA recovery completed
+2026-12-31 08:53:26 [PASS] Judge tasks completed
+2026-12-31 08:53:26 [PASS] Final analysis completed
+2026-12-31 08:53:26 RESULT DIRECTORY: /home/tahiti/LinguaCollapse/outputs/confirm_acl_repaired

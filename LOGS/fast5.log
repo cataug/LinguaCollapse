@@ -1,0 +1,20 @@
+nohup: ignoring input
+Planned 14,880 generations; 124 aligned questions; models=['qwen', 'gemma', 'mistral']
+
+qwen: 4,960 pending
+GPU free 6.30 / 39.38 GiB; approximate required 18 GiB for BF16
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/tahiti/LinguaCollapse/linguacollapse/cli.py", line 87, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/tahiti/LinguaCollapse/linguacollapse/cli.py", line 82, in main
+    run_generate(run,cfg,rows,model_meta,args.retry_failed,args.limit,args.only_model)
+  File "/home/tahiti/LinguaCollapse/linguacollapse/runner.py", line 157, in run_generate
+    g=None if cfg["mock"] else HFGenerator(m,model_meta[m]["path"],cfg)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/LinguaCollapse/linguacollapse/runner.py", line 72, in __init__
+    if free<required and not cfg.get("ignore_vram_check"):raise RuntimeError("Insufficient free GPU memory. Finish other GPU jobs or run only a fitting model; --ignore-vram-check is explicit override.")
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Insufficient free GPU memory. Finish other GPU jobs or run only a fitting model; --ignore-vram-check is explicit override.

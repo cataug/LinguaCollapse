@@ -1,0 +1,32 @@
+{
+  "figures": [
+    "LC01_primary_forest",
+    "LC02_gold_retention_slopes",
+    "LC03_decomposition_waterfall",
+    "LC04_budget_loss_trajectories",
+    "LC05_residual_diagnostics",
+    "LC06_question_null_calibration",
+    "LC07_question_heterogeneity",
+    "LC08_scoring_robustness",
+    "LC09_paraphrase_paired_forest",
+    "LC10_recovery_provenance",
+    "LC11_format_arm_heatmaps",
+    "LC12_precision_recall_arrows",
+    "LC13_aggregator_budget_curves",
+    "LC14_semantic_alignment_delta",
+    "LC15_medoid_paired_gain",
+    "LC16_token_matched_bubbles",
+    "LC17_cost_performance_map",
+    "LC18_judge_reliability",
+    "LC19_judge_confusion_ternary",
+    "LC20_question_equivalence_control"
+  ],
+  "figure_count": 20,
+  "files_per_figure": [
+    "PDF",
+    "PNG"
+  ],
+  "source_frozen": "/home/tahiti/LinguaCollapse/outputs/confirm_acl_v1",
+  "source_repaired": "/home/tahiti/LinguaCollapse/outputs/confirm_acl_repaired",
+  "note": "Recovered run is a sensitivity analysis; V1 is the frozen experiment. Figures are descriptive unless confidence intervals or tests are stated."
+}

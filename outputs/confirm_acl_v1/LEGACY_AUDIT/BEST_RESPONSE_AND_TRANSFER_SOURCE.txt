@@ -1,0 +1,184 @@
+
+=== analyze_v3_final.py ===
+ 1195         )
+ 1196         if p>=t
+ 1197     ]
+ 1198 
+ 1199 
+ 1200 def best_response(row,rel):
+ 1201 
+ 1202     r = max(
+ 1203         row["responses"],
+ 1204         key=lambda r:(
+ 1205             bool(r["pred"]),
+ 1381         ],
+ 1382         "at_least_two":[
+ 1383             r for r,n in zip(reps,support)
+ 1384             if n>=2
+ 1385         ],
+ 1386         "best_response":best_response(
+ 1387             row,REL
+ 1388         )
+ 1389     }
+ 1390 
+ 1391     X = features(row,REL)
+ 1458 
+ 1459 save("C07_final_results")
+ 1460 
+ 1461 
+ 1462 # ============================================================
+ 1463 # C11: TRANSFER EXPERIMENTS
+ 1464 # ============================================================
+ 1465 
+ 1466 section("C11: CROSS-MODEL AND CROSS-DATASET TRANSFER")
+ 1467 
+ 1468 for field,index in (
+ 1469     ("model",2),
+ 1470     ("dataset",0)
+ 1471 ):
+ 1514                 row["qid"],pred
+ 1515             )
+ 1516 
+ 1517             _,_,baseline = evaluate(
+ 1518                 row["qid"],
+ 1519                 best_response(row,rel)
+ 1520             )
+ 1521 
+ 1522             emit(
+ 1523                 "C11_transfer",
+ 1524                 transfer="leave_"+field+"_out",
+ 1525                 target=target,
+ 1526                 dataset=row["dataset"],
+ 1527                 model=row["model"],
+ 1528                 mode=row["mode"],
+ 1529                 qid=row["qid"],
+ 1535                 baseline_f1=baseline,
+ 1536                 delta_f1=f1-baseline
+ 1537             )
+ 1538 
+ 1539         log(
+ 1540             "Transfer:",
+ 1541             field,target,
+ 1542             "train=",len(train),
+ 1543             "test=",len(test)
+ 1544         )
+ 1545 
+ 1546 save("C11_transfer")
+ 1547 
+ 1548 
+ 1549 # ============================================================
+ 1550 # FINAL SUMMARIES
+ 1551 # ============================================================
+ 1623         "incorrect_retained",
+ 1624         "correct_lost"
+ 1625     ]
+ 1626 )
+ 1627 
+ 1628 TABLES["SUMMARY_transfer"] = summarize(
+ 1629     TABLES["C11_transfer"],
+ 1630     ["transfer","target","dataset","model","mode","k"],
+ 1631     ["f1","baseline_f1","delta_f1"]
+ 1632 )
+ 1633 
+ 1634 for name in list(TABLES):
+ 1635 
+ 1693 
+ 1694     if not a:
+ 1695         continue
+ 1696 
+ 1697     for kind,method in (
+ 1698         ("mono_en","best_response"),
+ 1699         ("multi_en","best_response"),
+ 1700         ("multi_en","weighted_vote"),
+ 1701         ("multi_en","calsf_no_reliability"),
+ 1702         ("multi_en","calsf_no_support"),
+ 1703         ("multi_en","calsf_support_only")
+ 1704     ):
+ 1998         "HolmFamily=%.7f" % r["p_holm_family"],
+ 1999         "HolmGlobal=%.7f" % r["p_holm_global"]
+ 2000     )
+ 2001 
+ 2002 
+ 2003 section("R06: TRANSFER")
+ 2004 
+ 2005 for r in TABLES["SUMMARY_transfer"]:
+ 2006 
+ 2007     if r["k"]!=4:
+ 2008         continue
+ 2009 
+ 2010     print(
+ 2011         r["transfer"],
+ 2012         r["target"],
+ 2013         r["dataset"],
+ 2014         r["model"],
+ 2015         r["mode"],
+ 2016         "F1=%.4f" % r["f1"],
+ 2045         "Empirical null uses observed per-question marginals.",
+ 2046         "Five repetitions per language limit probability estimation.",
+ 2047         "Multi residual measures departure from independent sample resampling, not causal language effects.",
+ 2048         "Alignment calibration uses answer F1 rather than verified entity equivalence.",
+ 2049         "Alignment selection precedes OOF threshold tuning.",
+ 2050         "Transfer shares alignment selected on pooled development data.",
+ 2051         "Scoring and semantic merge audits remain manual.",
+ 2052         "All results remain exploratory on previously inspected test questions.",
+ 2053         "Fresh confirmatory data and paraphrase controls are not included."
+ 2054     ]
+ 2055 )
+
+=== analyze_v2.py ===
+ 1420 
+ 1421     # Include strong single-answer baseline.
+ 1422     # Choose only by dev language reliability
+ 1423     # and observed format validity.
+ 1424 
+ 1425     best_response = max(
+ 1426         rr,
+ 1427         key=lambda r:(
+ 1428             bool(r["pred"]),
+ 1429             REL.get(
+ 1430                 (*source,r["lang"]),
+ 1432             ),
+ 1433             r["parse"] == "strict"
+ 1434         )
+ 1435     )
+ 1436 
+ 1437     results["best_response"] = (
+ 1438         best_response["pred"]
+ 1439     )
+ 1440 
+ 1441     if alignment != MAIN_ALIGNMENT:
+ 1442         return results
+ 1443 
+ 2136 
+ 2137         for baseline in (
+ 2138             "union",
+ 2139             "majority",
+ 2140             "weighted_vote",
+ 2141             "best_response"
+ 2142         ):
+ 2143 
+ 2144             v = INDEX.get(
+ 2145                 key[:-1]+(baseline,)
+ 2146             )
+ 2647             "mono_en","multi_en"
+ 2648         )
+ 2649         or r["method"] not in (
+ 2650             "union","majority",
+ 2651             "weighted_vote","calsf",
+ 2652             "best_response"
+ 2653         )
+ 2654     ):
+ 2655         continue
+ 2656 
+ 2657     print(
+ 2800         or r["kind"]!="multi_en"
+ 2801         or r["method"] not in (
+ 2802             "calsf",
+ 2803             "calsf_no_reliability",
+ 2804             "weighted_vote",
+ 2805             "best_response"
+ 2806         )
+ 2807     ):
+ 2808         continue
+ 2809 
+ 2810     print(

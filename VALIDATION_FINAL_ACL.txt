@@ -1,0 +1,8 @@
+Validation (local workspace, not the user's A100)
+- Python compilation: PASS
+- Shell syntax: PASS
+- Kappa/Fleiss/nominal alpha, Holm, Poisson-binomial enumeration, schema and scoring selftests: PASS
+- Mock integration: 8 questions, 1,200 QA generations, 3 judges, separate gold and equivalence screening, 19 CSV files, 12 PDF and 12 PNG files, 2 LaTeX tables: PASS
+- Repeat analysis on saved SQLite: PASS
+- Legacy audit with artificial 2-pair CSV: PASS (three judges, agreement output)
+- Real GPU, actual QALD remaining eligibility, real extra checkpoints and actual legacy C02 column names: NOT TESTED.

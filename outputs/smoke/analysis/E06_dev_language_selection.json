@@ -1,0 +1,164 @@
+{
+  "mkqa/qwen": {
+    "accuracy_order": [
+      "de",
+      "en",
+      "ru",
+      "zh_cn"
+    ],
+    "complementary_order": [
+      "de",
+      "en",
+      "ru",
+      "zh_cn"
+    ],
+    "weights": {
+      "en": 0.25,
+      "ru": 0.25,
+      "zh_cn": 0.25,
+      "de": 0.25
+    },
+    "dev_f1": {
+      "en": 0.0,
+      "ru": 0.0,
+      "zh_cn": 0.0,
+      "de": 0.0
+    },
+    "n_dev_complete": 2
+  },
+  "mkqa/gemma": {
+    "accuracy_order": [
+      "de",
+      "en",
+      "zh_cn",
+      "ru"
+    ],
+    "complementary_order": [
+      "de",
+      "en",
+      "zh_cn",
+      "ru"
+    ],
+    "weights": {
+      "en": 0.5,
+      "ru": 0.25,
+      "zh_cn": 0.5,
+      "de": 0.75
+    },
+    "dev_f1": {
+      "en": 0.5,
+      "ru": 0.0,
+      "zh_cn": 0.5,
+      "de": 1.0
+    },
+    "n_dev_complete": 2
+  },
+  "mkqa/mistral": {
+    "accuracy_order": [
+      "en",
+      "de",
+      "ru",
+      "zh_cn"
+    ],
+    "complementary_order": [
+      "en",
+      "de",
+      "ru",
+      "zh_cn"
+    ],
+    "weights": {
+      "en": 0.75,
+      "ru": 0.5,
+      "zh_cn": 0.5,
+      "de": 0.5
+    },
+    "dev_f1": {
+      "en": 1.0,
+      "ru": 0.5,
+      "zh_cn": 0.5,
+      "de": 0.5
+    },
+    "n_dev_complete": 2
+  },
+  "qald10/qwen": {
+    "accuracy_order": [
+      "de",
+      "en",
+      "ru",
+      "zh_cn"
+    ],
+    "complementary_order": [
+      "de",
+      "en",
+      "ru",
+      "zh_cn"
+    ],
+    "weights": {
+      "en": 0.3333333333333333,
+      "ru": 0.3333333333333333,
+      "zh_cn": 0.3333333333333333,
+      "de": 0.3333333333333333
+    },
+    "dev_f1": {
+      "en": 0.0,
+      "ru": 0.0,
+      "zh_cn": 0.0,
+      "de": 0.0
+    },
+    "n_dev_complete": 1
+  },
+  "qald10/gemma": {
+    "accuracy_order": [
+      "en",
+      "de",
+      "ru",
+      "zh_cn"
+    ],
+    "complementary_order": [
+      "en",
+      "de",
+      "ru",
+      "zh_cn"
+    ],
+    "weights": {
+      "en": 0.6666666666666666,
+      "ru": 0.3333333333333333,
+      "zh_cn": 0.3333333333333333,
+      "de": 0.3333333333333333
+    },
+    "dev_f1": {
+      "en": 1.0,
+      "ru": 0.0,
+      "zh_cn": 0.0,
+      "de": 0.0
+    },
+    "n_dev_complete": 1
+  },
+  "qald10/mistral": {
+    "accuracy_order": [
+      "de",
+      "en",
+      "ru",
+      "zh_cn"
+    ],
+    "complementary_order": [
+      "de",
+      "en",
+      "ru",
+      "zh_cn"
+    ],
+    "weights": {
+      "en": 0.6666666666666666,
+      "ru": 0.3333333333333333,
+      "zh_cn": 0.3333333333333333,
+      "de": 0.6666666666666666
+    },
+    "dev_f1": {
+      "en": 1.0,
+      "ru": 0.0,
+      "zh_cn": 0.0,
+      "de": 1.0
+    },
+    "n_dev_complete": 1
+  }
+}

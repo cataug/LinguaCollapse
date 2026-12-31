@@ -1,0 +1,23 @@
+{
+  "jobs": 14880,
+  "done": 14880,
+  "questions": 124,
+  "blocks": 744,
+  "skipped_blocks": 0,
+  "errors": 0,
+  "token_fields": [
+    "input_tokens",
+    "output_tokens"
+  ],
+  "elapsed_seconds": 223.12544870376587,
+  "limitations": [
+    "String aggregation does not merge multilingual aliases before voting",
+    "Relaxed scorer requires manual validation",
+    "CALS uses fixed subsets selected on dev",
+    "A12 requires additional generation",
+    "A13 audits recorded token fields only",
+    "Complete-case control may select easier questions",
+    "Primary statistical family is exploratory",
+    "Equal generation counts are not equal token counts"
+  ]
+}

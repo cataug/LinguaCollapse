@@ -1,0 +1,43 @@
+{
+  "version": "LC-confirm-1.0",
+  "protocol_sha256": "f50ef698ef998ad0dc9ecedfaf9fae5040cc91148d970e2b70e013620567ed9c",
+  "questions": 200,
+  "questions_by_dataset": {
+    "mkqa": 200
+  },
+  "generations": 29685,
+  "invalid_generations": 552,
+  "paraphrases_complete": 193,
+  "candidate_units": 11539,
+  "panel_unresolved": 1225,
+  "tables": {
+    "AGGREGATION_DETAIL.csv": "03cf3e4d4209ccfeca941eb8e2f4483c8cbf285552db513d1f72584d5f06d03d",
+    "AGGREGATION_SUMMARY.csv": "153353f66d065222241a3919adbcc6c8cafb2d8718603e982f833ccd776ca9ea",
+    "AGREEMENT.csv": "77ba7f0d84a8b860f2dd13841d0d35892034ae42e1b78ad87d1b4a6b5644d7f0",
+    "ANSWER_DISAGREEMENTS_DIAGNOSTIC.csv": "ac23a9ffdffef0f5ec3585baac2c4d6eee9d70300297c5947ca05d35dcc33d9b",
+    "GENERATION_AUDIT.csv": "b2c9a3f4bd7751033834da738b3a411c8229d76f57a3911ec6cf2c473c763ec9",
+    "GOLD_PLAUSIBILITY.csv": "f94855a0f5df12efd33c954af5a5693f9b6fc5d2310f181cb058a468335c446c",
+    "HUMAN_ANSWER_AUDIT_BLIND.csv": "8d9d39fc253e6799902ad6045faf52b7272411712c3b8b9cb74ef4fa630bc3ea",
+    "HUMAN_ANSWER_AUDIT_STRATA.csv": "e22d0d72f47db749bc17890bd39101464cb143e6b778eb2b13f5a408dfe69062",
+    "JUDGE_COVERAGE.csv": "1b2d15ddf0e1a37f48540d8d8b457389307e8a10746cb9976687206ee2266f07",
+    "JUDGE_VOTES.csv": "c706022f9a49bef281d929203a75f5c3eec8ebd85c7f799afc3712e1ece53435",
+    "NULL_DETAIL.csv": "cf72ae6f0c0c58a29b87f1c2d9515f31c9fab3838022a20b684c209a7c1f692a",
+    "NULL_SUMMARY.csv": "2b344f7565dbd7b129726ab602f86836e778222512341e298e70f80719ce51a2",
+    "PARAPHRASE_PAIRED.csv": "4f2f53b45f1aafc2223ad0b597d0577685863250feae021c19bd3e27cd80fe6f",
+    "PARAPHRASE_STATISTICS.csv": "d2f12a3e3e0955fc8cca865a851be73e3ac468ac8f83fb7b07e548e8aa7eb0f1",
+    "QUESTION_SCREEN.csv": "d37a1f620e3977b56a6a5354855024070d29c56f6925f0fcaca363e9c788fd64",
+    "STATISTICS.csv": "124e29899d10efbe090de5c8837508d920c8f9e9ca9688802eca91b4653b0059",
+    "TOKEN_MATCH_DETAIL.csv": "d1d67557ce5d16f3d4cf6b4f8f60b32b03f320b480e3200637d86fcefd1f9694",
+    "TOKEN_MATCH_SUMMARY.csv": "fed81e97b059caf47c15f109d11a601cd075570ca9acb36c866569fc023e1ae6"
+  },
+  "mock": false,
+  "limitations": [
+    "fresh relative to prior exact question IDs/text, not newly authored benchmark or immunity to pretraining",
+    "LLM judges share biases and are not human ground truth; unresolved counted as unmatched in panel metrics",
+    "Gold fact consensus is diagnostic; never used to cluster or select practical outputs",
+    "Sample-index pairing arbitrary; empirical independent-marginal residual is descriptive and crossfit is noisy",
+    "Unadjusted equivalence intervals are descriptive against frozen +/- 2 pp margin; non-significance is not proof of equivalence",
+    "MKQA and QALD differ in fact cardinality and dataset; no causal comparison of cardinality",
+    "Equal call budgets primary; exploratory nearest token-cost matches within 10% may select a biased subset; coverage reported"
+  ]
+}

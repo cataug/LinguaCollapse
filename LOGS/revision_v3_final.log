@@ -1,0 +1,820 @@
+
+====================================================================================================
+09:09:43 C00: LOAD DATABASE
+====================================================================================================
+09:09:44 gemma done 4960
+09:09:44 mistral done 4960
+09:09:44 qwen done 4960
+09:09:45 Jobs: 14880
+09:09:45 Questions: 124
+09:09:45 DEV blocks: 150
+09:09:45 TEST blocks: 594
+09:09:45 Errors: 0
+
+====================================================================================================
+09:09:45 C01: LOAD MULTILINGUAL EMBEDDINGS
+====================================================================================================
+09:09:45 Using existing cache: STATS/REVISION_V2_SEMANTIC/embeddings_daf1e2fe7530cfc7f614.npz
+09:09:46 Loaded embeddings: 6302
+
+====================================================================================================
+09:09:46 C03/C04: EXPECTED CONSENSUS LOSS
+====================================================================================================
+09:09:46 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1/594 0.17% ETA=0.01min null model
+09:09:46 [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 21/594 3.54% ETA=0.01min null model
+09:09:46 [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 41/594 6.90% ETA=0.01min null model
+09:09:46 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░] 61/594 10.27% ETA=0.01min null model
+09:09:46 [████░░░░░░░░░░░░░░░░░░░░░░░░░░] 81/594 13.64% ETA=0.01min null model
+09:09:46 [█████░░░░░░░░░░░░░░░░░░░░░░░░░] 101/594 17.00% ETA=0.01min null model
+09:09:46 [██████░░░░░░░░░░░░░░░░░░░░░░░░] 121/594 20.37% ETA=0.00min null model
+09:09:46 [███████░░░░░░░░░░░░░░░░░░░░░░░] 141/594 23.74% ETA=0.00min null model
+09:09:46 [████████░░░░░░░░░░░░░░░░░░░░░░] 161/594 27.10% ETA=0.00min null model
+09:09:46 [█████████░░░░░░░░░░░░░░░░░░░░░] 181/594 30.47% ETA=0.00min null model
+09:09:46 [██████████░░░░░░░░░░░░░░░░░░░░] 201/594 33.84% ETA=0.00min null model
+09:09:46 [███████████░░░░░░░░░░░░░░░░░░░] 221/594 37.21% ETA=0.00min null model
+09:09:46 [████████████░░░░░░░░░░░░░░░░░░] 241/594 40.57% ETA=0.00min null model
+09:09:46 [█████████████░░░░░░░░░░░░░░░░░] 261/594 43.94% ETA=0.00min null model
+09:09:46 [██████████████░░░░░░░░░░░░░░░░] 281/594 47.31% ETA=0.00min null model
+09:09:46 [███████████████░░░░░░░░░░░░░░░] 301/594 50.67% ETA=0.00min null model
+09:09:46 [████████████████░░░░░░░░░░░░░░] 321/594 54.04% ETA=0.00min null model
+09:09:46 [█████████████████░░░░░░░░░░░░░] 341/594 57.41% ETA=0.00min null model
+09:09:46 [██████████████████░░░░░░░░░░░░] 361/594 60.77% ETA=0.00min null model
+09:09:46 [███████████████████░░░░░░░░░░░] 381/594 64.14% ETA=0.00min null model
+09:09:46 [████████████████████░░░░░░░░░░] 401/594 67.51% ETA=0.00min null model
+09:09:46 [█████████████████████░░░░░░░░░] 421/594 70.88% ETA=0.00min null model
+09:09:46 [██████████████████████░░░░░░░░] 441/594 74.24% ETA=0.00min null model
+09:09:46 [███████████████████████░░░░░░░] 461/594 77.61% ETA=0.00min null model
+09:09:46 [████████████████████████░░░░░░] 481/594 80.98% ETA=0.00min null model
+09:09:46 [█████████████████████████░░░░░] 501/594 84.34% ETA=0.00min null model
+09:09:46 [██████████████████████████░░░░] 521/594 87.71% ETA=0.00min null model
+09:09:46 [███████████████████████████░░░] 541/594 91.08% ETA=0.00min null model
+09:09:46 [████████████████████████████░░] 561/594 94.44% ETA=0.00min null model
+09:09:46 [█████████████████████████████░] 581/594 97.81% ETA=0.00min null model
+09:09:46 [██████████████████████████████] 594/594 100.00% ETA=0.00min null model
+09:09:46 [TABLE] C03_C04_null_decomposition rows=1,782
+09:09:46 Decomposition identity error: 5.551115123125783e-17
+09:09:46 Exact mono null error: 1.1102230246251565e-16
+
+====================================================================================================
+09:09:46 C01: CALIBRATE ALIGNMENT ON DEV
+====================================================================================================
+09:09:51 Alignment: canonical union F1=0.2261
+09:09:51 Alignment: canonical majority F1=0.1584
+09:09:51 Alignment: 0.8 union F1=0.2096
+09:09:51 Alignment: 0.8 majority F1=0.1842
+09:09:51 Alignment: 0.85 union F1=0.2258
+09:09:51 Alignment: 0.85 majority F1=0.1722
+09:09:51 Alignment: 0.9 union F1=0.2310
+09:09:51 Alignment: 0.9 majority F1=0.1722
+09:09:51 Alignment: 0.95 union F1=0.2286
+09:09:51 Alignment: 0.95 majority F1=0.1625
+09:09:51 Selected alignment: 0.9
+09:09:51 [TABLE] C01_alignment_calibration rows=10
+
+====================================================================================================
+09:09:51 C02: SAMPLE SEMANTIC MERGES
+====================================================================================================
+09:09:51 [TABLE] C02_manual_audit rows=100
+
+====================================================================================================
+09:09:51 C05/C07: BUILD CANDIDATE DATA
+====================================================================================================
+09:09:51 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1/744 0.13% ETA=0.00min candidate generation
+09:09:51 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 21/744 2.82% ETA=0.05min candidate generation
+09:09:51 [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 41/744 5.51% ETA=0.05min candidate generation
+09:09:51 [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 61/744 8.20% ETA=0.04min candidate generation
+09:09:51 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░] 81/744 10.89% ETA=0.03min candidate generation
+09:09:51 [████░░░░░░░░░░░░░░░░░░░░░░░░░░] 101/744 13.58% ETA=0.03min candidate generation
+09:09:52 [████░░░░░░░░░░░░░░░░░░░░░░░░░░] 121/744 16.26% ETA=0.03min candidate generation
+09:09:52 [█████░░░░░░░░░░░░░░░░░░░░░░░░░] 141/744 18.95% ETA=0.04min candidate generation
+09:09:52 [██████░░░░░░░░░░░░░░░░░░░░░░░░] 161/744 21.64% ETA=0.06min candidate generation
+09:09:52 [███████░░░░░░░░░░░░░░░░░░░░░░░] 181/744 24.33% ETA=0.06min candidate generation
+09:09:52 [████████░░░░░░░░░░░░░░░░░░░░░░] 201/744 27.02% ETA=0.06min candidate generation
+09:09:52 [████████░░░░░░░░░░░░░░░░░░░░░░] 221/744 29.70% ETA=0.05min candidate generation
+09:09:52 [█████████░░░░░░░░░░░░░░░░░░░░░] 241/744 32.39% ETA=0.05min candidate generation
+09:09:53 [██████████░░░░░░░░░░░░░░░░░░░░] 261/744 35.08% ETA=0.04min candidate generation
+09:09:53 [███████████░░░░░░░░░░░░░░░░░░░] 281/744 37.77% ETA=0.04min candidate generation
+09:09:53 [████████████░░░░░░░░░░░░░░░░░░] 301/744 40.46% ETA=0.04min candidate generation
+09:09:53 [████████████░░░░░░░░░░░░░░░░░░] 321/744 43.15% ETA=0.03min candidate generation
+09:09:53 [█████████████░░░░░░░░░░░░░░░░░] 341/744 45.83% ETA=0.03min candidate generation
+09:09:53 [██████████████░░░░░░░░░░░░░░░░] 361/744 48.52% ETA=0.03min candidate generation
+09:09:53 [███████████████░░░░░░░░░░░░░░░] 381/744 51.21% ETA=0.03min candidate generation
+09:09:53 [████████████████░░░░░░░░░░░░░░] 401/744 53.90% ETA=0.03min candidate generation
+09:09:53 [████████████████░░░░░░░░░░░░░░] 421/744 56.59% ETA=0.02min candidate generation
+09:09:53 [█████████████████░░░░░░░░░░░░░] 441/744 59.27% ETA=0.02min candidate generation
+09:09:53 [██████████████████░░░░░░░░░░░░] 461/744 61.96% ETA=0.02min candidate generation
+09:09:53 [███████████████████░░░░░░░░░░░] 481/744 64.65% ETA=0.02min candidate generation
+09:09:53 [████████████████████░░░░░░░░░░] 501/744 67.34% ETA=0.02min candidate generation
+09:09:53 [█████████████████████░░░░░░░░░] 521/744 70.03% ETA=0.01min candidate generation
+09:09:53 [█████████████████████░░░░░░░░░] 541/744 72.72% ETA=0.01min candidate generation
+09:09:53 [██████████████████████░░░░░░░░] 561/744 75.40% ETA=0.01min candidate generation
+09:09:53 [███████████████████████░░░░░░░] 581/744 78.09% ETA=0.01min candidate generation
+09:09:53 [████████████████████████░░░░░░] 601/744 80.78% ETA=0.01min candidate generation
+09:09:54 [█████████████████████████░░░░░] 621/744 83.47% ETA=0.01min candidate generation
+09:09:54 [█████████████████████████░░░░░] 641/744 86.16% ETA=0.01min candidate generation
+09:09:54 [██████████████████████████░░░░] 661/744 88.84% ETA=0.01min candidate generation
+09:09:54 [███████████████████████████░░░] 681/744 91.53% ETA=0.00min candidate generation
+09:09:54 [████████████████████████████░░] 701/744 94.22% ETA=0.00min candidate generation
+09:09:55 [█████████████████████████████░] 721/744 96.91% ETA=0.00min candidate generation
+09:09:55 [█████████████████████████████░] 741/744 99.60% ETA=0.00min candidate generation
+09:09:55 [██████████████████████████████] 744/744 100.00% ETA=0.00min candidate generation
+09:09:55 Candidate sets: 44640
+
+====================================================================================================
+09:09:55 C08: RETRAINED ABLATIONS AND DEV OOF
+====================================================================================================
+09:09:56 OOF fold 1 / 5 full train= 7200 val= 1800
+09:09:57 OOF fold 1 / 5 no_reliability train= 7200 val= 1800
+09:09:57 OOF fold 1 / 5 no_support train= 7200 val= 1800
+09:09:58 OOF fold 1 / 5 support_only train= 7200 val= 1800
+09:09:59 OOF fold 2 / 5 full train= 7200 val= 1800
+09:10:00 OOF fold 2 / 5 no_reliability train= 7200 val= 1800
+09:10:01 OOF fold 2 / 5 no_support train= 7200 val= 1800
+09:10:02 OOF fold 2 / 5 support_only train= 7200 val= 1800
+09:10:02 OOF fold 3 / 5 full train= 7200 val= 1800
+09:10:03 OOF fold 3 / 5 no_reliability train= 7200 val= 1800
+09:10:04 OOF fold 3 / 5 no_support train= 7200 val= 1800
+09:10:05 OOF fold 3 / 5 support_only train= 7200 val= 1800
+09:10:06 OOF fold 4 / 5 full train= 7200 val= 1800
+09:10:07 OOF fold 4 / 5 no_reliability train= 7200 val= 1800
+09:10:09 OOF fold 4 / 5 no_support train= 7200 val= 1800
+09:10:09 OOF fold 4 / 5 support_only train= 7200 val= 1800
+09:10:10 OOF fold 5 / 5 full train= 7200 val= 1800
+09:10:11 OOF fold 5 / 5 no_reliability train= 7200 val= 1800
+09:10:12 OOF fold 5 / 5 no_support train= 7200 val= 1800
+09:10:13 OOF fold 5 / 5 support_only train= 7200 val= 1800
+09:10:13 [TABLE] C08_oof_calibration rows=24
+
+====================================================================================================
+09:10:13 C07: FINAL METHODS
+====================================================================================================
+09:10:16 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1/35,640 0.00% ETA=0.31min final test
+09:10:16 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 251/35,640 0.70% ETA=0.20min final test
+09:10:16 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 501/35,640 1.41% ETA=0.22min final test
+09:10:16 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 751/35,640 2.11% ETA=0.23min final test
+09:10:16 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1,001/35,640 2.81% ETA=0.22min final test
+09:10:16 [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1,251/35,640 3.51% ETA=0.23min final test
+09:10:17 [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1,501/35,640 4.21% ETA=0.27min final test
+09:10:17 [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1,751/35,640 4.91% ETA=0.27min final test
+09:10:17 [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 2,001/35,640 5.61% ETA=0.26min final test
+09:10:17 [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 2,251/35,640 6.32% ETA=0.26min final test
+09:10:17 [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 2,501/35,640 7.02% ETA=0.28min final test
+09:10:17 [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 2,751/35,640 7.72% ETA=0.28min final test
+09:10:17 [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3,001/35,640 8.42% ETA=0.27min final test
+09:10:17 [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3,251/35,640 9.12% ETA=0.27min final test
+09:10:18 [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3,501/35,640 9.82% ETA=0.26min final test
+09:10:18 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3,751/35,640 10.52% ETA=0.26min final test
+09:10:18 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░] 4,001/35,640 11.23% ETA=0.25min final test
+09:10:18 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░] 4,251/35,640 11.93% ETA=0.25min final test
+09:10:18 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░] 4,501/35,640 12.63% ETA=0.24min final test
+09:10:18 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░] 4,751/35,640 13.33% ETA=0.24min final test
+09:10:18 [████░░░░░░░░░░░░░░░░░░░░░░░░░░] 5,001/35,640 14.03% ETA=0.24min final test
+09:10:18 [████░░░░░░░░░░░░░░░░░░░░░░░░░░] 5,251/35,640 14.73% ETA=0.24min final test
+09:10:18 [████░░░░░░░░░░░░░░░░░░░░░░░░░░] 5,501/35,640 15.43% ETA=0.24min final test
+09:10:19 [████░░░░░░░░░░░░░░░░░░░░░░░░░░] 5,751/35,640 16.14% ETA=0.23min final test
+09:10:19 [█████░░░░░░░░░░░░░░░░░░░░░░░░░] 6,001/35,640 16.84% ETA=0.23min final test
+09:10:19 [█████░░░░░░░░░░░░░░░░░░░░░░░░░] 6,251/35,640 17.54% ETA=0.23min final test
+09:10:19 [█████░░░░░░░░░░░░░░░░░░░░░░░░░] 6,501/35,640 18.24% ETA=0.23min final test
+09:10:19 [█████░░░░░░░░░░░░░░░░░░░░░░░░░] 6,751/35,640 18.94% ETA=0.22min final test
+09:10:19 [█████░░░░░░░░░░░░░░░░░░░░░░░░░] 7,001/35,640 19.64% ETA=0.22min final test
+09:10:19 [██████░░░░░░░░░░░░░░░░░░░░░░░░] 7,251/35,640 20.35% ETA=0.22min final test
+09:10:19 [██████░░░░░░░░░░░░░░░░░░░░░░░░] 7,501/35,640 21.05% ETA=0.22min final test
+09:10:20 [██████░░░░░░░░░░░░░░░░░░░░░░░░] 7,751/35,640 21.75% ETA=0.22min final test
+09:10:20 [██████░░░░░░░░░░░░░░░░░░░░░░░░] 8,001/35,640 22.45% ETA=0.22min final test
+09:10:20 [██████░░░░░░░░░░░░░░░░░░░░░░░░] 8,251/35,640 23.15% ETA=0.22min final test
+09:10:20 [███████░░░░░░░░░░░░░░░░░░░░░░░] 8,501/35,640 23.85% ETA=0.21min final test
+09:10:20 [███████░░░░░░░░░░░░░░░░░░░░░░░] 8,751/35,640 24.55% ETA=0.21min final test
+09:10:20 [███████░░░░░░░░░░░░░░░░░░░░░░░] 9,001/35,640 25.26% ETA=0.21min final test
+09:10:20 [███████░░░░░░░░░░░░░░░░░░░░░░░] 9,251/35,640 25.96% ETA=0.20min final test
+09:10:20 [███████░░░░░░░░░░░░░░░░░░░░░░░] 9,501/35,640 26.66% ETA=0.20min final test
+09:10:20 [████████░░░░░░░░░░░░░░░░░░░░░░] 9,751/35,640 27.36% ETA=0.20min final test
+09:10:21 [████████░░░░░░░░░░░░░░░░░░░░░░] 10,001/35,640 28.06% ETA=0.20min final test
+09:10:21 [████████░░░░░░░░░░░░░░░░░░░░░░] 10,251/35,640 28.76% ETA=0.20min final test
+09:10:21 [████████░░░░░░░░░░░░░░░░░░░░░░] 10,501/35,640 29.46% ETA=0.19min final test
+09:10:21 [█████████░░░░░░░░░░░░░░░░░░░░░] 10,751/35,640 30.17% ETA=0.19min final test
+09:10:21 [█████████░░░░░░░░░░░░░░░░░░░░░] 11,001/35,640 30.87% ETA=0.19min final test
+09:10:21 [█████████░░░░░░░░░░░░░░░░░░░░░] 11,251/35,640 31.57% ETA=0.19min final test
+09:10:21 [█████████░░░░░░░░░░░░░░░░░░░░░] 11,501/35,640 32.27% ETA=0.19min final test
+09:10:21 [█████████░░░░░░░░░░░░░░░░░░░░░] 11,751/35,640 32.97% ETA=0.18min final test
+09:10:21 [██████████░░░░░░░░░░░░░░░░░░░░] 12,001/35,640 33.67% ETA=0.18min final test
+09:10:21 [██████████░░░░░░░░░░░░░░░░░░░░] 12,251/35,640 34.37% ETA=0.18min final test
+09:10:22 [██████████░░░░░░░░░░░░░░░░░░░░] 12,501/35,640 35.08% ETA=0.18min final test
+09:10:22 [██████████░░░░░░░░░░░░░░░░░░░░] 12,751/35,640 35.78% ETA=0.17min final test
+09:10:22 [██████████░░░░░░░░░░░░░░░░░░░░] 13,001/35,640 36.48% ETA=0.17min final test
+09:10:22 [███████████░░░░░░░░░░░░░░░░░░░] 13,251/35,640 37.18% ETA=0.17min final test
+09:10:22 [███████████░░░░░░░░░░░░░░░░░░░] 13,501/35,640 37.88% ETA=0.17min final test
+09:10:22 [███████████░░░░░░░░░░░░░░░░░░░] 13,751/35,640 38.58% ETA=0.17min final test
+09:10:22 [███████████░░░░░░░░░░░░░░░░░░░] 14,001/35,640 39.28% ETA=0.16min final test
+09:10:22 [███████████░░░░░░░░░░░░░░░░░░░] 14,251/35,640 39.99% ETA=0.16min final test
+09:10:22 [████████████░░░░░░░░░░░░░░░░░░] 14,501/35,640 40.69% ETA=0.16min final test
+09:10:23 [████████████░░░░░░░░░░░░░░░░░░] 14,751/35,640 41.39% ETA=0.16min final test
+09:10:23 [████████████░░░░░░░░░░░░░░░░░░] 15,001/35,640 42.09% ETA=0.16min final test
+09:10:23 [████████████░░░░░░░░░░░░░░░░░░] 15,251/35,640 42.79% ETA=0.16min final test
+09:10:23 [█████████████░░░░░░░░░░░░░░░░░] 15,501/35,640 43.49% ETA=0.15min final test
+09:10:23 [█████████████░░░░░░░░░░░░░░░░░] 15,751/35,640 44.19% ETA=0.15min final test
+09:10:23 [█████████████░░░░░░░░░░░░░░░░░] 16,001/35,640 44.90% ETA=0.15min final test
+09:10:23 [█████████████░░░░░░░░░░░░░░░░░] 16,251/35,640 45.60% ETA=0.15min final test
+09:10:23 [█████████████░░░░░░░░░░░░░░░░░] 16,501/35,640 46.30% ETA=0.15min final test
+09:10:24 [██████████████░░░░░░░░░░░░░░░░] 16,751/35,640 47.00% ETA=0.14min final test
+09:10:24 [██████████████░░░░░░░░░░░░░░░░] 17,001/35,640 47.70% ETA=0.14min final test
+09:10:24 [██████████████░░░░░░░░░░░░░░░░] 17,251/35,640 48.40% ETA=0.14min final test
+09:10:24 [██████████████░░░░░░░░░░░░░░░░] 17,501/35,640 49.10% ETA=0.14min final test
+09:10:24 [██████████████░░░░░░░░░░░░░░░░] 17,751/35,640 49.81% ETA=0.14min final test
+09:10:24 [███████████████░░░░░░░░░░░░░░░] 18,001/35,640 50.51% ETA=0.13min final test
+09:10:24 [███████████████░░░░░░░░░░░░░░░] 18,251/35,640 51.21% ETA=0.13min final test
+09:10:24 [███████████████░░░░░░░░░░░░░░░] 18,501/35,640 51.91% ETA=0.13min final test
+09:10:24 [███████████████░░░░░░░░░░░░░░░] 18,751/35,640 52.61% ETA=0.13min final test
+09:10:24 [███████████████░░░░░░░░░░░░░░░] 19,001/35,640 53.31% ETA=0.13min final test
+09:10:25 [████████████████░░░░░░░░░░░░░░] 19,251/35,640 54.02% ETA=0.12min final test
+09:10:25 [████████████████░░░░░░░░░░░░░░] 19,501/35,640 54.72% ETA=0.12min final test
+09:10:25 [████████████████░░░░░░░░░░░░░░] 19,751/35,640 55.42% ETA=0.12min final test
+09:10:25 [████████████████░░░░░░░░░░░░░░] 20,001/35,640 56.12% ETA=0.12min final test
+09:10:25 [█████████████████░░░░░░░░░░░░░] 20,251/35,640 56.82% ETA=0.12min final test
+09:10:25 [█████████████████░░░░░░░░░░░░░] 20,501/35,640 57.52% ETA=0.11min final test
+09:10:25 [█████████████████░░░░░░░░░░░░░] 20,751/35,640 58.22% ETA=0.11min final test
+09:10:25 [█████████████████░░░░░░░░░░░░░] 21,001/35,640 58.93% ETA=0.11min final test
+09:10:25 [█████████████████░░░░░░░░░░░░░] 21,251/35,640 59.63% ETA=0.11min final test
+09:10:26 [██████████████████░░░░░░░░░░░░] 21,501/35,640 60.33% ETA=0.11min final test
+09:10:26 [██████████████████░░░░░░░░░░░░] 21,751/35,640 61.03% ETA=0.10min final test
+09:10:26 [██████████████████░░░░░░░░░░░░] 22,001/35,640 61.73% ETA=0.10min final test
+09:10:26 [██████████████████░░░░░░░░░░░░] 22,251/35,640 62.43% ETA=0.10min final test
+09:10:26 [██████████████████░░░░░░░░░░░░] 22,501/35,640 63.13% ETA=0.10min final test
+09:10:26 [███████████████████░░░░░░░░░░░] 22,751/35,640 63.84% ETA=0.10min final test
+09:10:26 [███████████████████░░░░░░░░░░░] 23,001/35,640 64.54% ETA=0.10min final test
+09:10:26 [███████████████████░░░░░░░░░░░] 23,251/35,640 65.24% ETA=0.09min final test
+09:10:27 [███████████████████░░░░░░░░░░░] 23,501/35,640 65.94% ETA=0.09min final test
+09:10:27 [███████████████████░░░░░░░░░░░] 23,751/35,640 66.64% ETA=0.09min final test
+09:10:27 [████████████████████░░░░░░░░░░] 24,001/35,640 67.34% ETA=0.09min final test
+09:10:27 [████████████████████░░░░░░░░░░] 24,251/35,640 68.04% ETA=0.09min final test
+09:10:27 [████████████████████░░░░░░░░░░] 24,501/35,640 68.75% ETA=0.08min final test
+09:10:27 [████████████████████░░░░░░░░░░] 24,751/35,640 69.45% ETA=0.08min final test
+09:10:27 [█████████████████████░░░░░░░░░] 25,001/35,640 70.15% ETA=0.08min final test
+09:10:27 [█████████████████████░░░░░░░░░] 25,251/35,640 70.85% ETA=0.08min final test
+09:10:27 [█████████████████████░░░░░░░░░] 25,501/35,640 71.55% ETA=0.08min final test
+09:10:27 [█████████████████████░░░░░░░░░] 25,751/35,640 72.25% ETA=0.07min final test
+09:10:28 [█████████████████████░░░░░░░░░] 26,001/35,640 72.95% ETA=0.07min final test
+09:10:28 [██████████████████████░░░░░░░░] 26,251/35,640 73.66% ETA=0.07min final test
+09:10:28 [██████████████████████░░░░░░░░] 26,501/35,640 74.36% ETA=0.07min final test
+09:10:28 [██████████████████████░░░░░░░░] 26,751/35,640 75.06% ETA=0.07min final test
+09:10:28 [██████████████████████░░░░░░░░] 27,001/35,640 75.76% ETA=0.06min final test
+09:10:28 [██████████████████████░░░░░░░░] 27,251/35,640 76.46% ETA=0.06min final test
+09:10:28 [███████████████████████░░░░░░░] 27,501/35,640 77.16% ETA=0.06min final test
+09:10:28 [███████████████████████░░░░░░░] 27,751/35,640 77.86% ETA=0.06min final test
+09:10:28 [███████████████████████░░░░░░░] 28,001/35,640 78.57% ETA=0.06min final test
+09:10:29 [███████████████████████░░░░░░░] 28,251/35,640 79.27% ETA=0.06min final test
+09:10:29 [███████████████████████░░░░░░░] 28,501/35,640 79.97% ETA=0.05min final test
+09:10:29 [████████████████████████░░░░░░] 28,751/35,640 80.67% ETA=0.05min final test
+09:10:29 [████████████████████████░░░░░░] 29,001/35,640 81.37% ETA=0.05min final test
+09:10:29 [████████████████████████░░░░░░] 29,251/35,640 82.07% ETA=0.05min final test
+09:10:30 [████████████████████████░░░░░░] 29,501/35,640 82.77% ETA=0.05min final test
+09:10:30 [█████████████████████████░░░░░] 29,751/35,640 83.48% ETA=0.05min final test
+09:10:30 [█████████████████████████░░░░░] 30,001/35,640 84.18% ETA=0.04min final test
+09:10:30 [█████████████████████████░░░░░] 30,251/35,640 84.88% ETA=0.04min final test
+09:10:30 [█████████████████████████░░░░░] 30,501/35,640 85.58% ETA=0.04min final test
+09:10:31 [█████████████████████████░░░░░] 30,751/35,640 86.28% ETA=0.04min final test
+09:10:31 [██████████████████████████░░░░] 31,001/35,640 86.98% ETA=0.04min final test
+09:10:31 [██████████████████████████░░░░] 31,251/35,640 87.69% ETA=0.03min final test
+09:10:31 [██████████████████████████░░░░] 31,501/35,640 88.39% ETA=0.03min final test
+09:10:31 [██████████████████████████░░░░] 31,751/35,640 89.09% ETA=0.03min final test
+09:10:31 [██████████████████████████░░░░] 32,001/35,640 89.79% ETA=0.03min final test
+09:10:31 [███████████████████████████░░░] 32,251/35,640 90.49% ETA=0.03min final test
+09:10:31 [███████████████████████████░░░] 32,501/35,640 91.19% ETA=0.03min final test
+09:10:32 [███████████████████████████░░░] 32,751/35,640 91.89% ETA=0.02min final test
+09:10:32 [███████████████████████████░░░] 33,001/35,640 92.60% ETA=0.02min final test
+09:10:32 [███████████████████████████░░░] 33,251/35,640 93.30% ETA=0.02min final test
+09:10:32 [████████████████████████████░░] 33,501/35,640 94.00% ETA=0.02min final test
+09:10:33 [████████████████████████████░░] 33,751/35,640 94.70% ETA=0.02min final test
+09:10:33 [████████████████████████████░░] 34,001/35,640 95.40% ETA=0.01min final test
+09:10:33 [████████████████████████████░░] 34,251/35,640 96.10% ETA=0.01min final test
+09:10:33 [█████████████████████████████░] 34,501/35,640 96.80% ETA=0.01min final test
+09:10:33 [█████████████████████████████░] 34,751/35,640 97.51% ETA=0.01min final test
+09:10:33 [█████████████████████████████░] 35,001/35,640 98.21% ETA=0.01min final test
+09:10:34 [█████████████████████████████░] 35,251/35,640 98.91% ETA=0.00min final test
+09:10:34 [█████████████████████████████░] 35,501/35,640 99.61% ETA=0.00min final test
+09:10:34 [██████████████████████████████] 35,640/35,640 100.00% ETA=0.00min final test
+09:10:36 [TABLE] C07_final_results rows=320,760
+
+====================================================================================================
+09:10:36 C11: CROSS-MODEL AND CROSS-DATASET TRANSFER
+====================================================================================================
+09:10:37 Transfer: model gemma train= 6000 test= 6930
+09:10:39 Transfer: model mistral train= 6000 test= 6930
+09:10:40 Transfer: model qwen train= 6000 test= 6930
+09:10:42 Transfer: dataset mkqa train= 1800 test= 16800
+09:10:43 Transfer: dataset qald10 train= 7200 test= 3990
+09:10:43 [TABLE] C11_transfer rows=41,580
+
+====================================================================================================
+09:10:43 FINAL SUMMARY TABLES
+====================================================================================================
+09:10:46 [TABLE] SUMMARY_null_model rows=36
+09:10:46 [TABLE] SUMMARY_fact_strata rows=36
+09:10:46 [TABLE] SUMMARY_final_methods rows=648
+09:10:46 [TABLE] SUMMARY_transfer rows=72
+
+====================================================================================================
+09:10:46 FINAL STATISTICAL TESTS
+====================================================================================================
+09:10:46 [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 1/96 1.04% ETA=0.04min statistics
+09:10:46 [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 6/96 6.25% ETA=0.03min statistics
+09:10:46 [███░░░░░░░░░░░░░░░░░░░░░░░░░░░] 11/96 11.46% ETA=0.02min statistics
+09:10:46 [█████░░░░░░░░░░░░░░░░░░░░░░░░░] 16/96 16.67% ETA=0.02min statistics
+09:10:46 [██████░░░░░░░░░░░░░░░░░░░░░░░░] 21/96 21.88% ETA=0.02min statistics
+09:10:46 [████████░░░░░░░░░░░░░░░░░░░░░░] 26/96 27.08% ETA=0.02min statistics
+09:10:46 [█████████░░░░░░░░░░░░░░░░░░░░░] 31/96 32.29% ETA=0.01min statistics
+09:10:46 [███████████░░░░░░░░░░░░░░░░░░░] 36/96 37.50% ETA=0.01min statistics
+09:10:47 [████████████░░░░░░░░░░░░░░░░░░] 41/96 42.71% ETA=0.01min statistics
+09:10:47 [██████████████░░░░░░░░░░░░░░░░] 46/96 47.92% ETA=0.01min statistics
+09:10:47 [███████████████░░░░░░░░░░░░░░░] 51/96 53.12% ETA=0.01min statistics
+09:10:47 [█████████████████░░░░░░░░░░░░░] 56/96 58.33% ETA=0.01min statistics
+09:10:47 [███████████████████░░░░░░░░░░░] 61/96 63.54% ETA=0.01min statistics
+09:10:47 [████████████████████░░░░░░░░░░] 66/96 68.75% ETA=0.01min statistics
+09:10:47 [██████████████████████░░░░░░░░] 71/96 73.96% ETA=0.00min statistics
+09:10:47 [███████████████████████░░░░░░░] 76/96 79.17% ETA=0.00min statistics
+09:10:47 [█████████████████████████░░░░░] 81/96 84.38% ETA=0.00min statistics
+09:10:47 [██████████████████████████░░░░] 86/96 89.58% ETA=0.00min statistics
+09:10:47 [████████████████████████████░░] 91/96 94.79% ETA=0.00min statistics
+09:10:47 [██████████████████████████████] 96/96 100.00% ETA=0.00min statistics
+09:10:47 [TABLE] FINAL_statistics rows=96
+
+====================================================================================================
+09:10:47 R01: EXPECTED VS OBSERVED CONSENSUS LOSS
+====================================================================================================
+mkqa gemma english Nq=80 Observed=+0.1800 Marginal=+0.2015 Finite=-0.0148 Residual=-0.0067
+mkqa gemma native Nq=80 Observed=+0.2700 Marginal=+0.2816 Finite=-0.0106 Residual=-0.0010
+mkqa mistral english Nq=80 Observed=+0.2675 Marginal=+0.2684 Finite=+0.0005 Residual=-0.0014
+mkqa mistral native Nq=80 Observed=+0.3675 Marginal=+0.3773 Finite=-0.0082 Residual=-0.0016
+mkqa qwen english Nq=80 Observed=+0.1725 Marginal=+0.1887 Finite=-0.0147 Residual=-0.0015
+mkqa qwen native Nq=80 Observed=+0.2225 Marginal=+0.2192 Finite=+0.0021 Residual=+0.0012
+qald10 gemma english Nq=19 Observed=+0.2041 Marginal=+0.2109 Finite=-0.0081 Residual=+0.0013
+qald10 gemma native Nq=19 Observed=+0.2503 Marginal=+0.2633 Finite=-0.0157 Residual=+0.0027
+qald10 mistral english Nq=19 Observed=+0.3381 Marginal=+0.3435 Finite=-0.0023 Residual=-0.0032
+qald10 mistral native Nq=19 Observed=+0.4786 Marginal=+0.4738 Finite=+0.0014 Residual=+0.0033
+qald10 qwen english Nq=19 Observed=+0.2334 Marginal=+0.2492 Finite=-0.0226 Residual=+0.0067
+qald10 qwen native Nq=19 Observed=+0.3027 Marginal=+0.3008 Finite=-0.0012 Residual=+0.0031
+
+====================================================================================================
+09:10:47 R02: SINGLE VS MULTIPLE FACTS
+====================================================================================================
+mkqa gemma english single_fact Nq=80 Observed=+0.1800 Marginal=+0.2015 Residual=-0.0067
+mkqa gemma native single_fact Nq=80 Observed=+0.2700 Marginal=+0.2816 Residual=-0.0010
+mkqa mistral english single_fact Nq=80 Observed=+0.2675 Marginal=+0.2684 Residual=-0.0014
+mkqa mistral native single_fact Nq=80 Observed=+0.3675 Marginal=+0.3773 Residual=-0.0016
+mkqa qwen english single_fact Nq=80 Observed=+0.1725 Marginal=+0.1887 Residual=-0.0015
+mkqa qwen native single_fact Nq=80 Observed=+0.2225 Marginal=+0.2192 Residual=+0.0012
+qald10 gemma english multi_fact Nq=19 Observed=+0.2041 Marginal=+0.2109 Residual=+0.0013
+qald10 gemma native multi_fact Nq=19 Observed=+0.2503 Marginal=+0.2633 Residual=+0.0027
+qald10 mistral english multi_fact Nq=19 Observed=+0.3381 Marginal=+0.3435 Residual=-0.0032
+qald10 mistral native multi_fact Nq=19 Observed=+0.4786 Marginal=+0.4738 Residual=+0.0033
+qald10 qwen english multi_fact Nq=19 Observed=+0.2334 Marginal=+0.2492 Residual=+0.0067
+qald10 qwen native multi_fact Nq=19 Observed=+0.3027 Marginal=+0.3008 Residual=+0.0031
+
+====================================================================================================
+09:10:47 R03: FINAL METHOD RANKING
+====================================================================================================
+2 mono_en at_least_two F1=0.4068
+2 mono_en best_response F1=0.4415
+2 mono_en calsf_full F1=0.4183
+2 mono_en calsf_no_reliability F1=0.4220
+2 mono_en calsf_no_support F1=0.3919
+2 mono_en calsf_support_only F1=0.4214
+2 mono_en majority F1=0.4068
+2 mono_en union F1=0.4214
+2 mono_en weighted_vote F1=0.4214
+2 multi_en at_least_two F1=0.1459
+2 multi_en best_response F1=0.4094
+2 multi_en calsf_full F1=0.3579
+2 multi_en calsf_no_reliability F1=0.3665
+2 multi_en calsf_no_support F1=0.3519
+2 multi_en calsf_support_only F1=0.3613
+2 multi_en majority F1=0.1459
+2 multi_en union F1=0.3613
+2 multi_en weighted_vote F1=0.3823
+3 mono_en at_least_two F1=0.4219
+3 mono_en best_response F1=0.4429
+3 mono_en calsf_full F1=0.4206
+3 mono_en calsf_no_reliability F1=0.4223
+3 mono_en calsf_no_support F1=0.3851
+3 mono_en calsf_support_only F1=0.4216
+3 mono_en majority F1=0.4219
+3 mono_en union F1=0.4216
+3 mono_en weighted_vote F1=0.4219
+3 multi_en at_least_two F1=0.2387
+3 multi_en best_response F1=0.3898
+3 multi_en calsf_full F1=0.3290
+3 multi_en calsf_no_reliability F1=0.3253
+3 multi_en calsf_no_support F1=0.3139
+3 multi_en calsf_support_only F1=0.3160
+3 multi_en majority F1=0.2387
+3 multi_en union F1=0.3160
+3 multi_en weighted_vote F1=0.2601
+4 mono_en at_least_two F1=0.4249
+4 mono_en best_response F1=0.4449
+4 mono_en calsf_full F1=0.4221
+4 mono_en calsf_no_reliability F1=0.4234
+4 mono_en calsf_no_support F1=0.3861
+4 mono_en calsf_support_only F1=0.4229
+4 mono_en majority F1=0.4196
+4 mono_en union F1=0.4229
+4 mono_en weighted_vote F1=0.4249
+4 multi_en at_least_two F1=0.3078
+4 multi_en best_response F1=0.3695
+4 multi_en calsf_full F1=0.3059
+4 multi_en calsf_no_reliability F1=0.3438
+4 multi_en calsf_no_support F1=0.2890
+4 multi_en calsf_support_only F1=0.2820
+4 multi_en majority F1=0.1069
+4 multi_en union F1=0.2820
+4 multi_en weighted_vote F1=0.2549
+
+====================================================================================================
+09:10:47 R04: FINAL CALS-F RESULTS K=4
+====================================================================================================
+mkqa gemma english mono_en at_least_two P=0.4060 R=0.4525 F1=0.4179
+mkqa gemma english mono_en best_response P=0.4075 R=0.4475 F1=0.4164
+mkqa gemma english mono_en calsf_full P=0.4079 R=0.4675 F1=0.4225
+mkqa gemma english mono_en calsf_no_reliability P=0.4079 R=0.4675 F1=0.4225
+mkqa gemma english mono_en calsf_no_support P=0.4079 R=0.4675 F1=0.4225
+mkqa gemma english mono_en calsf_support_only P=0.4079 R=0.4675 F1=0.4225
+mkqa gemma english mono_en majority P=0.3958 R=0.4300 F1=0.4043
+mkqa gemma english mono_en union P=0.4079 R=0.4675 F1=0.4225
+mkqa gemma english mono_en weighted_vote P=0.4060 R=0.4525 F1=0.4179
+mkqa gemma english multi_en at_least_two P=0.3725 R=0.4075 F1=0.3821
+mkqa gemma english multi_en best_response P=0.4016 R=0.4425 F1=0.4104
+mkqa gemma english multi_en calsf_full P=0.2403 R=0.5075 F1=0.3078
+mkqa gemma english multi_en calsf_no_reliability P=0.3003 R=0.4525 F1=0.3448
+mkqa gemma english multi_en calsf_no_support P=0.2317 R=0.5075 F1=0.2995
+mkqa gemma english multi_en calsf_support_only P=0.2316 R=0.5075 F1=0.2994
+mkqa gemma english multi_en majority P=0.2162 R=0.2225 F1=0.2183
+mkqa gemma english multi_en union P=0.2316 R=0.5075 F1=0.2994
+mkqa gemma english multi_en weighted_vote P=0.3652 R=0.3950 F1=0.3732
+mkqa gemma native mono_en at_least_two P=0.4056 R=0.4500 F1=0.4161
+mkqa gemma native mono_en best_response P=0.4121 R=0.4525 F1=0.4211
+mkqa gemma native mono_en calsf_full P=0.4110 R=0.4600 F1=0.4219
+mkqa gemma native mono_en calsf_no_reliability P=0.4110 R=0.4600 F1=0.4219
+mkqa gemma native mono_en calsf_no_support P=0.4110 R=0.4600 F1=0.4219
+mkqa gemma native mono_en calsf_support_only P=0.4110 R=0.4600 F1=0.4219
+mkqa gemma native mono_en majority P=0.4030 R=0.4350 F1=0.4106
+mkqa gemma native mono_en union P=0.4110 R=0.4600 F1=0.4219
+mkqa gemma native mono_en weighted_vote P=0.4056 R=0.4500 F1=0.4161
+mkqa gemma native multi_en at_least_two P=0.3321 R=0.3450 F1=0.3362
+mkqa gemma native multi_en best_response P=0.4104 R=0.4500 F1=0.4189
+mkqa gemma native multi_en calsf_full P=0.2160 R=0.4825 F1=0.2861
+mkqa gemma native multi_en calsf_no_reliability P=0.2136 R=0.4725 F1=0.2813
+mkqa gemma native multi_en calsf_no_support P=0.1929 R=0.4825 F1=0.2639
+mkqa gemma native multi_en calsf_support_only P=0.1699 R=0.4925 F1=0.2420
+mkqa gemma native multi_en majority P=0.0638 R=0.0650 F1=0.0642
+mkqa gemma native multi_en union P=0.1699 R=0.4925 F1=0.2420
+mkqa gemma native multi_en weighted_vote P=0.3321 R=0.3450 F1=0.3362
+mkqa mistral english mono_en at_least_two P=0.3520 R=0.4000 F1=0.3638
+mkqa mistral english mono_en best_response P=0.3487 R=0.3950 F1=0.3605
+mkqa mistral english mono_en calsf_full P=0.3354 R=0.4200 F1=0.3556
+mkqa mistral english mono_en calsf_no_reliability P=0.3352 R=0.4200 F1=0.3553
+mkqa mistral english mono_en calsf_no_support P=0.3345 R=0.4200 F1=0.3544
+mkqa mistral english mono_en calsf_support_only P=0.3336 R=0.4200 F1=0.3535
+mkqa mistral english mono_en majority P=0.3606 R=0.4000 F1=0.3721
+mkqa mistral english mono_en union P=0.3336 R=0.4200 F1=0.3535
+mkqa mistral english mono_en weighted_vote P=0.3520 R=0.4000 F1=0.3638
+mkqa mistral english multi_en at_least_two P=0.2499 R=0.2825 F1=0.2598
+mkqa mistral english multi_en best_response P=0.3461 R=0.3975 F1=0.3588
+mkqa mistral english multi_en calsf_full P=0.2466 R=0.4025 F1=0.2869
+mkqa mistral english multi_en calsf_no_reliability P=0.2839 R=0.3725 F1=0.3068
+mkqa mistral english multi_en calsf_no_support P=0.2071 R=0.4450 F1=0.2578
+mkqa mistral english multi_en calsf_support_only P=0.1622 R=0.4450 F1=0.2216
+mkqa mistral english multi_en majority P=0.1575 R=0.1600 F1=0.1583
+mkqa mistral english multi_en union P=0.1622 R=0.4450 F1=0.2216
+mkqa mistral english multi_en weighted_vote P=0.2453 R=0.2700 F1=0.2527
+mkqa mistral native mono_en at_least_two P=0.3432 R=0.4025 F1=0.3584
+mkqa mistral native mono_en best_response P=0.3508 R=0.4000 F1=0.3636
+mkqa mistral native mono_en calsf_full P=0.3398 R=0.4325 F1=0.3617
+mkqa mistral native mono_en calsf_no_reliability P=0.3396 R=0.4325 F1=0.3615
+mkqa mistral native mono_en calsf_no_support P=0.3394 R=0.4325 F1=0.3611
+mkqa mistral native mono_en calsf_support_only P=0.3394 R=0.4325 F1=0.3611
+mkqa mistral native mono_en majority P=0.3454 R=0.3800 F1=0.3557
+mkqa mistral native mono_en union P=0.3394 R=0.4325 F1=0.3611
+mkqa mistral native mono_en weighted_vote P=0.3432 R=0.4025 F1=0.3584
+mkqa mistral native multi_en at_least_two P=0.1837 R=0.1950 F1=0.1875
+mkqa mistral native multi_en best_response P=0.3469 R=0.4025 F1=0.3611
+mkqa mistral native multi_en calsf_full P=0.3422 R=0.4050 F1=0.3590
+mkqa mistral native multi_en calsf_no_reliability P=0.2584 R=0.3875 F1=0.2936
+mkqa mistral native multi_en calsf_no_support P=0.2484 R=0.4350 F1=0.2942
+mkqa mistral native multi_en calsf_support_only P=0.1271 R=0.4500 F1=0.1938
+mkqa mistral native multi_en majority P=0.0550 R=0.0550 F1=0.0550
+mkqa mistral native multi_en union P=0.1271 R=0.4500 F1=0.1938
+mkqa mistral native multi_en weighted_vote P=0.1837 R=0.1950 F1=0.1875
+mkqa qwen english mono_en at_least_two P=0.2158 R=0.2325 F1=0.2200
+mkqa qwen english mono_en best_response P=0.2161 R=0.2450 F1=0.2203
+mkqa qwen english mono_en calsf_full P=0.2083 R=0.2250 F1=0.2125
+mkqa qwen english mono_en calsf_no_reliability P=0.2282 R=0.2775 F1=0.2398
+mkqa qwen english mono_en calsf_no_support P=0.0000 R=0.0000 F1=0.0000
+mkqa qwen english mono_en calsf_support_only P=0.2232 R=0.2775 F1=0.2365
+mkqa qwen english mono_en majority P=0.2008 R=0.2175 F1=0.2050
+mkqa qwen english mono_en union P=0.2232 R=0.2775 F1=0.2365
+mkqa qwen english mono_en weighted_vote P=0.2158 R=0.2325 F1=0.2200
+mkqa qwen english multi_en at_least_two P=0.1917 R=0.1950 F1=0.1924
+mkqa qwen english multi_en best_response P=0.1971 R=0.2300 F1=0.2029
+mkqa qwen english multi_en calsf_full P=0.2220 R=0.2825 F1=0.2377
+mkqa qwen english multi_en calsf_no_reliability P=0.2115 R=0.2925 F1=0.2311
+mkqa qwen english multi_en calsf_no_support P=0.1833 R=0.2625 F1=0.2023
+mkqa qwen english multi_en calsf_support_only P=0.1504 R=0.3350 F1=0.1957
+mkqa qwen english multi_en majority P=0.0925 R=0.0925 F1=0.0925
+mkqa qwen english multi_en union P=0.1504 R=0.3350 F1=0.1957
+mkqa qwen english multi_en weighted_vote P=0.1504 R=0.1525 F1=0.1507
+mkqa qwen native mono_en at_least_two P=0.2098 R=0.2325 F1=0.2150
+mkqa qwen native mono_en best_response P=0.2061 R=0.2350 F1=0.2103
+mkqa qwen native mono_en calsf_full P=0.2121 R=0.2325 F1=0.2175
+mkqa qwen native mono_en calsf_no_reliability P=0.1981 R=0.2475 F1=0.2096
+mkqa qwen native mono_en calsf_no_support P=0.0000 R=0.0000 F1=0.0000
+mkqa qwen native mono_en calsf_support_only P=0.1931 R=0.2475 F1=0.2062
+mkqa qwen native mono_en majority P=0.2083 R=0.2250 F1=0.2125
+mkqa qwen native mono_en union P=0.1931 R=0.2475 F1=0.2062
+mkqa qwen native mono_en weighted_vote P=0.2098 R=0.2325 F1=0.2150
+mkqa qwen native multi_en at_least_two P=0.1163 R=0.1175 F1=0.1167
+mkqa qwen native multi_en best_response P=0.1269 R=0.1450 F1=0.1298
+mkqa qwen native multi_en calsf_full P=0.1130 R=0.1625 F1=0.1270
+mkqa qwen native multi_en calsf_no_reliability P=0.1688 R=0.2400 F1=0.1865
+mkqa qwen native multi_en calsf_no_support P=0.0791 R=0.1175 F1=0.0897
+mkqa qwen native multi_en calsf_support_only P=0.1304 R=0.2925 F1=0.1715
+mkqa qwen native multi_en majority P=0.0300 R=0.0300 F1=0.0300
+mkqa qwen native multi_en union P=0.1304 R=0.2925 F1=0.1715
+mkqa qwen native multi_en weighted_vote P=0.0300 R=0.0300 F1=0.0300
+qald10 gemma english mono_en at_least_two P=0.6674 R=0.5228 F1=0.5604
+qald10 gemma english mono_en best_response P=0.6628 R=0.5947 F1=0.6116
+qald10 gemma english mono_en calsf_full P=0.6615 R=0.5333 F1=0.5629
+qald10 gemma english mono_en calsf_no_reliability P=0.6615 R=0.5333 F1=0.5629
+qald10 gemma english mono_en calsf_no_support P=0.6615 R=0.5333 F1=0.5629
+qald10 gemma english mono_en calsf_support_only P=0.6615 R=0.5333 F1=0.5629
+qald10 gemma english mono_en majority P=0.6737 R=0.5070 F1=0.5538
+qald10 gemma english mono_en union P=0.6615 R=0.5333 F1=0.5629
+qald10 gemma english mono_en weighted_vote P=0.6674 R=0.5228 F1=0.5604
+qald10 gemma english multi_en at_least_two P=0.5942 R=0.4523 F1=0.4906
+qald10 gemma english multi_en best_response P=0.5481 R=0.5037 F1=0.5002
+qald10 gemma english multi_en calsf_full P=0.3893 R=0.5820 F1=0.4217
+qald10 gemma english multi_en calsf_no_reliability P=0.4898 R=0.5522 F1=0.4802
+qald10 gemma english multi_en calsf_no_support P=0.3893 R=0.5820 F1=0.4217
+qald10 gemma english multi_en calsf_support_only P=0.3893 R=0.5820 F1=0.4217
+qald10 gemma english multi_en majority P=0.4158 R=0.2681 F1=0.3086
+qald10 gemma english multi_en union P=0.3893 R=0.5820 F1=0.4217
+qald10 gemma english multi_en weighted_vote P=0.6021 R=0.4439 F1=0.4853
+qald10 gemma native mono_en at_least_two P=0.6547 R=0.5133 F1=0.5508
+qald10 gemma native mono_en best_response P=0.6470 R=0.5789 F1=0.5958
+qald10 gemma native mono_en calsf_full P=0.6477 R=0.5596 F1=0.5736
+qald10 gemma native mono_en calsf_no_reliability P=0.6477 R=0.5596 F1=0.5736
+qald10 gemma native mono_en calsf_no_support P=0.6477 R=0.5596 F1=0.5736
+qald10 gemma native mono_en calsf_support_only P=0.6477 R=0.5596 F1=0.5736
+qald10 gemma native mono_en majority P=0.6684 R=0.5070 F1=0.5508
+qald10 gemma native mono_en union P=0.6477 R=0.5596 F1=0.5736
+qald10 gemma native mono_en weighted_vote P=0.6547 R=0.5133 F1=0.5508
+qald10 gemma native multi_en at_least_two P=0.5070 R=0.3593 F1=0.3981
+qald10 gemma native multi_en best_response P=0.6386 R=0.5884 F1=0.5981
+qald10 gemma native multi_en calsf_full P=0.2522 R=0.6257 F1=0.3441
+qald10 gemma native multi_en calsf_no_reliability P=0.2534 R=0.6257 F1=0.3454
+qald10 gemma native multi_en calsf_no_support P=0.2522 R=0.6257 F1=0.3441
+qald10 gemma native multi_en calsf_support_only P=0.2522 R=0.6257 F1=0.3441
+qald10 gemma native multi_en majority P=0.0947 R=0.0298 F1=0.0453
+qald10 gemma native multi_en union P=0.2522 R=0.6257 F1=0.3441
+qald10 gemma native multi_en weighted_vote P=0.5070 R=0.3593 F1=0.3981
+qald10 mistral english mono_en at_least_two P=0.6807 R=0.5404 F1=0.5709
+qald10 mistral english mono_en best_response P=0.6730 R=0.5835 F1=0.6042
+qald10 mistral english mono_en calsf_full P=0.6519 R=0.5456 F1=0.5529
+qald10 mistral english mono_en calsf_no_reliability P=0.6519 R=0.5456 F1=0.5529
+qald10 mistral english mono_en calsf_no_support P=0.6519 R=0.5456 F1=0.5529
+qald10 mistral english mono_en calsf_support_only P=0.6519 R=0.5456 F1=0.5529
+qald10 mistral english mono_en majority P=0.6786 R=0.5018 F1=0.5503
+qald10 mistral english mono_en union P=0.6519 R=0.5456 F1=0.5529
+qald10 mistral english mono_en weighted_vote P=0.6807 R=0.5404 F1=0.5709
+qald10 mistral english multi_en at_least_two P=0.4896 R=0.3575 F1=0.3971
+qald10 mistral english multi_en best_response P=0.6656 R=0.5730 F1=0.5963
+qald10 mistral english multi_en calsf_full P=0.2965 R=0.5861 F1=0.3552
+qald10 mistral english multi_en calsf_no_reliability P=0.4912 R=0.5372 F1=0.4681
+qald10 mistral english multi_en calsf_no_support P=0.2965 R=0.5861 F1=0.3552
+qald10 mistral english multi_en calsf_support_only P=0.2965 R=0.5861 F1=0.3552
+qald10 mistral english multi_en majority P=0.2421 R=0.1270 F1=0.1565
+qald10 mistral english multi_en union P=0.2965 R=0.5861 F1=0.3552
+qald10 mistral english multi_en weighted_vote P=0.4982 R=0.3523 F1=0.3940
+qald10 mistral native mono_en at_least_two P=0.6754 R=0.5246 F1=0.5602
+qald10 mistral native mono_en best_response P=0.6754 R=0.5860 F1=0.6066
+qald10 mistral native mono_en calsf_full P=0.6544 R=0.5246 F1=0.5461
+qald10 mistral native mono_en calsf_no_reliability P=0.6544 R=0.5246 F1=0.5461
+qald10 mistral native mono_en calsf_no_support P=0.6544 R=0.5246 F1=0.5461
+qald10 mistral native mono_en calsf_support_only P=0.6544 R=0.5246 F1=0.5461
+qald10 mistral native mono_en majority P=0.6754 R=0.5140 F1=0.5573
+qald10 mistral native mono_en union P=0.6544 R=0.5246 F1=0.5461
+qald10 mistral native mono_en weighted_vote P=0.6754 R=0.5246 F1=0.5602
+qald10 mistral native multi_en at_least_two P=0.4122 R=0.2723 F1=0.3133
+qald10 mistral native multi_en best_response P=0.1268 R=0.1358 F1=0.1293
+qald10 mistral native multi_en calsf_full P=0.2226 R=0.5909 F1=0.3122
+qald10 mistral native multi_en calsf_no_reliability P=0.3974 R=0.5333 F1=0.4136
+qald10 mistral native multi_en calsf_no_support P=0.2224 R=0.5909 F1=0.3120
+qald10 mistral native multi_en calsf_support_only P=0.2224 R=0.5909 F1=0.3120
+qald10 mistral native multi_en majority P=0.0632 R=0.0189 F1=0.0268
+qald10 mistral native multi_en union P=0.2224 R=0.5909 F1=0.3120
+qald10 mistral native multi_en weighted_vote P=0.4143 R=0.2702 F1=0.3113
+qald10 qwen english mono_en at_least_two P=0.5497 R=0.4118 F1=0.4370
+qald10 qwen english mono_en best_response P=0.5137 R=0.4844 F1=0.4613
+qald10 qwen english mono_en calsf_full P=0.5186 R=0.5115 F1=0.4420
+qald10 qwen english mono_en calsf_no_reliability P=0.5192 R=0.4904 F1=0.4403
+qald10 qwen english mono_en calsf_no_support P=0.5186 R=0.5115 F1=0.4420
+qald10 qwen english mono_en calsf_support_only P=0.5186 R=0.5115 F1=0.4420
+qald10 qwen english mono_en majority P=0.5833 R=0.3876 F1=0.4388
+qald10 qwen english mono_en union P=0.5186 R=0.5115 F1=0.4420
+qald10 qwen english mono_en weighted_vote P=0.5497 R=0.4118 F1=0.4370
+qald10 qwen english multi_en at_least_two P=0.5511 R=0.2715 F1=0.3506
+qald10 qwen english multi_en best_response P=0.4810 R=0.3373 F1=0.3620
+qald10 qwen english multi_en calsf_full P=0.2535 R=0.5431 F1=0.3222
+qald10 qwen english multi_en calsf_no_reliability P=0.3806 R=0.4939 F1=0.3887
+qald10 qwen english multi_en calsf_no_support P=0.2535 R=0.5431 F1=0.3222
+qald10 qwen english multi_en calsf_support_only P=0.2535 R=0.5431 F1=0.3222
+qald10 qwen english multi_en majority P=0.1474 R=0.0481 F1=0.0691
+qald10 qwen english multi_en union P=0.2535 R=0.5431 F1=0.3222
+qald10 qwen english multi_en weighted_vote P=0.1474 R=0.0481 F1=0.0691
+qald10 qwen native mono_en at_least_two P=0.5214 R=0.4220 F1=0.4279
+qald10 qwen native mono_en best_response P=0.5192 R=0.4918 F1=0.4670
+qald10 qwen native mono_en calsf_full P=0.4799 R=0.4409 F1=0.3961
+qald10 qwen native mono_en calsf_no_reliability P=0.4791 R=0.4304 F1=0.3942
+qald10 qwen native mono_en calsf_no_support P=0.4799 R=0.4409 F1=0.3961
+qald10 qwen native mono_en calsf_support_only P=0.4799 R=0.4409 F1=0.3961
+qald10 qwen native mono_en majority P=0.5464 R=0.3851 F1=0.4236
+qald10 qwen native mono_en union P=0.4799 R=0.4409 F1=0.3961
+qald10 qwen native mono_en weighted_vote P=0.5214 R=0.4220 F1=0.4279
+qald10 qwen native multi_en at_least_two P=0.4584 R=0.1957 F1=0.2693
+qald10 qwen native multi_en best_response P=0.5061 R=0.3432 F1=0.3662
+qald10 qwen native multi_en calsf_full P=0.2520 R=0.5089 F1=0.3107
+qald10 qwen native multi_en calsf_no_reliability P=0.3978 R=0.4466 F1=0.3861
+qald10 qwen native multi_en calsf_no_support P=0.2468 R=0.5089 F1=0.3055
+qald10 qwen native multi_en calsf_support_only P=0.2457 R=0.5089 F1=0.3045
+qald10 qwen native multi_en majority P=0.1053 R=0.0407 F1=0.0579
+qald10 qwen native multi_en union P=0.2457 R=0.5089 F1=0.3045
+qald10 qwen native multi_en weighted_vote P=0.1474 R=0.0490 F1=0.0705
+
+====================================================================================================
+09:10:47 R05: FINAL STATISTICAL INFERENCE
+====================================================================================================
+calsf_vs_mono_en_best_response mkqa gemma english Nq=80 Delta=-0.1087 CI=[-0.1665,-0.0483] HolmFamily=0.0039600 HolmGlobal=0.0373535
+calsf_vs_mono_en_best_response mkqa gemma native Nq=80 Delta=-0.1350 CI=[-0.1822,-0.0900] HolmFamily=0.0001200 HolmGlobal=0.0009600
+calsf_vs_mono_en_best_response mkqa mistral english Nq=80 Delta=-0.0736 CI=[-0.1136,-0.0366] HolmFamily=0.0014300 HolmGlobal=0.0107899
+calsf_vs_mono_en_best_response mkqa mistral native Nq=80 Delta=-0.0046 CI=[-0.0382,+0.0327] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_mono_en_best_response mkqa qwen english Nq=80 Delta=+0.0173 CI=[-0.0386,+0.0777] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_mono_en_best_response mkqa qwen native Nq=80 Delta=-0.0833 CI=[-0.1480,-0.0221] HolmFamily=0.0529495 HolmGlobal=0.5824442
+calsf_vs_mono_en_best_response qald10 gemma english Nq=19 Delta=-0.1899 CI=[-0.2822,-0.1039] HolmFamily=0.0039600 HolmGlobal=0.0356445
+calsf_vs_mono_en_best_response qald10 gemma native Nq=19 Delta=-0.2517 CI=[-0.3517,-0.1466] HolmFamily=0.0039600 HolmGlobal=0.0325597
+calsf_vs_mono_en_best_response qald10 mistral english Nq=19 Delta=-0.2490 CI=[-0.3551,-0.1437] HolmFamily=0.0039600 HolmGlobal=0.0373535
+calsf_vs_mono_en_best_response qald10 mistral native Nq=19 Delta=-0.2944 CI=[-0.4066,-0.1816] HolmFamily=0.0018311 HolmGlobal=0.0148315
+calsf_vs_mono_en_best_response qald10 qwen english Nq=19 Delta=-0.1391 CI=[-0.2614,-0.0091] HolmFamily=0.1512451 HolmGlobal=1.0000000
+calsf_vs_mono_en_best_response qald10 qwen native Nq=19 Delta=-0.1563 CI=[-0.2782,-0.0245] HolmFamily=0.1298387 HolmGlobal=1.0000000
+calsf_vs_multi_en_best_response mkqa gemma english Nq=80 Delta=-0.1027 CI=[-0.1578,-0.0450] HolmFamily=0.0042400 HolmGlobal=0.0365696
+calsf_vs_multi_en_best_response mkqa gemma native Nq=80 Delta=-0.1328 CI=[-0.1786,-0.0870] HolmFamily=0.0001200 HolmGlobal=0.0009600
+calsf_vs_multi_en_best_response mkqa mistral english Nq=80 Delta=-0.0719 CI=[-0.1060,-0.0406] HolmFamily=0.0001200 HolmGlobal=0.0009600
+calsf_vs_multi_en_best_response mkqa mistral native Nq=80 Delta=-0.0020 CI=[-0.0302,+0.0316] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_best_response mkqa qwen english Nq=80 Delta=+0.0348 CI=[-0.0085,+0.0864] HolmFamily=0.8312988 HolmGlobal=1.0000000
+calsf_vs_multi_en_best_response mkqa qwen native Nq=80 Delta=-0.0028 CI=[-0.0625,+0.0560] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_best_response qald10 gemma english Nq=19 Delta=-0.0785 CI=[-0.1730,+0.0190] HolmFamily=0.8232422 HolmGlobal=1.0000000
+calsf_vs_multi_en_best_response qald10 gemma native Nq=19 Delta=-0.2540 CI=[-0.3516,-0.1486] HolmFamily=0.0036900 HolmGlobal=0.0307497
+calsf_vs_multi_en_best_response qald10 mistral english Nq=19 Delta=-0.2411 CI=[-0.3326,-0.1465] HolmFamily=0.0030518 HolmGlobal=0.0234985
+calsf_vs_multi_en_best_response qald10 mistral native Nq=19 Delta=+0.1830 CI=[+0.0555,+0.3013] HolmFamily=0.0863037 HolmGlobal=0.6657715
+calsf_vs_multi_en_best_response qald10 qwen english Nq=19 Delta=-0.0398 CI=[-0.1624,+0.0822] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_best_response qald10 qwen native Nq=19 Delta=-0.0555 CI=[-0.1947,+0.0967] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_reliability mkqa gemma english Nq=80 Delta=-0.0370 CI=[-0.0728,+0.0014] HolmFamily=0.2713473 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_reliability mkqa gemma native Nq=80 Delta=+0.0048 CI=[-0.0140,+0.0253] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_reliability mkqa mistral english Nq=80 Delta=-0.0200 CI=[-0.0481,+0.0093] HolmFamily=0.7602724 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_reliability mkqa mistral native Nq=80 Delta=+0.0655 CI=[+0.0258,+0.1106] HolmFamily=0.0063899 HolmGlobal=0.0447296
+calsf_vs_multi_en_calsf_no_reliability mkqa qwen english Nq=80 Delta=+0.0066 CI=[-0.0278,+0.0437] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_reliability mkqa qwen native Nq=80 Delta=-0.0595 CI=[-0.1039,-0.0225] HolmFamily=0.0061035 HolmGlobal=0.0396729
+calsf_vs_multi_en_calsf_no_reliability qald10 gemma english Nq=19 Delta=-0.0585 CI=[-0.1108,-0.0136] HolmFamily=0.1406250 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_reliability qald10 gemma native Nq=19 Delta=-0.0013 CI=[-0.0028,+0.0000] HolmFamily=0.7602724 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_reliability qald10 mistral english Nq=19 Delta=-0.1129 CI=[-0.1774,-0.0546] HolmFamily=0.0053711 HolmGlobal=0.0356445
+calsf_vs_multi_en_calsf_no_reliability qald10 mistral native Nq=19 Delta=-0.1014 CI=[-0.1583,-0.0473] HolmFamily=0.0205078 HolmGlobal=0.1563721
+calsf_vs_multi_en_calsf_no_reliability qald10 qwen english Nq=19 Delta=-0.0666 CI=[-0.0978,-0.0383] HolmFamily=0.0029297 HolmGlobal=0.0192871
+calsf_vs_multi_en_calsf_no_reliability qald10 qwen native Nq=19 Delta=-0.0753 CI=[-0.1200,-0.0304] HolmFamily=0.0307997 HolmGlobal=0.2639974
+calsf_vs_multi_en_calsf_no_support mkqa gemma english Nq=80 Delta=+0.0083 CI=[+0.0021,+0.0159] HolmFamily=0.0781250 HolmGlobal=0.4531250
+calsf_vs_multi_en_calsf_no_support mkqa gemma native Nq=80 Delta=+0.0222 CI=[+0.0114,+0.0352] HolmFamily=0.0001200 HolmGlobal=0.0009600
+calsf_vs_multi_en_calsf_no_support mkqa mistral english Nq=80 Delta=+0.0290 CI=[+0.0006,+0.0576] HolmFamily=0.4082359 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_support mkqa mistral native Nq=80 Delta=+0.0649 CI=[+0.0286,+0.1016] HolmFamily=0.0064899 HolmGlobal=0.0389396
+calsf_vs_multi_en_calsf_no_support mkqa qwen english Nq=80 Delta=+0.0353 CI=[+0.0073,+0.0720] HolmFamily=0.1312866 HolmGlobal=0.7731323
+calsf_vs_multi_en_calsf_no_support mkqa qwen native Nq=80 Delta=+0.0373 CI=[-0.0139,+0.0923] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_support qald10 gemma english Nq=19 Delta=+0.0000 CI=[+0.0000,+0.0000] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_support qald10 gemma native Nq=19 Delta=+0.0000 CI=[+0.0000,+0.0000] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_support qald10 mistral english Nq=19 Delta=+0.0000 CI=[+0.0000,+0.0000] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_support qald10 mistral native Nq=19 Delta=+0.0002 CI=[+0.0000,+0.0005] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_support qald10 qwen english Nq=19 Delta=+0.0000 CI=[+0.0000,+0.0000] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_no_support qald10 qwen native Nq=19 Delta=+0.0052 CI=[+0.0000,+0.0141] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_support_only mkqa gemma english Nq=80 Delta=+0.0084 CI=[+0.0023,+0.0159] HolmFamily=0.0703125 HolmGlobal=0.4531250
+calsf_vs_multi_en_calsf_support_only mkqa gemma native Nq=80 Delta=+0.0441 CI=[+0.0268,+0.0629] HolmFamily=0.0001200 HolmGlobal=0.0009600
+calsf_vs_multi_en_calsf_support_only mkqa mistral english Nq=80 Delta=+0.0652 CI=[+0.0303,+0.1003] HolmFamily=0.0034000 HolmGlobal=0.0258397
+calsf_vs_multi_en_calsf_support_only mkqa mistral native Nq=80 Delta=+0.1652 CI=[+0.1101,+0.2214] HolmFamily=0.0001200 HolmGlobal=0.0009600
+calsf_vs_multi_en_calsf_support_only mkqa qwen english Nq=80 Delta=+0.0420 CI=[+0.0077,+0.0784] HolmFamily=0.1803982 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_support_only mkqa qwen native Nq=80 Delta=-0.0445 CI=[-0.0926,-0.0020] HolmFamily=0.4351856 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_support_only qald10 gemma english Nq=19 Delta=+0.0000 CI=[+0.0000,+0.0000] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_support_only qald10 gemma native Nq=19 Delta=+0.0000 CI=[+0.0000,+0.0000] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_support_only qald10 mistral english Nq=19 Delta=+0.0000 CI=[+0.0000,+0.0000] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_support_only qald10 mistral native Nq=19 Delta=+0.0002 CI=[+0.0000,+0.0005] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_support_only qald10 qwen english Nq=19 Delta=+0.0000 CI=[+0.0000,+0.0000] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_calsf_support_only qald10 qwen native Nq=19 Delta=+0.0062 CI=[+0.0000,+0.0173] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_weighted_vote mkqa gemma english Nq=80 Delta=-0.0655 CI=[-0.1201,-0.0093] HolmFamily=0.1657583 HolmGlobal=1.0000000
+calsf_vs_multi_en_weighted_vote mkqa gemma native Nq=80 Delta=-0.0501 CI=[-0.1050,+0.0036] HolmFamily=0.4597154 HolmGlobal=1.0000000
+calsf_vs_multi_en_weighted_vote mkqa mistral english Nq=80 Delta=+0.0342 CI=[-0.0156,+0.0869] HolmFamily=0.8496094 HolmGlobal=1.0000000
+calsf_vs_multi_en_weighted_vote mkqa mistral native Nq=80 Delta=+0.1715 CI=[+0.1002,+0.2488] HolmFamily=0.0003600 HolmGlobal=0.0025800
+calsf_vs_multi_en_weighted_vote mkqa qwen english Nq=80 Delta=+0.0870 CI=[+0.0400,+0.1410] HolmFamily=0.0051199 HolmGlobal=0.0409596
+calsf_vs_multi_en_weighted_vote mkqa qwen native Nq=80 Delta=+0.0970 CI=[+0.0503,+0.1491] HolmFamily=0.0006714 HolmGlobal=0.0051880
+calsf_vs_multi_en_weighted_vote qald10 gemma english Nq=19 Delta=-0.0636 CI=[-0.1491,+0.0218] HolmFamily=0.8496094 HolmGlobal=1.0000000
+calsf_vs_multi_en_weighted_vote qald10 gemma native Nq=19 Delta=-0.0540 CI=[-0.1833,+0.0710] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_weighted_vote qald10 mistral english Nq=19 Delta=-0.0388 CI=[-0.1478,+0.0765] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_weighted_vote qald10 mistral native Nq=19 Delta=+0.0009 CI=[-0.1232,+0.1214] HolmFamily=1.0000000 HolmGlobal=1.0000000
+calsf_vs_multi_en_weighted_vote qald10 qwen english Nq=19 Delta=+0.2531 CI=[+0.1573,+0.3418] HolmFamily=0.0024000 HolmGlobal=0.0192871
+calsf_vs_multi_en_weighted_vote qald10 qwen native Nq=19 Delta=+0.2402 CI=[+0.1445,+0.3340] HolmFamily=0.0024000 HolmGlobal=0.0191998
+multi_residual mkqa gemma english Nq=80 Delta=-0.0067 CI=[-0.0141,-0.0007] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual mkqa gemma native Nq=80 Delta=-0.0010 CI=[-0.0065,+0.0040] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual mkqa mistral english Nq=80 Delta=-0.0014 CI=[-0.0095,+0.0072] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual mkqa mistral native Nq=80 Delta=-0.0016 CI=[-0.0070,+0.0024] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual mkqa qwen english Nq=80 Delta=-0.0015 CI=[-0.0060,+0.0020] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual mkqa qwen native Nq=80 Delta=+0.0012 CI=[-0.0010,+0.0041] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual qald10 gemma english Nq=19 Delta=+0.0013 CI=[-0.0025,+0.0063] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual qald10 gemma native Nq=19 Delta=+0.0027 CI=[-0.0026,+0.0100] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual qald10 mistral english Nq=19 Delta=-0.0032 CI=[-0.0106,+0.0021] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual qald10 mistral native Nq=19 Delta=+0.0033 CI=[-0.0018,+0.0109] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual qald10 qwen english Nq=19 Delta=+0.0067 CI=[-0.0002,+0.0168] HolmFamily=1.0000000 HolmGlobal=1.0000000
+multi_residual qald10 qwen native Nq=19 Delta=+0.0031 CI=[-0.0004,+0.0082] HolmFamily=1.0000000 HolmGlobal=1.0000000
+observed_excess mkqa gemma english Nq=80 Delta=+0.1800 CI=[+0.0875,+0.2800] HolmFamily=0.0029297 HolmGlobal=0.0356996
+observed_excess mkqa gemma native Nq=80 Delta=+0.2700 CI=[+0.1775,+0.3675] HolmFamily=0.0001200 HolmGlobal=0.0009600
+observed_excess mkqa mistral english Nq=80 Delta=+0.2675 CI=[+0.1800,+0.3600] HolmFamily=0.0001200 HolmGlobal=0.0009600
+observed_excess mkqa mistral native Nq=80 Delta=+0.3675 CI=[+0.2575,+0.4775] HolmFamily=0.0001200 HolmGlobal=0.0009600
+observed_excess mkqa qwen english Nq=80 Delta=+0.1725 CI=[+0.0900,+0.2600] HolmFamily=0.0012600 HolmGlobal=0.0147599
+observed_excess mkqa qwen native Nq=80 Delta=+0.2225 CI=[+0.1325,+0.3175] HolmFamily=0.0001800 HolmGlobal=0.0017400
+observed_excess qald10 gemma english Nq=19 Delta=+0.2041 CI=[+0.0585,+0.3692] HolmFamily=0.0234375 HolmGlobal=1.0000000
+observed_excess qald10 gemma native Nq=19 Delta=+0.2503 CI=[+0.0876,+0.4257] HolmFamily=0.0185547 HolmGlobal=0.5195312
+observed_excess qald10 mistral english Nq=19 Delta=+0.3381 CI=[+0.1870,+0.4986] HolmFamily=0.0029297 HolmGlobal=0.0454102
+observed_excess qald10 mistral native Nq=19 Delta=+0.4786 CI=[+0.3084,+0.6523] HolmFamily=0.0009766 HolmGlobal=0.0102539
+observed_excess qald10 qwen english Nq=19 Delta=+0.2334 CI=[+0.0941,+0.3927] HolmFamily=0.0146484 HolmGlobal=0.2880859
+observed_excess qald10 qwen native Nq=19 Delta=+0.3027 CI=[+0.1496,+0.4747] HolmFamily=0.0029297 HolmGlobal=0.0356445
+
+====================================================================================================
+09:10:47 R06: TRANSFER
+====================================================================================================
+leave_dataset_out mkqa mkqa gemma english F1=0.3484 Baseline=0.3608 Delta=-0.0125
+leave_dataset_out mkqa mkqa gemma native F1=0.3504 Baseline=0.4189 Delta=-0.0685
+leave_dataset_out mkqa mkqa mistral english F1=0.3268 Baseline=0.3588 Delta=-0.0320
+leave_dataset_out mkqa mkqa mistral native F1=0.2463 Baseline=0.0704 Delta=+0.1758
+leave_dataset_out mkqa mkqa qwen english F1=0.2131 Baseline=0.1929 Delta=+0.0202
+leave_dataset_out mkqa mkqa qwen native F1=0.1670 Baseline=0.1510 Delta=+0.0160
+leave_dataset_out qald10 qald10 gemma english F1=0.0263 Baseline=0.6008 Delta=-0.5744
+leave_dataset_out qald10 qald10 gemma native F1=0.0211 Baseline=0.5981 Delta=-0.5771
+leave_dataset_out qald10 qald10 mistral english F1=0.0000 Baseline=0.5963 Delta=-0.5963
+leave_dataset_out qald10 qald10 mistral native F1=0.0000 Baseline=0.5995 Delta=-0.5995
+leave_dataset_out qald10 qald10 qwen english F1=0.0000 Baseline=0.3580 Delta=-0.3580
+leave_dataset_out qald10 qald10 qwen native F1=0.0000 Baseline=0.3210 Delta=-0.3210
+leave_model_out gemma mkqa gemma english F1=0.0000 Baseline=0.4104 Delta=-0.4104
+leave_model_out gemma mkqa gemma native F1=0.0000 Baseline=0.4114 Delta=-0.4114
+leave_model_out gemma qald10 gemma english F1=0.0263 Baseline=0.6008 Delta=-0.5744
+leave_model_out gemma qald10 gemma native F1=0.0000 Baseline=0.5981 Delta=-0.5981
+leave_model_out mistral mkqa mistral english F1=0.0000 Baseline=0.3588 Delta=-0.3588
+leave_model_out mistral mkqa mistral native F1=0.0000 Baseline=0.3611 Delta=-0.3611
+leave_model_out mistral qald10 mistral english F1=0.0000 Baseline=0.5963 Delta=-0.5963
+leave_model_out mistral qald10 mistral native F1=0.0000 Baseline=0.5995 Delta=-0.5995
+leave_model_out qwen mkqa qwen english F1=0.0000 Baseline=0.2388 Delta=-0.2388
+leave_model_out qwen mkqa qwen native F1=0.0000 Baseline=0.2168 Delta=-0.2168
+leave_model_out qwen qald10 qwen english F1=0.0000 Baseline=0.4570 Delta=-0.4570
+leave_model_out qwen qald10 qwen native F1=0.0000 Baseline=0.4447 Delta=-0.4447
+
+====================================================================================================
+09:10:47 FINAL MANIFEST
+====================================================================================================
+{
+  "version": "LinguaCollapse V3 FINAL",
+  "jobs": 14880,
+  "completed_jobs": 14880,
+  "questions": 124,
+  "dev_blocks": 150,
+  "test_blocks": 594,
+  "candidate_sets": 44640,
+  "alignment": 0.9,
+  "errors": 0,
+  "null_identity_error": 5.551115123125783e-17,
+  "mono_exact_error": 1.1102230246251565e-16,
+  "elapsed_seconds": 63.62079691886902,
+  "tables": {
+    "C00_errors": 0,
+    "C03_C04_null_decomposition": 1782,
+    "C01_alignment_calibration": 10,
+    "C02_manual_audit": 100,
+    "C08_oof_calibration": 24,
+    "C07_final_results": 320760,
+    "C11_transfer": 41580,
+    "SUMMARY_null_model": 36,
+    "SUMMARY_fact_strata": 36,
+    "SUMMARY_final_methods": 648,
+    "SUMMARY_transfer": 72,
+    "FINAL_statistics": 96
+  },
+  "limitations": [
+    "Empirical null uses observed per-question marginals.",
+    "Five repetitions per language limit probability estimation.",
+    "Multi residual measures departure from independent sample resampling, not causal language effects.",
+    "Alignment calibration uses answer F1 rather than verified entity equivalence.",
+    "Alignment selection precedes OOF threshold tuning.",
+    "Transfer shares alignment selected on pooled development data.",
+    "Scoring and semantic merge audits remain manual.",
+    "All results remain exploratory on previously inspected test questions.",
+    "Fresh confirmatory data and paraphrase controls are not included."
+  ]
+}
+09:10:47 DONE: /home/tahiti/LinguaCollapse/STATS/REVISION_V3_FINAL

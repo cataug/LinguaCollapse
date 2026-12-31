@@ -1,0 +1,18 @@
+14:53:43 FROZEN {"prior_runs": {"outputs/fast5/questions.jsonl": {"sha256": "7916146eb07656c7d6a2560f014d61a7969d8600db0921bd083834463b2301e9", "n": 124}, "outputs/smoke/questions.jsonl": {"sha256": "094b432bceb496fb2367e81096e2271cfc386685125b920de8fdcece0856f1f4", "n": 18}}, "eligible_before_exclusion": {"mkqa": 4560, "qald10_before_labels": 37}, "eligible_after_exclusion": {"mkqa": 4459, "qald10": 0}, "requested": {"mkqa": 200, "qald10": 60}, "selected": {"mkqa": 200}, "raw_hashes": {"data/raw/mkqa.jsonl.gz": "f77ac6bf6306e98816c5c047880db71a3c67d2f1491b169896d63e9bb14ef3d3", "data/raw/qald_10.json": "55720cbc9effb250f4b814a9c27ce5f5d61d863d5943bc8aa93773f6f761c6cc", "data/raw/wikidata_aliases.json": "568dc0436e0fed8edebbaf64d1f6d081f6c5636ade3ec21755f533a7119e4e40"}, "exclusion": "qid + normalized exact text in every language; near duplicates and benchmark pretraining exposure remain possible"}
+14:53:47 mistral: free=11.49 GiB need~30.00 GiB
+Traceback (most recent call last):
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 1095, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 1086, in main
+    if stage=="paraphrase":stage_paraphrase(args,cfg,qs,db)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 365, in stage_paraphrase
+    run_stage(args,cfg,db,"paraphrase")
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 325, in run_stage
+    g=None if cfg["mock"] else Local(model,cfg["model_meta"][model])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/tahiti/LinguaCollapse/revision/final_acl.py", line 260, in __init__
+    if free/2**30<need: raise RuntimeError("Not enough free GPU memory; resume later, no existing data changed")
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Not enough free GPU memory; resume later, no existing data changed

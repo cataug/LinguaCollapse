@@ -1,0 +1,5 @@
+========== CONNECTION CHECK ==========
+Repository: intfloat/multilingual-e5-base
+========== DOWNLOAD ==========
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:00<00:08,  1.48it/s]Fetching 14 files:  21%|██▏       | 3/14 [00:34<02:17, 12.53s/it]Fetching 14 files: 100%|██████████| 14/14 [00:34<00:00,  2.43s/it]
+DOWNLOAD COMPLETE: /home/tahiti/LinguaCollapse/models/multilingual-e5-base

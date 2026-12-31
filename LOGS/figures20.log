@@ -1,0 +1,22 @@
+[01/20] LC01_primary_forest
+[02/20] LC02_gold_retention_slopes
+[03/20] LC03_decomposition_waterfall
+[04/20] LC04_budget_loss_trajectories
+[05/20] LC05_residual_diagnostics
+[06/20] LC06_question_null_calibration
+[07/20] LC07_question_heterogeneity
+[08/20] LC08_scoring_robustness
+[09/20] LC09_paraphrase_paired_forest
+[10/20] LC10_recovery_provenance
+[11/20] LC11_format_arm_heatmaps
+[12/20] LC12_precision_recall_arrows
+[13/20] LC13_aggregator_budget_curves
+[14/20] LC14_semantic_alignment_delta
+[15/20] LC15_medoid_paired_gain
+[16/20] LC16_token_matched_bubbles
+[17/20] LC17_cost_performance_map
+[18/20] LC18_judge_reliability
+[19/20] LC19_judge_confusion_ternary
+[20/20] LC20_question_equivalence_control
+
+[PASS] 20 PDF + 20 PNG saved under /home/tahiti/LinguaCollapse/FIGURES

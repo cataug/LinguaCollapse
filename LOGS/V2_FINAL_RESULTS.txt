@@ -1,0 +1,848 @@
+
+===================================================================================================================
+STATS/REVISION_V2
+===================================================================================================================
+Completed: 14880
+Semantic: False
+Encoder: None
+Alignment: canonical
+Errors: 0
+Elapsed: 119.9467225074768
+
+===================================================================================================================
+01. MAIN RESULTS K=4
+===================================================================================================================
+mkqa     gemma     english  mono_en    best_response    P=0.4075 R=0.4475 F1=0.4164
+mkqa     gemma     english  mono_en    calsf            P=0.3987 R=0.4400 F1=0.4077
+mkqa     gemma     english  mono_en    majority         P=0.3816 R=0.4175 F1=0.3895
+mkqa     gemma     english  mono_en    union            P=0.4021 R=0.4850 F1=0.4219
+mkqa     gemma     english  mono_en    weighted_vote    P=0.4005 R=0.4550 F1=0.4134
+mkqa     gemma     english  multi_en   best_response    P=0.4016 R=0.4425 F1=0.4104
+mkqa     gemma     english  multi_en   calsf            P=0.4020 R=0.4475 F1=0.4121
+mkqa     gemma     english  multi_en   majority         P=0.1763 R=0.1825 F1=0.1783
+mkqa     gemma     english  multi_en   union            P=0.2158 R=0.5175 F1=0.2856
+mkqa     gemma     english  multi_en   weighted_vote    P=0.4105 R=0.4650 F1=0.4234
+mkqa     gemma     native   mono_en    best_response    P=0.4121 R=0.4525 F1=0.4211
+mkqa     gemma     native   mono_en    calsf            P=0.3943 R=0.4275 F1=0.4014
+mkqa     gemma     native   mono_en    majority         P=0.3943 R=0.4275 F1=0.4014
+mkqa     gemma     native   mono_en    union            P=0.4057 R=0.4725 F1=0.4200
+mkqa     gemma     native   mono_en    weighted_vote    P=0.4065 R=0.4575 F1=0.4177
+mkqa     gemma     native   multi_en   best_response    P=0.4104 R=0.4500 F1=0.4189
+mkqa     gemma     native   multi_en   calsf            P=0.4029 R=0.4425 F1=0.4114
+mkqa     gemma     native   multi_en   majority         P=0.0263 R=0.0275 F1=0.0267
+mkqa     gemma     native   multi_en   union            P=0.1535 R=0.5025 F1=0.2277
+mkqa     gemma     native   multi_en   weighted_vote    P=0.4025 R=0.4425 F1=0.4110
+mkqa     mistral   english  mono_en    best_response    P=0.3487 R=0.3950 F1=0.3605
+mkqa     mistral   english  mono_en    calsf            P=0.3505 R=0.4050 F1=0.3639
+mkqa     mistral   english  mono_en    majority         P=0.3491 R=0.3900 F1=0.3608
+mkqa     mistral   english  mono_en    union            P=0.3312 R=0.4325 F1=0.3544
+mkqa     mistral   english  mono_en    weighted_vote    P=0.3312 R=0.4325 F1=0.3544
+mkqa     mistral   english  multi_en   best_response    P=0.3461 R=0.3975 F1=0.3588
+mkqa     mistral   english  multi_en   calsf            P=0.2789 R=0.3200 F1=0.2906
+mkqa     mistral   english  multi_en   majority         P=0.1425 R=0.1450 F1=0.1433
+mkqa     mistral   english  multi_en   union            P=0.1591 R=0.4675 F1=0.2233
+mkqa     mistral   english  multi_en   weighted_vote    P=0.2426 R=0.4225 F1=0.2907
+mkqa     mistral   native   mono_en    best_response    P=0.3508 R=0.4000 F1=0.3636
+mkqa     mistral   native   mono_en    calsf            P=0.3615 R=0.4350 F1=0.3805
+mkqa     mistral   native   mono_en    majority         P=0.3402 R=0.3775 F1=0.3512
+mkqa     mistral   native   mono_en    union            P=0.3293 R=0.4450 F1=0.3561
+mkqa     mistral   native   mono_en    weighted_vote    P=0.3293 R=0.4450 F1=0.3561
+mkqa     mistral   native   multi_en   best_response    P=0.3469 R=0.4025 F1=0.3611
+mkqa     mistral   native   multi_en   calsf            P=0.3469 R=0.4025 F1=0.3611
+mkqa     mistral   native   multi_en   majority         P=0.0125 R=0.0125 F1=0.0125
+mkqa     mistral   native   multi_en   union            P=0.1195 R=0.4625 F1=0.1870
+mkqa     mistral   native   multi_en   weighted_vote    P=0.3469 R=0.4025 F1=0.3611
+mkqa     qwen      english  mono_en    best_response    P=0.2161 R=0.2450 F1=0.2203
+mkqa     qwen      english  mono_en    calsf            P=0.1825 R=0.2025 F1=0.1858
+mkqa     qwen      english  mono_en    majority         P=0.1975 R=0.2175 F1=0.2008
+mkqa     qwen      english  mono_en    union            P=0.2199 R=0.2775 F1=0.2323
+mkqa     qwen      english  mono_en    weighted_vote    P=0.2199 R=0.2775 F1=0.2323
+mkqa     qwen      english  multi_en   best_response    P=0.1971 R=0.2300 F1=0.2029
+mkqa     qwen      english  multi_en   calsf            P=0.1100 R=0.1100 F1=0.1100
+mkqa     qwen      english  multi_en   majority         P=0.0925 R=0.0925 F1=0.0925
+mkqa     qwen      english  multi_en   union            P=0.1469 R=0.3475 F1=0.1926
+mkqa     qwen      english  multi_en   weighted_vote    P=0.1959 R=0.2500 F1=0.2087
+mkqa     qwen      native   mono_en    best_response    P=0.2061 R=0.2350 F1=0.2103
+mkqa     qwen      native   mono_en    calsf            P=0.2075 R=0.2250 F1=0.2112
+mkqa     qwen      native   mono_en    majority         P=0.2116 R=0.2250 F1=0.2142
+mkqa     qwen      native   mono_en    union            P=0.1901 R=0.2475 F1=0.2022
+mkqa     qwen      native   mono_en    weighted_vote    P=0.1901 R=0.2475 F1=0.2022
+mkqa     qwen      native   multi_en   best_response    P=0.1269 R=0.1450 F1=0.1298
+mkqa     qwen      native   multi_en   calsf            P=0.0928 R=0.1300 F1=0.1031
+mkqa     qwen      native   multi_en   majority         P=0.0300 R=0.0300 F1=0.0300
+mkqa     qwen      native   multi_en   union            P=0.1272 R=0.2925 F1=0.1675
+mkqa     qwen      native   multi_en   weighted_vote    P=0.0833 R=0.1300 F1=0.0964
+qald10   gemma     english  mono_en    best_response    P=0.6628 R=0.5947 F1=0.6116
+qald10   gemma     english  mono_en    calsf            P=0.5906 R=0.5368 F1=0.5428
+qald10   gemma     english  mono_en    majority         P=0.6658 R=0.5737 F1=0.6010
+qald10   gemma     english  mono_en    union            P=0.6395 R=0.6000 F1=0.5972
+qald10   gemma     english  mono_en    weighted_vote    P=0.6461 R=0.5895 F1=0.5992
+qald10   gemma     english  multi_en   best_response    P=0.5481 R=0.5037 F1=0.5002
+qald10   gemma     english  multi_en   calsf            P=0.3119 R=0.5300 F1=0.3789
+qald10   gemma     english  multi_en   majority         P=0.2965 R=0.2789 F1=0.2849
+qald10   gemma     english  multi_en   union            P=0.3271 R=0.6223 F1=0.4050
+qald10   gemma     english  multi_en   weighted_vote    P=0.4472 R=0.4105 F1=0.4213
+qald10   gemma     native   mono_en    best_response    P=0.6470 R=0.5789 F1=0.5958
+qald10   gemma     native   mono_en    calsf            P=0.5860 R=0.5211 F1=0.5400
+qald10   gemma     native   mono_en    majority         P=0.6421 R=0.5737 F1=0.5909
+qald10   gemma     native   mono_en    union            P=0.6228 R=0.6263 F1=0.6072
+qald10   gemma     native   mono_en    weighted_vote    P=0.6295 R=0.5800 F1=0.5918
+qald10   gemma     native   multi_en   best_response    P=0.6386 R=0.5884 F1=0.5981
+qald10   gemma     native   multi_en   calsf            P=0.3207 R=0.3502 F1=0.2957
+qald10   gemma     native   multi_en   majority         P=0.0316 R=0.0316 F1=0.0316
+qald10   gemma     native   multi_en   union            P=0.2082 R=0.6257 F1=0.3021
+qald10   gemma     native   multi_en   weighted_vote    P=0.2666 R=0.6114 F1=0.3623
+qald10   mistral   english  mono_en    best_response    P=0.6730 R=0.5835 F1=0.6042
+qald10   mistral   english  mono_en    calsf            P=0.6423 R=0.6112 F1=0.5921
+qald10   mistral   english  mono_en    majority         P=0.6807 R=0.5702 F1=0.6001
+qald10   mistral   english  mono_en    union            P=0.6423 R=0.6112 F1=0.5921
+qald10   mistral   english  mono_en    weighted_vote    P=0.6423 R=0.6112 F1=0.5921
+qald10   mistral   english  multi_en   best_response    P=0.6656 R=0.5730 F1=0.5963
+qald10   mistral   english  multi_en   calsf            P=0.6726 R=0.5572 F1=0.5830
+qald10   mistral   english  multi_en   majority         P=0.2105 R=0.1579 F1=0.1754
+qald10   mistral   english  multi_en   union            P=0.2698 R=0.6265 F1=0.3376
+qald10   mistral   english  multi_en   weighted_vote    P=0.6656 R=0.5730 F1=0.5963
+qald10   mistral   native   mono_en    best_response    P=0.6754 R=0.5860 F1=0.6066
+qald10   mistral   native   mono_en    calsf            P=0.6228 R=0.4298 F1=0.4912
+qald10   mistral   native   mono_en    majority         P=0.6754 R=0.5754 F1=0.6034
+qald10   mistral   native   mono_en    union            P=0.6607 R=0.6070 F1=0.6043
+qald10   mistral   native   mono_en    weighted_vote    P=0.6404 R=0.5263 F1=0.5631
+qald10   mistral   native   multi_en   best_response    P=0.1268 R=0.1358 F1=0.1293
+qald10   mistral   native   multi_en   calsf            P=0.5329 R=0.5614 F1=0.5098
+qald10   mistral   native   multi_en   majority         P=0.0000 R=0.0000 F1=0.0000
+qald10   mistral   native   multi_en   union            P=0.1897 R=0.6323 F1=0.2840
+qald10   mistral   native   multi_en   weighted_vote    P=0.2466 R=0.3495 F1=0.2795
+qald10   qwen      english  mono_en    best_response    P=0.5137 R=0.4844 F1=0.4613
+qald10   qwen      english  mono_en    calsf            P=0.5001 R=0.5729 F1=0.4639
+qald10   qwen      english  mono_en    majority         P=0.5749 R=0.4437 F1=0.4773
+qald10   qwen      english  mono_en    union            P=0.5001 R=0.5729 F1=0.4639
+qald10   qwen      english  mono_en    weighted_vote    P=0.5001 R=0.5729 F1=0.4639
+qald10   qwen      english  multi_en   best_response    P=0.4810 R=0.3373 F1=0.3620
+qald10   qwen      english  multi_en   calsf            P=0.3592 R=0.5254 F1=0.4065
+qald10   qwen      english  multi_en   majority         P=0.0526 R=0.0526 F1=0.0526
+qald10   qwen      english  multi_en   union            P=0.2302 R=0.5834 F1=0.3144
+qald10   qwen      english  multi_en   weighted_vote    P=0.3584 R=0.5306 F1=0.4060
+qald10   qwen      native   mono_en    best_response    P=0.5192 R=0.4918 F1=0.4670
+qald10   qwen      native   mono_en    calsf            P=0.5218 R=0.4697 F1=0.4636
+qald10   qwen      native   mono_en    majority         P=0.5419 R=0.4455 F1=0.4634
+qald10   qwen      native   mono_en    union            P=0.4629 R=0.5044 F1=0.4198
+qald10   qwen      native   mono_en    weighted_vote    P=0.5229 R=0.4855 F1=0.4691
+qald10   qwen      native   multi_en   best_response    P=0.5061 R=0.3432 F1=0.3662
+qald10   qwen      native   multi_en   calsf            P=0.3120 R=0.5182 F1=0.3745
+qald10   qwen      native   multi_en   majority         P=0.0526 R=0.0526 F1=0.0526
+qald10   qwen      native   multi_en   union            P=0.2316 R=0.5545 F1=0.3062
+qald10   qwen      native   multi_en   weighted_vote    P=0.3757 R=0.5120 F1=0.4157
+
+===================================================================================================================
+02. MACRO-AVERAGE F1
+===================================================================================================================
+2 mono_en at_least_two N=12 F1=0.4258
+2 mono_en best_response N=12 F1=0.4415
+2 mono_en calsf N=12 F1=0.4270
+2 mono_en calsf_no_reliability N=12 F1=0.3820
+2 mono_en intersection N=12 F1=0.4258
+2 mono_en majority N=12 F1=0.4258
+2 mono_en union N=12 F1=0.4407
+2 mono_en weighted_vote N=12 F1=0.4390
+2 multi_en at_least_two N=12 F1=0.1264
+2 multi_en best_response N=12 F1=0.4094
+2 multi_en calsf N=12 F1=0.3822
+2 multi_en calsf_no_reliability N=12 F1=0.2701
+2 multi_en intersection N=12 F1=0.1264
+2 multi_en majority N=12 F1=0.1264
+2 multi_en union N=12 F1=0.3621
+2 multi_en weighted_vote N=12 F1=0.4063
+3 mono_en at_least_two N=12 F1=0.4431
+3 mono_en best_response N=12 F1=0.4429
+3 mono_en calsf N=12 F1=0.4221
+3 mono_en calsf_no_reliability N=12 F1=0.3263
+3 mono_en intersection N=12 F1=0.4172
+3 mono_en majority N=12 F1=0.4431
+3 mono_en union N=12 F1=0.4401
+3 mono_en weighted_vote N=12 F1=0.4356
+3 multi_en at_least_two N=12 F1=0.2055
+3 multi_en best_response N=12 F1=0.3898
+3 multi_en calsf N=12 F1=0.3686
+3 multi_en calsf_no_reliability N=12 F1=0.3097
+3 multi_en intersection N=12 F1=0.0510
+3 multi_en majority N=12 F1=0.2055
+3 multi_en union N=12 F1=0.3087
+3 multi_en weighted_vote N=12 F1=0.3881
+4 mono_en at_least_two N=12 F1=0.4454
+4 mono_en best_response N=12 F1=0.4449
+4 mono_en calsf N=12 F1=0.4203
+4 mono_en calsf_no_reliability N=12 F1=0.3043
+4 mono_en intersection N=12 F1=0.4103
+4 mono_en majority N=12 F1=0.4378
+4 mono_en union N=12 F1=0.4393
+4 mono_en weighted_vote N=12 F1=0.4379
+4 multi_en at_least_two N=12 F1=0.2633
+4 multi_en best_response N=12 F1=0.3695
+4 multi_en calsf N=12 F1=0.3531
+4 multi_en calsf_no_reliability N=12 F1=0.3031
+4 multi_en intersection N=12 F1=0.0322
+4 multi_en majority N=12 F1=0.0900
+4 multi_en union N=12 F1=0.2694
+4 multi_en weighted_vote N=12 F1=0.3560
+
+===================================================================================================================
+03. SEMANTIC VS STRING
+===================================================================================================================
+
+===================================================================================================================
+04. PRIMARY STATISTICAL RESULTS
+===================================================================================================================
+accuracy_matched_excess_loss mkqa gemma english Nq=57 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa gemma native Nq=49 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa mistral english Nq=52 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa mistral native Nq=46 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa qwen english Nq=62 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa qwen native Nq=62 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss qald10 gemma english Nq=13 Delta=+0.0839 CI=[+0.0000,+0.2448] Holm=1.000000
+accuracy_matched_excess_loss qald10 gemma native Nq=11 Delta=+0.0326 CI=[+0.0000,+0.0851] Holm=1.000000
+accuracy_matched_excess_loss qald10 mistral english Nq=8 Delta=+0.1295 CI=[+0.0000,+0.3795] Holm=1.000000
+accuracy_matched_excess_loss qald10 mistral native Nq=6 Delta=+0.1667 CI=[+0.0000,+0.5000] Holm=1.000000
+accuracy_matched_excess_loss qald10 qwen english Nq=7 Delta=+0.0110 CI=[-0.0214,+0.0545] Holm=1.000000
+accuracy_matched_excess_loss qald10 qwen native Nq=7 Delta=+0.0208 CI=[+0.0000,+0.0623] Holm=1.000000
+calsf_minus_english_union mkqa gemma english Nq=80 Delta=-0.0098 CI=[-0.0240,+0.0022] Holm=1.000000
+calsf_minus_english_union mkqa gemma native Nq=80 Delta=-0.0086 CI=[-0.0271,+0.0027] Holm=1.000000
+calsf_minus_english_union mkqa mistral english Nq=80 Delta=-0.0638 CI=[-0.1314,-0.0051] Holm=1.000000
+calsf_minus_english_union mkqa mistral native Nq=80 Delta=+0.0050 CI=[-0.0133,+0.0236] Holm=1.000000
+calsf_minus_english_union mkqa qwen english Nq=80 Delta=-0.1223 CI=[-0.1968,-0.0525] Holm=0.027832
+calsf_minus_english_union mkqa qwen native Nq=80 Delta=-0.0991 CI=[-0.1750,-0.0318] Holm=0.260097
+calsf_minus_english_union qald10 gemma english Nq=19 Delta=-0.2183 CI=[-0.3417,-0.1126] Holm=0.010254
+calsf_minus_english_union qald10 gemma native Nq=19 Delta=-0.3115 CI=[-0.4728,-0.1681] Holm=0.010254
+calsf_minus_english_union qald10 mistral english Nq=19 Delta=-0.0091 CI=[-0.0441,+0.0192] Holm=1.000000
+calsf_minus_english_union qald10 mistral native Nq=19 Delta=-0.0945 CI=[-0.1465,-0.0465] Holm=0.035156
+calsf_minus_english_union qald10 qwen english Nq=19 Delta=-0.0574 CI=[-0.1336,+0.0304] Holm=1.000000
+calsf_minus_english_union qald10 qwen native Nq=19 Delta=-0.0453 CI=[-0.1244,+0.0389] Holm=1.000000
+excess_consensus_loss mkqa gemma english Nq=80 Delta=+0.1800 CI=[+0.0875,+0.2775] Holm=0.014000
+excess_consensus_loss mkqa gemma native Nq=80 Delta=+0.2700 CI=[+0.1750,+0.3675] Holm=0.000480
+excess_consensus_loss mkqa mistral english Nq=80 Delta=+0.2675 CI=[+0.1800,+0.3625] Holm=0.000480
+excess_consensus_loss mkqa mistral native Nq=80 Delta=+0.3675 CI=[+0.2575,+0.4775] Holm=0.000480
+excess_consensus_loss mkqa qwen english Nq=80 Delta=+0.1725 CI=[+0.0900,+0.2625] Holm=0.007310
+excess_consensus_loss mkqa qwen native Nq=80 Delta=+0.2225 CI=[+0.1325,+0.3150] Holm=0.000480
+excess_consensus_loss qald10 gemma english Nq=19 Delta=+0.2041 CI=[+0.0579,+0.3760] Holm=0.750000
+excess_consensus_loss qald10 gemma native Nq=19 Delta=+0.2503 CI=[+0.0876,+0.4295] Holm=0.306152
+excess_consensus_loss qald10 mistral english Nq=19 Delta=+0.3381 CI=[+0.1854,+0.4988] Holm=0.027832
+excess_consensus_loss qald10 mistral native Nq=19 Delta=+0.4786 CI=[+0.3035,+0.6523] Holm=0.005371
+excess_consensus_loss qald10 qwen english Nq=19 Delta=+0.2334 CI=[+0.0934,+0.3938] Holm=0.170898
+excess_consensus_loss qald10 qwen native Nq=19 Delta=+0.3027 CI=[+0.1467,+0.4758] Holm=0.019043
+oracle_complementarity mkqa gemma english Nq=80 Delta=+0.0325 CI=[-0.0150,+0.0875] Holm=1.000000
+oracle_complementarity mkqa gemma native Nq=80 Delta=+0.0300 CI=[-0.0075,+0.0750] Holm=1.000000
+oracle_complementarity mkqa mistral english Nq=80 Delta=+0.0350 CI=[-0.0100,+0.0875] Holm=1.000000
+oracle_complementarity mkqa mistral native Nq=80 Delta=+0.0175 CI=[-0.0375,+0.0776] Holm=1.000000
+oracle_complementarity mkqa qwen english Nq=80 Delta=+0.0700 CI=[+0.0125,+0.1350] Holm=1.000000
+oracle_complementarity mkqa qwen native Nq=80 Delta=+0.0450 CI=[-0.0075,+0.1050] Holm=1.000000
+oracle_complementarity qald10 gemma english Nq=19 Delta=+0.0223 CI=[-0.0268,+0.0890] Holm=1.000000
+oracle_complementarity qald10 gemma native Nq=19 Delta=-0.0006 CI=[-0.0632,+0.0584] Holm=1.000000
+oracle_complementarity qald10 mistral english Nq=19 Delta=+0.0152 CI=[-0.0326,+0.0845] Holm=1.000000
+oracle_complementarity qald10 mistral native Nq=19 Delta=+0.0253 CI=[-0.0204,+0.0926] Holm=1.000000
+oracle_complementarity qald10 qwen english Nq=19 Delta=+0.0106 CI=[-0.0568,+0.0878] Holm=1.000000
+oracle_complementarity qald10 qwen native Nq=19 Delta=+0.0501 CI=[-0.0544,+0.1877] Holm=1.000000
+
+===================================================================================================================
+05. ACCURACY-MATCHED CONTROL
+===================================================================================================================
+mkqa gemma english mean_accuracy Nq=57 Match=0.6400 ExcessLoss=+0.0000
+mkqa gemma english mean_and_dispersion Nq=57 Match=0.6400 ExcessLoss=+0.0000
+mkqa gemma native mean_accuracy Nq=49 Match=0.5825 ExcessLoss=+0.0000
+mkqa gemma native mean_and_dispersion Nq=49 Match=0.5825 ExcessLoss=+0.0000
+mkqa mistral english mean_accuracy Nq=52 Match=0.6150 ExcessLoss=+0.0000
+mkqa mistral english mean_and_dispersion Nq=52 Match=0.6150 ExcessLoss=+0.0000
+mkqa mistral native mean_accuracy Nq=46 Match=0.5475 ExcessLoss=+0.0000
+mkqa mistral native mean_and_dispersion Nq=46 Match=0.5475 ExcessLoss=+0.0000
+mkqa qwen english mean_accuracy Nq=62 Match=0.7325 ExcessLoss=+0.0000
+mkqa qwen english mean_and_dispersion Nq=62 Match=0.7325 ExcessLoss=+0.0000
+mkqa qwen native mean_accuracy Nq=62 Match=0.7325 ExcessLoss=+0.0000
+mkqa qwen native mean_and_dispersion Nq=62 Match=0.7325 ExcessLoss=+0.0000
+qald10 gemma english mean_accuracy Nq=13 Match=0.6211 ExcessLoss=+0.0839
+qald10 gemma english mean_and_dispersion Nq=11 Match=0.5474 ExcessLoss=+0.0000
+qald10 gemma native mean_accuracy Nq=11 Match=0.4842 ExcessLoss=+0.0326
+qald10 gemma native mean_and_dispersion Nq=10 Match=0.4211 ExcessLoss=+0.0000
+qald10 mistral english mean_accuracy Nq=8 Match=0.3579 ExcessLoss=+0.1295
+qald10 mistral english mean_and_dispersion Nq=7 Match=0.2947 ExcessLoss=+0.0000
+qald10 mistral native mean_accuracy Nq=6 Match=0.2737 ExcessLoss=+0.1667
+qald10 mistral native mean_and_dispersion Nq=5 Match=0.2632 ExcessLoss=+0.0000
+qald10 qwen english mean_accuracy Nq=7 Match=0.3368 ExcessLoss=+0.0110
+qald10 qwen english mean_and_dispersion Nq=5 Match=0.2632 ExcessLoss=+0.0000
+qald10 qwen native mean_accuracy Nq=7 Match=0.3158 ExcessLoss=+0.0208
+qald10 qwen native mean_and_dispersion Nq=5 Match=0.2526 ExcessLoss=+0.0000
+
+===================================================================================================================
+06. TOKEN-MATCHED CONTROL
+===================================================================================================================
+mkqa gemma english calsf Match=0.9600 MonoF1=0.4325 MultiF1=0.4260 Delta=-0.0065
+mkqa gemma english majority Match=0.9600 MonoF1=0.4000 MultiF1=0.1853 Delta=-0.2147
+mkqa gemma english union Match=0.9600 MonoF1=0.4392 MultiF1=0.2949 Delta=-0.1443
+mkqa gemma english weighted_vote Match=0.9600 MonoF1=0.4346 MultiF1=0.4377 Delta=+0.0031
+mkqa gemma native calsf Match=0.9500 MonoF1=0.3957 MultiF1=0.4197 Delta=+0.0239
+mkqa gemma native majority Match=0.9500 MonoF1=0.3957 MultiF1=0.0278 Delta=-0.3679
+mkqa gemma native union Match=0.9500 MonoF1=0.4261 MultiF1=0.2328 Delta=-0.1933
+mkqa gemma native weighted_vote Match=0.9500 MonoF1=0.4257 MultiF1=0.4192 Delta=-0.0065
+mkqa mistral english calsf Match=0.6775 MonoF1=0.3205 MultiF1=0.2515 Delta=-0.0690
+mkqa mistral english majority Match=0.6775 MonoF1=0.3250 MultiF1=0.1260 Delta=-0.1990
+mkqa mistral english union Match=0.6775 MonoF1=0.3139 MultiF1=0.2225 Delta=-0.0914
+mkqa mistral english weighted_vote Match=0.6775 MonoF1=0.3139 MultiF1=0.2732 Delta=-0.0407
+mkqa mistral native calsf Match=0.5825 MonoF1=0.3497 MultiF1=0.3390 Delta=-0.0107
+mkqa mistral native majority Match=0.5825 MonoF1=0.3137 MultiF1=0.0208 Delta=-0.2929
+mkqa mistral native union Match=0.5825 MonoF1=0.3176 MultiF1=0.1835 Delta=-0.1341
+mkqa mistral native weighted_vote Match=0.5825 MonoF1=0.3176 MultiF1=0.3390 Delta=+0.0214
+mkqa qwen english calsf Match=0.8250 MonoF1=0.1982 MultiF1=0.1180 Delta=-0.0802
+mkqa qwen english majority Match=0.8250 MonoF1=0.2117 MultiF1=0.1000 Delta=-0.1117
+mkqa qwen english union Match=0.8250 MonoF1=0.2482 MultiF1=0.2080 Delta=-0.0402
+mkqa qwen english weighted_vote Match=0.8250 MonoF1=0.2482 MultiF1=0.2270 Delta=-0.0212
+mkqa qwen native calsf Match=0.6900 MonoF1=0.1959 MultiF1=0.1268 Delta=-0.0690
+mkqa qwen native majority Match=0.6900 MonoF1=0.1959 MultiF1=0.0369 Delta=-0.1590
+mkqa qwen native union Match=0.6900 MonoF1=0.1901 MultiF1=0.1625 Delta=-0.0276
+mkqa qwen native weighted_vote Match=0.6900 MonoF1=0.1901 MultiF1=0.1186 Delta=-0.0715
+qald10 gemma english calsf Match=0.9158 MonoF1=0.5856 MultiF1=0.3986 Delta=-0.1870
+qald10 gemma english majority Match=0.9158 MonoF1=0.6360 MultiF1=0.3007 Delta=-0.3352
+qald10 gemma english union Match=0.9158 MonoF1=0.6301 MultiF1=0.4259 Delta=-0.2042
+qald10 gemma english weighted_vote Match=0.9158 MonoF1=0.6388 MultiF1=0.4447 Delta=-0.1941
+qald10 gemma native calsf Match=0.7895 MonoF1=0.5156 MultiF1=0.2654 Delta=-0.2502
+qald10 gemma native majority Match=0.7895 MonoF1=0.5766 MultiF1=0.0375 Delta=-0.5391
+qald10 gemma native union Match=0.7895 MonoF1=0.5971 MultiF1=0.3081 Delta=-0.2890
+qald10 gemma native weighted_vote Match=0.7895 MonoF1=0.5784 MultiF1=0.3638 Delta=-0.2147
+qald10 mistral english calsf Match=0.6000 MonoF1=0.5065 MultiF1=0.5076 Delta=+0.0010
+qald10 mistral english majority Match=0.6000 MonoF1=0.5357 MultiF1=0.1795 Delta=-0.3562
+qald10 mistral english union Match=0.6000 MonoF1=0.5065 MultiF1=0.3140 Delta=-0.1925
+qald10 mistral english weighted_vote Match=0.6000 MonoF1=0.5065 MultiF1=0.5204 Delta=+0.0139
+qald10 mistral native calsf Match=0.3579 MonoF1=0.4947 MultiF1=0.3714 Delta=-0.1234
+qald10 mistral native majority Match=0.3579 MonoF1=0.4978 MultiF1=0.0000 Delta=-0.4978
+qald10 mistral native union Match=0.3579 MonoF1=0.4900 MultiF1=0.2522 Delta=-0.2378
+qald10 mistral native weighted_vote Match=0.3579 MonoF1=0.4947 MultiF1=0.2825 Delta=-0.2122
+qald10 qwen english calsf Match=0.7789 MonoF1=0.4636 MultiF1=0.4123 Delta=-0.0513
+qald10 qwen english majority Match=0.7789 MonoF1=0.5016 MultiF1=0.0556 Delta=-0.4460
+qald10 qwen english union Match=0.7789 MonoF1=0.4636 MultiF1=0.3188 Delta=-0.1448
+qald10 qwen english weighted_vote Match=0.7789 MonoF1=0.4636 MultiF1=0.4222 Delta=-0.0414
+qald10 qwen native calsf Match=0.7158 MonoF1=0.4776 MultiF1=0.3968 Delta=-0.0808
+qald10 qwen native majority Match=0.7158 MonoF1=0.4845 MultiF1=0.0625 Delta=-0.4220
+qald10 qwen native union Match=0.7158 MonoF1=0.4553 MultiF1=0.3183 Delta=-0.1371
+qald10 qwen native weighted_vote Match=0.7158 MonoF1=0.4736 MultiF1=0.4357 Delta=-0.0380
+
+===================================================================================================================
+07. CALS-F ABLATION
+===================================================================================================================
+mkqa gemma english calsf F1=0.4121 P=0.4020 R=0.4475
+mkqa gemma english calsf_no_reliability F1=0.3780 P=0.3533 R=0.4425
+mkqa gemma native calsf F1=0.4114 P=0.4029 R=0.4425
+mkqa gemma native calsf_no_reliability F1=0.3847 P=0.3766 R=0.4150
+mkqa mistral english calsf F1=0.2906 P=0.2789 R=0.3200
+mkqa mistral english calsf_no_reliability F1=0.1973 P=0.1928 R=0.2125
+mkqa mistral native calsf F1=0.3611 P=0.3469 R=0.4025
+mkqa mistral native calsf_no_reliability F1=0.2467 P=0.2245 R=0.3025
+mkqa qwen english calsf F1=0.1100 P=0.1100 R=0.1100
+mkqa qwen english calsf_no_reliability F1=0.0228 P=0.0228 R=0.0228
+mkqa qwen native calsf F1=0.1031 P=0.0928 R=0.1300
+mkqa qwen native calsf_no_reliability F1=0.1105 P=0.0955 R=0.1500
+qald10 gemma english calsf F1=0.3789 P=0.3119 R=0.5300
+qald10 gemma english calsf_no_reliability F1=0.3824 P=0.3123 R=0.5475
+qald10 gemma native calsf F1=0.2957 P=0.3207 R=0.3502
+qald10 gemma native calsf_no_reliability F1=0.3383 P=0.2554 R=0.5535
+qald10 mistral english calsf F1=0.5830 P=0.6726 R=0.5572
+qald10 mistral english calsf_no_reliability F1=0.5085 P=0.5544 R=0.5109
+qald10 mistral native calsf F1=0.5098 P=0.5329 R=0.5614
+qald10 mistral native calsf_no_reliability F1=0.4744 P=0.5131 R=0.5382
+qald10 qwen english calsf F1=0.4065 P=0.3592 R=0.5254
+qald10 qwen english calsf_no_reliability F1=0.2854 P=0.2275 R=0.4129
+qald10 qwen native calsf F1=0.3745 P=0.3120 R=0.5182
+qald10 qwen native calsf_no_reliability F1=0.3081 P=0.2334 R=0.5545
+
+===================================================================================================================
+08. EXPERIMENT STATUS
+===================================================================================================================
+B14_generation_status                                    3
+B00_errors                                               0
+B04_language_audit                                  14,880
+B05_generation_audit                                14,880
+B13_scoring_manual_audit                               692
+B08_training                                            12
+B09_thresholds                                         144
+B16_combination_controls                            35,640
+B06_combination_costs                              142,560
+B03_aggregation                                    257,983
+B02_semantic_merge_audit                                 0
+B06_token_matched                                    7,128
+B16_accuracy_matched                                 3,564
+B12_loss_decomposition                              39,796
+B10_statistics                                       1,044
+SUMMARY_aggregation                                  5,486
+SUMMARY_loss                                           844
+SUMMARY_token_matched                                  144
+SUMMARY_accuracy_matched                                72
+SUMMARY_semantic_sensitivity                             0
+
+===================================================================================================================
+STATS/REVISION_V2_SEMANTIC
+===================================================================================================================
+Completed: 14880
+Semantic: True
+Encoder: models/multilingual-e5-base
+Alignment: semantic_0.90
+Errors: 0
+Elapsed: 511.7691135406494
+
+===================================================================================================================
+01. MAIN RESULTS K=4
+===================================================================================================================
+mkqa     gemma     english  mono_en    best_response    P=0.4075 R=0.4475 F1=0.4164
+mkqa     gemma     english  mono_en    calsf            P=0.4099 R=0.4450 F1=0.4181
+mkqa     gemma     english  mono_en    majority         P=0.3958 R=0.4300 F1=0.4043
+mkqa     gemma     english  mono_en    union            P=0.4079 R=0.4675 F1=0.4225
+mkqa     gemma     english  mono_en    weighted_vote    P=0.4060 R=0.4525 F1=0.4179
+mkqa     gemma     english  multi_en   best_response    P=0.4016 R=0.4425 F1=0.4104
+mkqa     gemma     english  multi_en   calsf            P=0.4070 R=0.4475 F1=0.4167
+mkqa     gemma     english  multi_en   majority         P=0.2162 R=0.2225 F1=0.2183
+mkqa     gemma     english  multi_en   union            P=0.2316 R=0.5075 F1=0.2994
+mkqa     gemma     english  multi_en   weighted_vote    P=0.4092 R=0.4600 F1=0.4218
+mkqa     gemma     native   mono_en    best_response    P=0.4121 R=0.4525 F1=0.4211
+mkqa     gemma     native   mono_en    calsf            P=0.4030 R=0.4350 F1=0.4106
+mkqa     gemma     native   mono_en    majority         P=0.4030 R=0.4350 F1=0.4106
+mkqa     gemma     native   mono_en    union            P=0.4110 R=0.4600 F1=0.4219
+mkqa     gemma     native   mono_en    weighted_vote    P=0.4056 R=0.4500 F1=0.4161
+mkqa     gemma     native   multi_en   best_response    P=0.4104 R=0.4500 F1=0.4189
+mkqa     gemma     native   multi_en   calsf            P=0.4053 R=0.4375 F1=0.4128
+mkqa     gemma     native   multi_en   majority         P=0.0638 R=0.0650 F1=0.0642
+mkqa     gemma     native   multi_en   union            P=0.1699 R=0.4925 F1=0.2420
+mkqa     gemma     native   multi_en   weighted_vote    P=0.4024 R=0.4375 F1=0.4107
+mkqa     mistral   english  mono_en    best_response    P=0.3487 R=0.3950 F1=0.3605
+mkqa     mistral   english  mono_en    calsf            P=0.3520 R=0.4000 F1=0.3638
+mkqa     mistral   english  mono_en    majority         P=0.3606 R=0.4000 F1=0.3721
+mkqa     mistral   english  mono_en    union            P=0.3336 R=0.4200 F1=0.3535
+mkqa     mistral   english  mono_en    weighted_vote    P=0.3336 R=0.4200 F1=0.3535
+mkqa     mistral   english  multi_en   best_response    P=0.3461 R=0.3975 F1=0.3588
+mkqa     mistral   english  multi_en   calsf            P=0.2815 R=0.3200 F1=0.2926
+mkqa     mistral   english  multi_en   majority         P=0.1575 R=0.1600 F1=0.1583
+mkqa     mistral   english  multi_en   union            P=0.1622 R=0.4450 F1=0.2216
+mkqa     mistral   english  multi_en   weighted_vote    P=0.2444 R=0.4025 F1=0.2866
+mkqa     mistral   native   mono_en    best_response    P=0.3508 R=0.4000 F1=0.3636
+mkqa     mistral   native   mono_en    calsf            P=0.3540 R=0.4225 F1=0.3718
+mkqa     mistral   native   mono_en    majority         P=0.3454 R=0.3800 F1=0.3557
+mkqa     mistral   native   mono_en    union            P=0.3394 R=0.4325 F1=0.3611
+mkqa     mistral   native   mono_en    weighted_vote    P=0.3394 R=0.4325 F1=0.3611
+mkqa     mistral   native   multi_en   best_response    P=0.3469 R=0.4025 F1=0.3611
+mkqa     mistral   native   multi_en   calsf            P=0.3488 R=0.4025 F1=0.3627
+mkqa     mistral   native   multi_en   majority         P=0.0550 R=0.0550 F1=0.0550
+mkqa     mistral   native   multi_en   union            P=0.1271 R=0.4500 F1=0.1938
+mkqa     mistral   native   multi_en   weighted_vote    P=0.3538 R=0.4025 F1=0.3661
+mkqa     qwen      english  mono_en    best_response    P=0.2161 R=0.2450 F1=0.2203
+mkqa     qwen      english  mono_en    calsf            P=0.1608 R=0.1775 F1=0.1650
+mkqa     qwen      english  mono_en    majority         P=0.2008 R=0.2175 F1=0.2050
+mkqa     qwen      english  mono_en    union            P=0.2232 R=0.2775 F1=0.2365
+mkqa     qwen      english  mono_en    weighted_vote    P=0.2232 R=0.2775 F1=0.2365
+mkqa     qwen      english  multi_en   best_response    P=0.1971 R=0.2300 F1=0.2029
+mkqa     qwen      english  multi_en   calsf            P=0.0825 R=0.0825 F1=0.0825
+mkqa     qwen      english  multi_en   majority         P=0.0925 R=0.0925 F1=0.0925
+mkqa     qwen      english  multi_en   union            P=0.1504 R=0.3350 F1=0.1957
+mkqa     qwen      english  multi_en   weighted_vote    P=0.1930 R=0.2400 F1=0.2041
+mkqa     qwen      native   mono_en    best_response    P=0.2061 R=0.2350 F1=0.2103
+mkqa     qwen      native   mono_en    calsf            P=0.2121 R=0.2325 F1=0.2175
+mkqa     qwen      native   mono_en    majority         P=0.2083 R=0.2250 F1=0.2125
+mkqa     qwen      native   mono_en    union            P=0.1931 R=0.2475 F1=0.2062
+mkqa     qwen      native   mono_en    weighted_vote    P=0.1931 R=0.2475 F1=0.2062
+mkqa     qwen      native   multi_en   best_response    P=0.1269 R=0.1450 F1=0.1298
+mkqa     qwen      native   multi_en   calsf            P=0.1146 R=0.1825 F1=0.1339
+mkqa     qwen      native   multi_en   majority         P=0.0300 R=0.0300 F1=0.0300
+mkqa     qwen      native   multi_en   union            P=0.1304 R=0.2925 F1=0.1715
+mkqa     qwen      native   multi_en   weighted_vote    P=0.0837 R=0.1300 F1=0.0968
+qald10   gemma     english  mono_en    best_response    P=0.6628 R=0.5947 F1=0.6116
+qald10   gemma     english  mono_en    calsf            P=0.5983 R=0.5053 F1=0.5260
+qald10   gemma     english  mono_en    majority         P=0.6737 R=0.5070 F1=0.5538
+qald10   gemma     english  mono_en    union            P=0.6615 R=0.5333 F1=0.5629
+qald10   gemma     english  mono_en    weighted_vote    P=0.6772 R=0.5070 F1=0.5558
+qald10   gemma     english  multi_en   best_response    P=0.5481 R=0.5037 F1=0.5002
+qald10   gemma     english  multi_en   calsf            P=0.4015 R=0.5820 F1=0.4314
+qald10   gemma     english  multi_en   majority         P=0.4158 R=0.2681 F1=0.3086
+qald10   gemma     english  multi_en   union            P=0.3893 R=0.5820 F1=0.4217
+qald10   gemma     english  multi_en   weighted_vote    P=0.5942 R=0.4523 F1=0.4906
+qald10   gemma     native   mono_en    best_response    P=0.6470 R=0.5789 F1=0.5958
+qald10   gemma     native   mono_en    calsf            P=0.6372 R=0.5386 F1=0.5595
+qald10   gemma     native   mono_en    majority         P=0.6684 R=0.5070 F1=0.5508
+qald10   gemma     native   mono_en    union            P=0.6477 R=0.5596 F1=0.5736
+qald10   gemma     native   mono_en    weighted_vote    P=0.6684 R=0.5070 F1=0.5508
+qald10   gemma     native   multi_en   best_response    P=0.6386 R=0.5884 F1=0.5981
+qald10   gemma     native   multi_en   calsf            P=0.2643 R=0.5636 F1=0.3280
+qald10   gemma     native   multi_en   majority         P=0.0947 R=0.0298 F1=0.0453
+qald10   gemma     native   multi_en   union            P=0.2522 R=0.6257 F1=0.3441
+qald10   gemma     native   multi_en   weighted_vote    P=0.3229 R=0.6061 F1=0.4097
+qald10   mistral   english  mono_en    best_response    P=0.6730 R=0.5835 F1=0.6042
+qald10   mistral   english  mono_en    calsf            P=0.6561 R=0.5456 F1=0.5564
+qald10   mistral   english  mono_en    majority         P=0.6786 R=0.5018 F1=0.5503
+qald10   mistral   english  mono_en    union            P=0.6519 R=0.5456 F1=0.5529
+qald10   mistral   english  mono_en    weighted_vote    P=0.6519 R=0.5456 F1=0.5529
+qald10   mistral   english  multi_en   best_response    P=0.6656 R=0.5730 F1=0.5963
+qald10   mistral   english  multi_en   calsf            P=0.6623 R=0.5221 F1=0.5593
+qald10   mistral   english  multi_en   majority         P=0.2421 R=0.1270 F1=0.1565
+qald10   mistral   english  multi_en   union            P=0.2965 R=0.5861 F1=0.3552
+qald10   mistral   english  multi_en   weighted_vote    P=0.6597 R=0.5221 F1=0.5578
+qald10   mistral   native   mono_en    best_response    P=0.6754 R=0.5860 F1=0.6066
+qald10   mistral   native   mono_en    calsf            P=0.6754 R=0.5246 F1=0.5602
+qald10   mistral   native   mono_en    majority         P=0.6754 R=0.5140 F1=0.5573
+qald10   mistral   native   mono_en    union            P=0.6544 R=0.5246 F1=0.5461
+qald10   mistral   native   mono_en    weighted_vote    P=0.6404 R=0.4649 F1=0.5170
+qald10   mistral   native   multi_en   best_response    P=0.1268 R=0.1358 F1=0.1293
+qald10   mistral   native   multi_en   calsf            P=0.4830 R=0.5375 F1=0.4833
+qald10   mistral   native   multi_en   majority         P=0.0632 R=0.0189 F1=0.0268
+qald10   mistral   native   multi_en   union            P=0.2224 R=0.5909 F1=0.3120
+qald10   mistral   native   multi_en   weighted_vote    P=0.3419 R=0.5375 F1=0.4084
+qald10   qwen      english  mono_en    best_response    P=0.5137 R=0.4844 F1=0.4613
+qald10   qwen      english  mono_en    calsf            P=0.5089 R=0.4399 F1=0.4229
+qald10   qwen      english  mono_en    majority         P=0.5833 R=0.3876 F1=0.4388
+qald10   qwen      english  mono_en    union            P=0.5186 R=0.5115 F1=0.4420
+qald10   qwen      english  mono_en    weighted_vote    P=0.5186 R=0.5115 F1=0.4420
+qald10   qwen      english  multi_en   best_response    P=0.4810 R=0.3373 F1=0.3620
+qald10   qwen      english  multi_en   calsf            P=0.3265 R=0.5343 F1=0.3643
+qald10   qwen      english  multi_en   majority         P=0.1474 R=0.0481 F1=0.0691
+qald10   qwen      english  multi_en   union            P=0.2535 R=0.5431 F1=0.3222
+qald10   qwen      english  multi_en   weighted_vote    P=0.3750 R=0.4893 F1=0.3942
+qald10   qwen      native   mono_en    best_response    P=0.5192 R=0.4918 F1=0.4670
+qald10   qwen      native   mono_en    calsf            P=0.5172 R=0.4062 F1=0.4198
+qald10   qwen      native   mono_en    majority         P=0.5464 R=0.3851 F1=0.4236
+qald10   qwen      native   mono_en    union            P=0.4799 R=0.4409 F1=0.3961
+qald10   qwen      native   mono_en    weighted_vote    P=0.5214 R=0.4220 F1=0.4279
+qald10   qwen      native   multi_en   best_response    P=0.5061 R=0.3432 F1=0.3662
+qald10   qwen      native   multi_en   calsf            P=0.3579 R=0.4673 F1=0.3775
+qald10   qwen      native   multi_en   majority         P=0.1053 R=0.0407 F1=0.0579
+qald10   qwen      native   multi_en   union            P=0.2457 R=0.5089 F1=0.3045
+qald10   qwen      native   multi_en   weighted_vote    P=0.3854 R=0.4663 F1=0.3952
+
+===================================================================================================================
+02. MACRO-AVERAGE F1
+===================================================================================================================
+2 mono_en at_least_two N=12 F1=0.4068
+2 mono_en best_response N=12 F1=0.4415
+2 mono_en calsf N=12 F1=0.4005
+2 mono_en calsf_no_reliability N=12 F1=0.4003
+2 mono_en intersection N=12 F1=0.4068
+2 mono_en majority N=12 F1=0.4068
+2 mono_en union N=12 F1=0.4214
+2 mono_en weighted_vote N=12 F1=0.4187
+2 multi_en at_least_two N=12 F1=0.1459
+2 multi_en best_response N=12 F1=0.4094
+2 multi_en calsf N=12 F1=0.3737
+2 multi_en calsf_no_reliability N=12 F1=0.3084
+2 multi_en intersection N=12 F1=0.1459
+2 multi_en majority N=12 F1=0.1459
+2 multi_en union N=12 F1=0.3613
+2 multi_en weighted_vote N=12 F1=0.3938
+3 mono_en at_least_two N=12 F1=0.4219
+3 mono_en best_response N=12 F1=0.4429
+3 mono_en calsf N=12 F1=0.4161
+3 mono_en calsf_no_reliability N=12 F1=0.3667
+3 mono_en intersection N=12 F1=0.3984
+3 mono_en majority N=12 F1=0.4219
+3 mono_en union N=12 F1=0.4216
+3 mono_en weighted_vote N=12 F1=0.4165
+3 multi_en at_least_two N=12 F1=0.2387
+3 multi_en best_response N=12 F1=0.3898
+3 multi_en calsf N=12 F1=0.3628
+3 multi_en calsf_no_reliability N=12 F1=0.2973
+3 multi_en intersection N=12 F1=0.0591
+3 multi_en majority N=12 F1=0.2387
+3 multi_en union N=12 F1=0.3160
+3 multi_en weighted_vote N=12 F1=0.3814
+4 mono_en at_least_two N=12 F1=0.4249
+4 mono_en best_response N=12 F1=0.4449
+4 mono_en calsf N=12 F1=0.4160
+4 mono_en calsf_no_reliability N=12 F1=0.3103
+4 mono_en intersection N=12 F1=0.3930
+4 mono_en majority N=12 F1=0.4196
+4 mono_en union N=12 F1=0.4229
+4 mono_en weighted_vote N=12 F1=0.4198
+4 multi_en at_least_two N=12 F1=0.3078
+4 multi_en best_response N=12 F1=0.3695
+4 multi_en calsf N=12 F1=0.3538
+4 multi_en calsf_no_reliability N=12 F1=0.3064
+4 multi_en intersection N=12 F1=0.0367
+4 multi_en majority N=12 F1=0.1069
+4 multi_en union N=12 F1=0.2820
+4 multi_en weighted_vote N=12 F1=0.3702
+
+===================================================================================================================
+03. SEMANTIC VS STRING
+===================================================================================================================
+mkqa gemma english semantic_0.80 majority String=0.1783 Semantic=0.3433 Delta=+0.1650
+mkqa gemma english semantic_0.80 union String=0.2856 Semantic=0.3670 Delta=+0.0815
+mkqa gemma english semantic_0.85 majority String=0.1783 Semantic=0.2708 Delta=+0.0925
+mkqa gemma english semantic_0.85 union String=0.2856 Semantic=0.3207 Delta=+0.0352
+mkqa gemma english semantic_0.90 majority String=0.1783 Semantic=0.2183 Delta=+0.0400
+mkqa gemma english semantic_0.90 union String=0.2856 Semantic=0.2994 Delta=+0.0138
+mkqa gemma english semantic_0.95 majority String=0.1783 Semantic=0.1833 Delta=+0.0050
+mkqa gemma english semantic_0.95 union String=0.2856 Semantic=0.2862 Delta=+0.0006
+mkqa gemma native semantic_0.80 majority String=0.0267 Semantic=0.2892 Delta=+0.2625
+mkqa gemma native semantic_0.80 union String=0.2277 Semantic=0.3138 Delta=+0.0861
+mkqa gemma native semantic_0.85 majority String=0.0267 Semantic=0.1292 Delta=+0.1025
+mkqa gemma native semantic_0.85 union String=0.2277 Semantic=0.2680 Delta=+0.0403
+mkqa gemma native semantic_0.90 majority String=0.0267 Semantic=0.0642 Delta=+0.0375
+mkqa gemma native semantic_0.90 union String=0.2277 Semantic=0.2420 Delta=+0.0143
+mkqa gemma native semantic_0.95 majority String=0.0267 Semantic=0.0267 Delta=+0.0000
+mkqa gemma native semantic_0.95 union String=0.2277 Semantic=0.2289 Delta=+0.0012
+mkqa mistral english semantic_0.80 majority String=0.1433 Semantic=0.2467 Delta=+0.1033
+mkqa mistral english semantic_0.80 union String=0.2233 Semantic=0.2577 Delta=+0.0344
+mkqa mistral english semantic_0.85 majority String=0.1433 Semantic=0.1892 Delta=+0.0458
+mkqa mistral english semantic_0.85 union String=0.2233 Semantic=0.2252 Delta=+0.0020
+mkqa mistral english semantic_0.90 majority String=0.1433 Semantic=0.1583 Delta=+0.0150
+mkqa mistral english semantic_0.90 union String=0.2233 Semantic=0.2216 Delta=-0.0016
+mkqa mistral english semantic_0.95 majority String=0.1433 Semantic=0.1508 Delta=+0.0075
+mkqa mistral english semantic_0.95 union String=0.2233 Semantic=0.2277 Delta=+0.0044
+mkqa mistral native semantic_0.80 majority String=0.0125 Semantic=0.1500 Delta=+0.1375
+mkqa mistral native semantic_0.80 union String=0.1870 Semantic=0.2231 Delta=+0.0361
+mkqa mistral native semantic_0.85 majority String=0.0125 Semantic=0.0750 Delta=+0.0625
+mkqa mistral native semantic_0.85 union String=0.1870 Semantic=0.2066 Delta=+0.0196
+mkqa mistral native semantic_0.90 majority String=0.0125 Semantic=0.0550 Delta=+0.0425
+mkqa mistral native semantic_0.90 union String=0.1870 Semantic=0.1938 Delta=+0.0068
+mkqa mistral native semantic_0.95 majority String=0.0125 Semantic=0.0300 Delta=+0.0175
+mkqa mistral native semantic_0.95 union String=0.1870 Semantic=0.1911 Delta=+0.0042
+mkqa qwen english semantic_0.80 majority String=0.0925 Semantic=0.1450 Delta=+0.0525
+mkqa qwen english semantic_0.80 union String=0.1926 Semantic=0.2314 Delta=+0.0388
+mkqa qwen english semantic_0.85 majority String=0.0925 Semantic=0.1150 Delta=+0.0225
+mkqa qwen english semantic_0.85 union String=0.1926 Semantic=0.2158 Delta=+0.0232
+mkqa qwen english semantic_0.90 majority String=0.0925 Semantic=0.0925 Delta=+0.0000
+mkqa qwen english semantic_0.90 union String=0.1926 Semantic=0.1957 Delta=+0.0030
+mkqa qwen english semantic_0.95 majority String=0.0925 Semantic=0.0925 Delta=+0.0000
+mkqa qwen english semantic_0.95 union String=0.1926 Semantic=0.1953 Delta=+0.0026
+mkqa qwen native semantic_0.80 majority String=0.0300 Semantic=0.0775 Delta=+0.0475
+mkqa qwen native semantic_0.80 union String=0.1675 Semantic=0.1801 Delta=+0.0126
+mkqa qwen native semantic_0.85 majority String=0.0300 Semantic=0.0500 Delta=+0.0200
+mkqa qwen native semantic_0.85 union String=0.1675 Semantic=0.1912 Delta=+0.0236
+mkqa qwen native semantic_0.90 majority String=0.0300 Semantic=0.0300 Delta=+0.0000
+mkqa qwen native semantic_0.90 union String=0.1675 Semantic=0.1715 Delta=+0.0039
+mkqa qwen native semantic_0.95 majority String=0.0300 Semantic=0.0300 Delta=+0.0000
+mkqa qwen native semantic_0.95 union String=0.1675 Semantic=0.1697 Delta=+0.0022
+qald10 gemma english semantic_0.80 majority String=0.2849 Semantic=0.3422 Delta=+0.0573
+qald10 gemma english semantic_0.80 union String=0.4050 Semantic=0.3765 Delta=-0.0285
+qald10 gemma english semantic_0.85 majority String=0.2849 Semantic=0.3084 Delta=+0.0235
+qald10 gemma english semantic_0.85 union String=0.4050 Semantic=0.4041 Delta=-0.0010
+qald10 gemma english semantic_0.90 majority String=0.2849 Semantic=0.3086 Delta=+0.0237
+qald10 gemma english semantic_0.90 union String=0.4050 Semantic=0.4217 Delta=+0.0167
+qald10 gemma english semantic_0.95 majority String=0.2849 Semantic=0.2891 Delta=+0.0042
+qald10 gemma english semantic_0.95 union String=0.4050 Semantic=0.4223 Delta=+0.0173
+qald10 gemma native semantic_0.80 majority String=0.0316 Semantic=0.2654 Delta=+0.2338
+qald10 gemma native semantic_0.80 union String=0.3021 Semantic=0.4154 Delta=+0.1133
+qald10 gemma native semantic_0.85 majority String=0.0316 Semantic=0.0866 Delta=+0.0550
+qald10 gemma native semantic_0.85 union String=0.3021 Semantic=0.3709 Delta=+0.0688
+qald10 gemma native semantic_0.90 majority String=0.0316 Semantic=0.0453 Delta=+0.0138
+qald10 gemma native semantic_0.90 union String=0.3021 Semantic=0.3441 Delta=+0.0420
+qald10 gemma native semantic_0.95 majority String=0.0316 Semantic=0.0316 Delta=+0.0000
+qald10 gemma native semantic_0.95 union String=0.3021 Semantic=0.3085 Delta=+0.0064
+qald10 mistral english semantic_0.80 majority String=0.1754 Semantic=0.3250 Delta=+0.1496
+qald10 mistral english semantic_0.80 union String=0.3376 Semantic=0.3730 Delta=+0.0354
+qald10 mistral english semantic_0.85 majority String=0.1754 Semantic=0.1459 Delta=-0.0295
+qald10 mistral english semantic_0.85 union String=0.3376 Semantic=0.3407 Delta=+0.0031
+qald10 mistral english semantic_0.90 majority String=0.1754 Semantic=0.1565 Delta=-0.0190
+qald10 mistral english semantic_0.90 union String=0.3376 Semantic=0.3552 Delta=+0.0177
+qald10 mistral english semantic_0.95 majority String=0.1754 Semantic=0.1754 Delta=+0.0000
+qald10 mistral english semantic_0.95 union String=0.3376 Semantic=0.3467 Delta=+0.0091
+qald10 mistral native semantic_0.80 majority String=0.0000 Semantic=0.1604 Delta=+0.1604
+qald10 mistral native semantic_0.80 union String=0.2840 Semantic=0.3355 Delta=+0.0515
+qald10 mistral native semantic_0.85 majority String=0.0000 Semantic=0.0598 Delta=+0.0598
+qald10 mistral native semantic_0.85 union String=0.2840 Semantic=0.3110 Delta=+0.0269
+qald10 mistral native semantic_0.90 majority String=0.0000 Semantic=0.0268 Delta=+0.0268
+qald10 mistral native semantic_0.90 union String=0.2840 Semantic=0.3120 Delta=+0.0280
+qald10 mistral native semantic_0.95 majority String=0.0000 Semantic=0.0000 Delta=+0.0000
+qald10 mistral native semantic_0.95 union String=0.2840 Semantic=0.2939 Delta=+0.0098
+qald10 qwen english semantic_0.80 majority String=0.0526 Semantic=0.1920 Delta=+0.1394
+qald10 qwen english semantic_0.80 union String=0.3144 Semantic=0.2858 Delta=-0.0287
+qald10 qwen english semantic_0.85 majority String=0.0526 Semantic=0.1214 Delta=+0.0687
+qald10 qwen english semantic_0.85 union String=0.3144 Semantic=0.3434 Delta=+0.0290
+qald10 qwen english semantic_0.90 majority String=0.0526 Semantic=0.0691 Delta=+0.0164
+qald10 qwen english semantic_0.90 union String=0.3144 Semantic=0.3222 Delta=+0.0078
+qald10 qwen english semantic_0.95 majority String=0.0526 Semantic=0.0526 Delta=+0.0000
+qald10 qwen english semantic_0.95 union String=0.3144 Semantic=0.3185 Delta=+0.0040
+qald10 qwen native semantic_0.80 majority String=0.0526 Semantic=0.1687 Delta=+0.1161
+qald10 qwen native semantic_0.80 union String=0.3062 Semantic=0.2712 Delta=-0.0350
+qald10 qwen native semantic_0.85 majority String=0.0526 Semantic=0.1124 Delta=+0.0598
+qald10 qwen native semantic_0.85 union String=0.3062 Semantic=0.3164 Delta=+0.0102
+qald10 qwen native semantic_0.90 majority String=0.0526 Semantic=0.0579 Delta=+0.0053
+qald10 qwen native semantic_0.90 union String=0.3062 Semantic=0.3045 Delta=-0.0017
+qald10 qwen native semantic_0.95 majority String=0.0526 Semantic=0.0526 Delta=+0.0000
+qald10 qwen native semantic_0.95 union String=0.3062 Semantic=0.3082 Delta=+0.0020
+
+===================================================================================================================
+04. PRIMARY STATISTICAL RESULTS
+===================================================================================================================
+accuracy_matched_excess_loss mkqa gemma english Nq=57 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa gemma native Nq=49 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa mistral english Nq=52 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa mistral native Nq=46 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa qwen english Nq=62 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss mkqa qwen native Nq=62 Delta=+0.0000 CI=[+0.0000,+0.0000] Holm=1.000000
+accuracy_matched_excess_loss qald10 gemma english Nq=13 Delta=+0.0839 CI=[+0.0000,+0.2448] Holm=1.000000
+accuracy_matched_excess_loss qald10 gemma native Nq=11 Delta=+0.0326 CI=[+0.0000,+0.0851] Holm=1.000000
+accuracy_matched_excess_loss qald10 mistral english Nq=8 Delta=+0.1295 CI=[+0.0000,+0.3795] Holm=1.000000
+accuracy_matched_excess_loss qald10 mistral native Nq=6 Delta=+0.1667 CI=[+0.0000,+0.5000] Holm=1.000000
+accuracy_matched_excess_loss qald10 qwen english Nq=7 Delta=+0.0110 CI=[-0.0214,+0.0545] Holm=1.000000
+accuracy_matched_excess_loss qald10 qwen native Nq=7 Delta=+0.0208 CI=[+0.0000,+0.0623] Holm=1.000000
+calsf_minus_english_union mkqa gemma english Nq=80 Delta=-0.0058 CI=[-0.0234,+0.0098] Holm=1.000000
+calsf_minus_english_union mkqa gemma native Nq=80 Delta=-0.0091 CI=[-0.0307,+0.0067] Holm=1.000000
+calsf_minus_english_union mkqa mistral english Nq=80 Delta=-0.0610 CI=[-0.1234,-0.0081] Holm=1.000000
+calsf_minus_english_union mkqa mistral native Nq=80 Delta=+0.0016 CI=[-0.0259,+0.0360] Holm=1.000000
+calsf_minus_english_union mkqa qwen english Nq=80 Delta=-0.1540 CI=[-0.2412,-0.0704] Holm=0.015990
+calsf_minus_english_union mkqa qwen native Nq=80 Delta=-0.0724 CI=[-0.1332,-0.0163] Holm=0.611814
+calsf_minus_english_union qald10 gemma english Nq=19 Delta=-0.1315 CI=[-0.2267,-0.0377] Holm=0.605957
+calsf_minus_english_union qald10 gemma native Nq=19 Delta=-0.2455 CI=[-0.3501,-0.1388] Holm=0.019890
+calsf_minus_english_union qald10 mistral english Nq=19 Delta=+0.0064 CI=[-0.0189,+0.0319] Holm=1.000000
+calsf_minus_english_union qald10 mistral native Nq=19 Delta=-0.0628 CI=[-0.1056,-0.0215] Holm=0.401611
+calsf_minus_english_union qald10 qwen english Nq=19 Delta=-0.0777 CI=[-0.1673,+0.0189] Holm=1.000000
+calsf_minus_english_union qald10 qwen native Nq=19 Delta=-0.0186 CI=[-0.0949,+0.0661] Holm=1.000000
+excess_consensus_loss mkqa gemma english Nq=80 Delta=+0.1800 CI=[+0.0875,+0.2775] Holm=0.013860
+excess_consensus_loss mkqa gemma native Nq=80 Delta=+0.2700 CI=[+0.1750,+0.3700] Holm=0.000480
+excess_consensus_loss mkqa mistral english Nq=80 Delta=+0.2675 CI=[+0.1775,+0.3600] Holm=0.000480
+excess_consensus_loss mkqa mistral native Nq=80 Delta=+0.3675 CI=[+0.2575,+0.4775] Holm=0.000480
+excess_consensus_loss mkqa qwen english Nq=80 Delta=+0.1725 CI=[+0.0925,+0.2625] Holm=0.006450
+excess_consensus_loss mkqa qwen native Nq=80 Delta=+0.2225 CI=[+0.1325,+0.3150] Holm=0.000480
+excess_consensus_loss qald10 gemma english Nq=19 Delta=+0.2041 CI=[+0.0587,+0.3750] Holm=0.750000
+excess_consensus_loss qald10 gemma native Nq=19 Delta=+0.2503 CI=[+0.0888,+0.4265] Holm=0.333984
+excess_consensus_loss qald10 mistral english Nq=19 Delta=+0.3381 CI=[+0.1867,+0.4975] Holm=0.027832
+excess_consensus_loss qald10 mistral native Nq=19 Delta=+0.4786 CI=[+0.3088,+0.6523] Holm=0.005371
+excess_consensus_loss qald10 qwen english Nq=19 Delta=+0.2334 CI=[+0.0927,+0.3927] Holm=0.180664
+excess_consensus_loss qald10 qwen native Nq=19 Delta=+0.3027 CI=[+0.1477,+0.4785] Holm=0.019531
+oracle_complementarity mkqa gemma english Nq=80 Delta=+0.0325 CI=[-0.0175,+0.0875] Holm=1.000000
+oracle_complementarity mkqa gemma native Nq=80 Delta=+0.0300 CI=[-0.0075,+0.0776] Holm=1.000000
+oracle_complementarity mkqa mistral english Nq=80 Delta=+0.0350 CI=[-0.0100,+0.0875] Holm=1.000000
+oracle_complementarity mkqa mistral native Nq=80 Delta=+0.0175 CI=[-0.0375,+0.0800] Holm=1.000000
+oracle_complementarity mkqa qwen english Nq=80 Delta=+0.0700 CI=[+0.0100,+0.1350] Holm=1.000000
+oracle_complementarity mkqa qwen native Nq=80 Delta=+0.0450 CI=[-0.0075,+0.1050] Holm=1.000000
+oracle_complementarity qald10 gemma english Nq=19 Delta=+0.0223 CI=[-0.0220,+0.0890] Holm=1.000000
+oracle_complementarity qald10 gemma native Nq=19 Delta=-0.0006 CI=[-0.0616,+0.0579] Holm=1.000000
+oracle_complementarity qald10 mistral english Nq=19 Delta=+0.0152 CI=[-0.0326,+0.0849] Holm=1.000000
+oracle_complementarity qald10 mistral native Nq=19 Delta=+0.0253 CI=[-0.0204,+0.0926] Holm=1.000000
+oracle_complementarity qald10 qwen english Nq=19 Delta=+0.0106 CI=[-0.0568,+0.0860] Holm=1.000000
+oracle_complementarity qald10 qwen native Nq=19 Delta=+0.0501 CI=[-0.0561,+0.1842] Holm=1.000000
+
+===================================================================================================================
+05. ACCURACY-MATCHED CONTROL
+===================================================================================================================
+mkqa gemma english mean_accuracy Nq=57 Match=0.6400 ExcessLoss=+0.0000
+mkqa gemma english mean_and_dispersion Nq=57 Match=0.6400 ExcessLoss=+0.0000
+mkqa gemma native mean_accuracy Nq=49 Match=0.5825 ExcessLoss=+0.0000
+mkqa gemma native mean_and_dispersion Nq=49 Match=0.5825 ExcessLoss=+0.0000
+mkqa mistral english mean_accuracy Nq=52 Match=0.6150 ExcessLoss=+0.0000
+mkqa mistral english mean_and_dispersion Nq=52 Match=0.6150 ExcessLoss=+0.0000
+mkqa mistral native mean_accuracy Nq=46 Match=0.5475 ExcessLoss=+0.0000
+mkqa mistral native mean_and_dispersion Nq=46 Match=0.5475 ExcessLoss=+0.0000
+mkqa qwen english mean_accuracy Nq=62 Match=0.7325 ExcessLoss=+0.0000
+mkqa qwen english mean_and_dispersion Nq=62 Match=0.7325 ExcessLoss=+0.0000
+mkqa qwen native mean_accuracy Nq=62 Match=0.7325 ExcessLoss=+0.0000
+mkqa qwen native mean_and_dispersion Nq=62 Match=0.7325 ExcessLoss=+0.0000
+qald10 gemma english mean_accuracy Nq=13 Match=0.6211 ExcessLoss=+0.0839
+qald10 gemma english mean_and_dispersion Nq=11 Match=0.5474 ExcessLoss=+0.0000
+qald10 gemma native mean_accuracy Nq=11 Match=0.4842 ExcessLoss=+0.0326
+qald10 gemma native mean_and_dispersion Nq=10 Match=0.4211 ExcessLoss=+0.0000
+qald10 mistral english mean_accuracy Nq=8 Match=0.3579 ExcessLoss=+0.1295
+qald10 mistral english mean_and_dispersion Nq=7 Match=0.2947 ExcessLoss=+0.0000
+qald10 mistral native mean_accuracy Nq=6 Match=0.2737 ExcessLoss=+0.1667
+qald10 mistral native mean_and_dispersion Nq=5 Match=0.2632 ExcessLoss=+0.0000
+qald10 qwen english mean_accuracy Nq=7 Match=0.3368 ExcessLoss=+0.0110
+qald10 qwen english mean_and_dispersion Nq=5 Match=0.2632 ExcessLoss=+0.0000
+qald10 qwen native mean_accuracy Nq=7 Match=0.3158 ExcessLoss=+0.0208
+qald10 qwen native mean_and_dispersion Nq=5 Match=0.2526 ExcessLoss=+0.0000
+
+===================================================================================================================
+06. TOKEN-MATCHED CONTROL
+===================================================================================================================
+mkqa gemma english calsf Match=0.9600 MonoF1=0.4268 MultiF1=0.4298 Delta=+0.0029
+mkqa gemma english majority Match=0.9600 MonoF1=0.4087 MultiF1=0.2268 Delta=-0.1818
+mkqa gemma english union Match=0.9600 MonoF1=0.4310 MultiF1=0.3084 Delta=-0.1226
+mkqa gemma english weighted_vote Match=0.9600 MonoF1=0.4260 MultiF1=0.4351 Delta=+0.0091
+mkqa gemma native calsf Match=0.9500 MonoF1=0.4094 MultiF1=0.4197 Delta=+0.0103
+mkqa gemma native majority Match=0.9500 MonoF1=0.4094 MultiF1=0.0662 Delta=-0.3432
+mkqa gemma native union Match=0.9500 MonoF1=0.4282 MultiF1=0.2470 Delta=-0.1812
+mkqa gemma native weighted_vote Match=0.9500 MonoF1=0.4215 MultiF1=0.4175 Delta=-0.0039
+mkqa mistral english calsf Match=0.6775 MonoF1=0.3271 MultiF1=0.2524 Delta=-0.0746
+mkqa mistral english majority Match=0.6775 MonoF1=0.3391 MultiF1=0.1510 Delta=-0.1880
+mkqa mistral english union Match=0.6775 MonoF1=0.3152 MultiF1=0.2165 Delta=-0.0987
+mkqa mistral english weighted_vote Match=0.6775 MonoF1=0.3152 MultiF1=0.2633 Delta=-0.0519
+mkqa mistral native calsf Match=0.5825 MonoF1=0.3449 MultiF1=0.3397 Delta=-0.0053
+mkqa mistral native majority Match=0.5825 MonoF1=0.3301 MultiF1=0.0776 Delta=-0.2525
+mkqa mistral native union Match=0.5825 MonoF1=0.3230 MultiF1=0.1917 Delta=-0.1313
+mkqa mistral native weighted_vote Match=0.5825 MonoF1=0.3230 MultiF1=0.3451 Delta=+0.0221
+mkqa qwen english calsf Match=0.8250 MonoF1=0.1757 MultiF1=0.0892 Delta=-0.0865
+mkqa qwen english majority Match=0.8250 MonoF1=0.2162 MultiF1=0.1000 Delta=-0.1162
+mkqa qwen english union Match=0.8250 MonoF1=0.2527 MultiF1=0.2106 Delta=-0.0421
+mkqa qwen english weighted_vote Match=0.8250 MonoF1=0.2527 MultiF1=0.2220 Delta=-0.0307
+mkqa qwen native calsf Match=0.6900 MonoF1=0.2062 MultiF1=0.1527 Delta=-0.0534
+mkqa qwen native majority Match=0.6900 MonoF1=0.2000 MultiF1=0.0369 Delta=-0.1631
+mkqa qwen native union Match=0.6900 MonoF1=0.1950 MultiF1=0.1647 Delta=-0.0303
+mkqa qwen native weighted_vote Match=0.6900 MonoF1=0.1950 MultiF1=0.1191 Delta=-0.0759
+qald10 gemma english calsf Match=0.9158 MonoF1=0.5661 MultiF1=0.4549 Delta=-0.1112
+qald10 gemma english majority Match=0.9158 MonoF1=0.5824 MultiF1=0.3257 Delta=-0.2567
+qald10 gemma english union Match=0.9158 MonoF1=0.5939 MultiF1=0.4438 Delta=-0.1501
+qald10 gemma english weighted_vote Match=0.9158 MonoF1=0.5866 MultiF1=0.5179 Delta=-0.0688
+qald10 gemma native calsf Match=0.7895 MonoF1=0.5379 MultiF1=0.3379 Delta=-0.1999
+qald10 gemma native majority Match=0.7895 MonoF1=0.5290 MultiF1=0.0538 Delta=-0.4752
+qald10 gemma native union Match=0.7895 MonoF1=0.5587 MultiF1=0.3545 Delta=-0.2042
+qald10 gemma native weighted_vote Match=0.7895 MonoF1=0.5290 MultiF1=0.4137 Delta=-0.1153
+qald10 mistral english calsf Match=0.6000 MonoF1=0.4430 MultiF1=0.4644 Delta=+0.0214
+qald10 mistral english majority Match=0.6000 MonoF1=0.4683 MultiF1=0.1503 Delta=-0.3180
+qald10 mistral english union Match=0.6000 MonoF1=0.4366 MultiF1=0.3052 Delta=-0.1314
+qald10 mistral english weighted_vote Match=0.6000 MonoF1=0.4366 MultiF1=0.4644 Delta=+0.0278
+qald10 mistral native calsf Match=0.3579 MonoF1=0.4571 MultiF1=0.3788 Delta=-0.0784
+qald10 mistral native majority Match=0.3579 MonoF1=0.4602 MultiF1=0.0667 Delta=-0.3936
+qald10 mistral native union Match=0.3579 MonoF1=0.4571 MultiF1=0.2806 Delta=-0.1765
+qald10 mistral native weighted_vote Match=0.3579 MonoF1=0.4571 MultiF1=0.3523 Delta=-0.1048
+qald10 qwen english calsf Match=0.7789 MonoF1=0.4513 MultiF1=0.3633 Delta=-0.0880
+qald10 qwen english majority Match=0.7789 MonoF1=0.4611 MultiF1=0.0729 Delta=-0.3882
+qald10 qwen english union Match=0.7789 MonoF1=0.4391 MultiF1=0.3242 Delta=-0.1149
+qald10 qwen english weighted_vote Match=0.7789 MonoF1=0.4391 MultiF1=0.4115 Delta=-0.0275
+qald10 qwen native calsf Match=0.7158 MonoF1=0.4327 MultiF1=0.3956 Delta=-0.0370
+qald10 qwen native majority Match=0.7158 MonoF1=0.4392 MultiF1=0.0687 Delta=-0.3705
+qald10 qwen native union Match=0.7158 MonoF1=0.4234 MultiF1=0.3190 Delta=-0.1045
+qald10 qwen native weighted_vote Match=0.7158 MonoF1=0.4317 MultiF1=0.4132 Delta=-0.0185
+
+===================================================================================================================
+07. CALS-F ABLATION
+===================================================================================================================
+mkqa gemma english calsf F1=0.4167 P=0.4070 R=0.4475
+mkqa gemma english calsf_no_reliability F1=0.3940 P=0.3729 R=0.4475
+mkqa gemma native calsf F1=0.4128 P=0.4053 R=0.4375
+mkqa gemma native calsf_no_reliability F1=0.3237 P=0.3196 R=0.3325
+mkqa mistral english calsf F1=0.2926 P=0.2815 R=0.3200
+mkqa mistral english calsf_no_reliability F1=0.2012 P=0.1964 R=0.2175
+mkqa mistral native calsf F1=0.3627 P=0.3488 R=0.4025
+mkqa mistral native calsf_no_reliability F1=0.2654 P=0.2496 R=0.3050
+mkqa qwen english calsf F1=0.0825 P=0.0825 R=0.0825
+mkqa qwen english calsf_no_reliability F1=0.0203 P=0.0203 R=0.0203
+mkqa qwen native calsf F1=0.1339 P=0.1146 R=0.1825
+mkqa qwen native calsf_no_reliability F1=0.1885 P=0.1606 R=0.2711
+qald10 gemma english calsf F1=0.4314 P=0.4015 R=0.5820
+qald10 gemma english calsf_no_reliability F1=0.4310 P=0.4012 R=0.5820
+qald10 gemma native calsf F1=0.3280 P=0.2643 R=0.5636
+qald10 gemma native calsf_no_reliability F1=0.3253 P=0.2587 R=0.5759
+qald10 mistral english calsf F1=0.5593 P=0.6623 R=0.5221
+qald10 mistral english calsf_no_reliability F1=0.4681 P=0.4912 R=0.5372
+qald10 mistral native calsf F1=0.4833 P=0.4830 R=0.5375
+qald10 mistral native calsf_no_reliability F1=0.4321 P=0.4235 R=0.5333
+qald10 qwen english calsf F1=0.3643 P=0.3265 R=0.5343
+qald10 qwen english calsf_no_reliability F1=0.3222 P=0.2535 R=0.5431
+qald10 qwen native calsf F1=0.3775 P=0.3579 R=0.4673
+qald10 qwen native calsf_no_reliability F1=0.3045 P=0.2457 R=0.5089
+
+===================================================================================================================
+08. EXPERIMENT STATUS
+===================================================================================================================
+B14_generation_status                                    3
+B00_errors                                               0
+B04_language_audit                                  14,880
+B05_generation_audit                                14,880
+B13_scoring_manual_audit                               692
+B08_training                                            12
+B09_thresholds                                         144
+B16_combination_controls                            35,640
+B06_combination_costs                              142,560
+B03_aggregation                                    655,943
+B02_semantic_merge_audit                             5,000
+B06_token_matched                                    7,128
+B16_accuracy_matched                                 3,564
+B12_loss_decomposition                             119,388
+B10_statistics                                       2,052
+SUMMARY_aggregation                                 13,926
+SUMMARY_loss                                         2,532
+SUMMARY_token_matched                                  144
+SUMMARY_accuracy_matched                                72
+SUMMARY_semantic_sensitivity                           288
+
+===================================================================================================================
+REPORT COMPLETE
+===================================================================================================================

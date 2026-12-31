@@ -1,0 +1,78 @@
+02:06:49 TABLE AGREEMENT.csv 126
+02:06:50 TABLE JUDGE_VOTES.csv 9566
+02:06:50 TABLE QUESTION_SCREEN.csv 1179
+02:06:50 TABLE GOLD_PLAUSIBILITY.csv 200
+02:06:51 TABLE ANSWER_DISAGREEMENTS_DIAGNOSTIC.csv 2546
+02:06:51 TABLE HUMAN_ANSWER_AUDIT_BLIND.csv 100
+02:06:51 TABLE HUMAN_ANSWER_AUDIT_STRATA.csv 100
+02:06:53 TABLE GENERATION_AUDIT.csv 29685
+02:06:55 ANALYZE 1 200
+02:07:07 ANALYZE 11 200
+02:07:20 ANALYZE 21 200
+02:07:34 ANALYZE 31 200
+02:07:47 ANALYZE 41 200
+02:08:00 ANALYZE 51 200
+02:08:13 ANALYZE 61 200
+02:08:26 ANALYZE 71 200
+02:08:40 ANALYZE 81 200
+02:08:53 ANALYZE 91 200
+02:09:06 ANALYZE 101 200
+02:09:19 ANALYZE 111 200
+02:09:32 ANALYZE 121 200
+02:09:45 ANALYZE 131 200
+02:09:58 ANALYZE 141 200
+02:10:10 ANALYZE 151 200
+02:10:22 ANALYZE 161 200
+02:10:35 ANALYZE 171 200
+02:10:49 ANALYZE 181 200
+02:11:01 ANALYZE 191 200
+02:11:13 ANALYZE 200 200
+02:11:13 TABLE TOKEN_MATCH_DETAIL.csv 16011
+02:11:13 TABLE TOKEN_MATCH_SUMMARY.csv 81
+02:11:13 TABLE NULL_DETAIL.csv 16011
+02:11:15 TABLE AGGREGATION_DETAIL.csv 214110
+02:11:15 TABLE JUDGE_COVERAGE.csv 1200
+02:11:16 TABLE NULL_SUMMARY.csv 243
+02:11:16 TABLE AGGREGATION_SUMMARY.csv 1080
+02:11:18 TABLE STATISTICS.csv 162
+02:11:18 TABLE PARAPHRASE_PAIRED.csv 1062
+02:11:18 TABLE PARAPHRASE_STATISTICS.csv 18
+02:11:19 FIG 01_observed_expected
+02:11:19 FIG 02_decomposition
+02:11:19 FIG 03_pairing_and_crossfit
+02:11:20 FIG 04_residual_forest
+02:11:20 FIG 05_budget_curves
+02:11:21 FIG 06_aggregation
+02:11:21 FIG 07_precision_recall
+02:11:21 FIG 08_judge_agreement
+02:11:22 FIG 09_scoring_sensitivity
+02:11:22 FIG 10_paraphrase_control
+02:11:23 FIG 11_format_and_token_cost
+02:11:23 FIG 12_alignment_sensitivity
+02:11:23 COMPLETED {"version": "LC-confirm-1.0", "protocol_sha256": "f50ef698ef998ad0dc9ecedfaf9fae5040cc91148d970e2b70e013620567ed9c", "questions": 200, "questions_by_dataset": {"mkqa": 200}, "generations": 29685, "invalid_generations": 3301, "paraphrases_complete": 193, "candidate_units": 9566, "panel_unresolved": 714, "mock": false}
+02:11:23 PRIMARY mkqa gemma observed_excess delta=+0.1690 CI=[+0.1170,+0.2230] Holm=0.00019999 equiv_descriptive=False
+02:11:23 PRIMARY mkqa gemma multi_residual delta=-0.0012 CI=[-0.0044,+0.0018] Holm=1 equiv_descriptive=True
+02:11:23 PRIMARY mkqa mistral observed_excess delta=+0.2330 CI=[+0.1780,+0.2930] Holm=0.00019999 equiv_descriptive=False
+02:11:23 PRIMARY mkqa mistral multi_residual delta=+0.0003 CI=[-0.0048,+0.0051] Holm=1 equiv_descriptive=True
+02:11:23 PRIMARY mkqa qwen observed_excess delta=+0.1760 CI=[+0.1250,+0.2300] Holm=0.00019999 equiv_descriptive=False
+02:11:23 PRIMARY mkqa qwen multi_residual delta=+0.0014 CI=[-0.0010,+0.0042] Holm=1 equiv_descriptive=True
+02:11:23 generate gemma done 9757
+02:11:23 generate gemma invalid 138
+02:11:23 generate mistral done 9591
+02:11:23 generate mistral invalid 304
+02:11:23 generate qwen done 7036
+02:11:23 generate qwen invalid 2859
+02:11:23 judge gemma done 1281
+02:11:23 judge gemma invalid 8
+02:11:23 judge mistral done 986
+02:11:23 judge mistral invalid 303
+02:11:23 judge qwen done 1264
+02:11:23 judge qwen invalid 25
+02:11:23 paraphrase mistral done 193
+02:11:23 paraphrase mistral invalid 7
+02:11:23 screen gemma done 389
+02:11:23 screen gemma invalid 11
+02:11:23 screen mistral done 341
+02:11:23 screen mistral invalid 59
+02:11:23 screen qwen done 374
+02:11:23 screen qwen invalid 26

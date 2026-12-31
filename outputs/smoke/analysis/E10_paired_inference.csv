@@ -1,0 +1,37 @@
+﻿dataset,model,prompt,k,method,contrast,metric,n,delta,lo,hi,p,p_holm
+mkqa,gemma,0,4,oracle_diagnostic,all_languages - English (english),recall,10,0.1,0.0,0.3,1.0,1.0
+mkqa,gemma,0,4,oracle_diagnostic,all_languages - English (native),recall,10,0.0,0.0,0.0,1.0,1.0
+mkqa,mistral,0,4,oracle_diagnostic,all_languages - English (english),recall,10,0.1,0.0,0.3,1.0,1.0
+mkqa,mistral,0,4,oracle_diagnostic,all_languages - English (native),recall,10,0.0,0.0,0.0,1.0,1.0
+mkqa,qwen,0,4,oracle_diagnostic,all_languages - English (english),recall,10,0.1,0.0,0.3,1.0,1.0
+mkqa,qwen,0,4,oracle_diagnostic,all_languages - English (native),recall,10,0.1,0.0,0.3,1.0,1.0
+qald10,gemma,0,4,oracle_diagnostic,all_languages - English (english),recall,5,0.0,0.0,0.0,1.0,1.0
+qald10,gemma,0,4,oracle_diagnostic,all_languages - English (native),recall,5,0.06666666666666668,0.0,0.2,1.0,1.0
+qald10,mistral,0,4,oracle_diagnostic,all_languages - English (english),recall,5,0.0,0.0,0.0,1.0,1.0
+qald10,mistral,0,4,oracle_diagnostic,all_languages - English (native),recall,5,0.05714285714285714,0.0,0.17142857142857143,1.0,1.0
+qald10,qwen,0,4,oracle_diagnostic,all_languages - English (english),recall,5,0.0,0.0,0.0,1.0,1.0
+qald10,qwen,0,4,oracle_diagnostic,all_languages - English (native),recall,5,0.0904761904761905,0.0,0.20476190476190478,0.5007496251874063,1.0
+mkqa,gemma,0,1,output_control,native - English output (de),f1,10,0.0,0.0,0.0,1.0,1.0
+mkqa,gemma,0,1,output_control,native - English output (en),f1,10,0.0,0.0,0.0,1.0,1.0
+mkqa,gemma,0,1,output_control,native - English output (ru),f1,10,0.1,0.0,0.3,1.0,1.0
+mkqa,gemma,0,1,output_control,native - English output (zh_cn),f1,10,-0.18538961038961038,-0.425,0.0,0.24037981009495252,1.0
+mkqa,mistral,0,1,output_control,native - English output (de),f1,10,-0.1,-0.3,0.0,1.0,1.0
+mkqa,mistral,0,1,output_control,native - English output (en),f1,10,0.0,0.0,0.0,1.0,1.0
+mkqa,mistral,0,1,output_control,native - English output (ru),f1,10,-0.2,-0.5,0.0,0.4992503748125937,1.0
+mkqa,mistral,0,1,output_control,native - English output (zh_cn),f1,10,0.0,0.0,0.0,1.0,1.0
+mkqa,qwen,0,1,output_control,native - English output (de),f1,10,0.0,0.0,0.0,1.0,1.0
+mkqa,qwen,0,1,output_control,native - English output (en),f1,10,0.0,0.0,0.0,1.0,1.0
+mkqa,qwen,0,1,output_control,native - English output (ru),f1,10,0.0,0.0,0.0,1.0,1.0
+mkqa,qwen,0,1,output_control,native - English output (zh_cn),f1,10,0.0,-0.3,0.3,1.0,1.0
+qald10,gemma,0,1,output_control,native - English output (de),f1,5,0.15333333333333332,0.02,0.3333333333333333,0.2383808095952024,1.0
+qald10,gemma,0,1,output_control,native - English output (en),f1,5,0.0,0.0,0.0,1.0,1.0
+qald10,gemma,0,1,output_control,native - English output (ru),f1,5,0.08551546089303527,-0.09153318077803203,0.2912820512820513,0.4852573713143428,1.0
+qald10,gemma,0,1,output_control,native - English output (zh_cn),f1,5,0.20144927536231885,-0.2341666666666667,0.6347826086956522,0.511744127936032,1.0
+qald10,mistral,0,1,output_control,native - English output (de),f1,5,0.3167557932263815,0.11978609625668449,0.5334090909090905,0.13093453273363317,1.0
+qald10,mistral,0,1,output_control,native - English output (en),f1,5,0.0,0.0,0.0,1.0,1.0
+qald10,mistral,0,1,output_control,native - English output (ru),f1,5,0.19372549019607843,-0.30588235294117644,0.6470588235294118,0.6351824087956022,1.0
+qald10,mistral,0,1,output_control,native - English output (zh_cn),f1,5,0.24575163398692812,0.023529411764705882,0.4888888888888888,0.2433783108445777,1.0
+qald10,qwen,0,1,output_control,native - English output (de),f1,5,0.1598930481283423,-0.06363636363636362,0.423529411764706,0.36531734132933535,1.0
+qald10,qwen,0,1,output_control,native - English output (en),f1,5,0.0,0.0,0.0,1.0,1.0
+qald10,qwen,0,1,output_control,native - English output (ru),f1,5,0.3729055258467023,0.09411764705882353,0.651693404634581,0.248375812093953,1.0
+qald10,qwen,0,1,output_control,native - English output (zh_cn),f1,5,0.3258467023172905,0.047058823529411764,0.5928163992869859,0.2518740629685157,1.0

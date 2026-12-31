@@ -1,0 +1,18 @@
+
+========== CPU RECOVERY ==========
+gemma original_invalid 138
+gemma remaining 138
+mistral original_invalid 304
+mistral remaining 304
+qwen original_invalid 2859
+qwen remaining 2859
+
+========== CURRENT QA STATUS ==========
+gemma done 9757
+gemma invalid 138
+mistral done 9591
+mistral invalid 304
+qwen done 7036
+qwen invalid 2859
+[PASS] Original raw responses preserved
+[PASS] CPU recovery completed

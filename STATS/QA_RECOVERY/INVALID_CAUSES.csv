@@ -1,0 +1,10 @@
+model,reason,count
+gemma,embedded_array,111
+gemma,markdown_wrapper,20
+gemma,unfinished_array,7
+mistral,embedded_array,150
+mistral,invalid_array_content,6
+mistral,unfinished_array,148
+qwen,embedded_array,357
+qwen,invalid_array_content,2304
+qwen,unfinished_array,198

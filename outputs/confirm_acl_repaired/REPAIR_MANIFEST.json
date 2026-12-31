@@ -1,0 +1,50 @@
+{
+  "source": "/home/tahiti/LinguaCollapse/outputs/confirm_acl_v1",
+  "source_protocol_sha256": "f50ef698ef998ad0dc9ecedfaf9fae5040cc91148d970e2b70e013620567ed9c",
+  "source_questions_sha256": "74ddf94990eb32958be648d394d290c6376c81066f96079a76c1cd96932eeae7",
+  "source_runner_sha256": "76e0a8e5319589bd4b31d2b7f9f4550b99bea98174689cd238d9b6569c882f2b",
+  "qa": {
+    "qwen": {
+      "total": 9895,
+      "original_invalid": 2859,
+      "cpu_recovered": 2039,
+      "gpu_recovered": 344,
+      "remaining_invalid": 476,
+      "original_invalid_rate": 0.28893380495199594,
+      "final_invalid_rate": 0.04810510358767054
+    },
+    "gemma": {
+      "total": 9895,
+      "original_invalid": 138,
+      "cpu_recovered": 106,
+      "gpu_recovered": 30,
+      "remaining_invalid": 2,
+      "original_invalid_rate": 0.01394643759474482,
+      "final_invalid_rate": 0.000202122283981809
+    },
+    "mistral": {
+      "total": 9895,
+      "original_invalid": 304,
+      "cpu_recovered": 6,
+      "gpu_recovered": 224,
+      "remaining_invalid": 74,
+      "original_invalid_rate": 0.030722587165234967,
+      "final_invalid_rate": 0.0074785245073269325
+    }
+  },
+  "judge_models": [
+    "qwen",
+    "gemma",
+    "mistral"
+  ],
+  "v2_judge_tasks_reused": 999,
+  "total_generations": 29685,
+  "candidate_judge_pairs": 34617,
+  "qa_retry_enabled": true,
+  "single_retry_tokens": 256,
+  "multi_retry_tokens": 512,
+  "judge_tokens": 384,
+  "repair_is_sensitivity_analysis": true,
+  "original_valid_qa_preserved": true,
+  "original_v1_v2_v3_preserved": true
+}
